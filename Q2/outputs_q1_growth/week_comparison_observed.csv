@@ -1,0 +1,336 @@
+﻿season,week,n_contestants,k_eliminate,is_finale_week,applied_method,actual_eliminated,rank_method_eliminated,pct_method_eliminated,applied_predicted_eliminated,rank_vs_pct_disagree,rank_matches_actual,pct_matches_actual,applied_matches_actual,jaccard_rank_pct,jaccard_rank_actual,jaccard_pct_actual,jaccard_applied_actual
+1,1,6,0,False,rank_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+1,2,6,1,False,rank_merge,Trista Sutter,Evander Holyfield,Trista Sutter,Evander Holyfield,True,False,True,False,0.0,0.0,1.0,0.0
+1,3,5,1,False,rank_merge,Evander Holyfield,Evander Holyfield,Evander Holyfield,Evander Holyfield,False,True,True,True,1.0,1.0,1.0,1.0
+1,4,4,1,False,rank_merge,Rachel Hunter,Joey McIntyre,Rachel Hunter,Joey McIntyre,True,False,True,False,0.0,0.0,1.0,0.0
+1,5,3,1,False,rank_merge,Joey McIntyre,Joey McIntyre,Joey McIntyre,Joey McIntyre,False,True,True,True,1.0,1.0,1.0,1.0
+1,6,2,0,True,finale,John O'Hurley; Kelly Monaco,,,,False,False,False,False,,,,
+2,1,10,1,False,rank_merge,Kenny Mayne,Kenny Mayne,Kenny Mayne,Kenny Mayne,False,True,True,True,1.0,1.0,1.0,1.0
+2,2,9,1,False,rank_merge,Tatum O'Neal,Tatum O'Neal,Tatum O'Neal,Tatum O'Neal,False,True,True,True,1.0,1.0,1.0,1.0
+2,3,8,1,False,rank_merge,Giselle Fernandez,Giselle Fernandez,Giselle Fernandez,Giselle Fernandez,False,True,True,True,1.0,1.0,1.0,1.0
+2,4,7,1,False,rank_merge,Master P,Master P,Master P,Master P,False,True,True,True,1.0,1.0,1.0,1.0
+2,5,6,1,False,rank_merge,Tia Carrere,Tia Carrere,Tia Carrere,Tia Carrere,False,True,True,True,1.0,1.0,1.0,1.0
+2,6,5,1,False,rank_merge,George Hamilton,George Hamilton,George Hamilton,George Hamilton,False,True,True,True,1.0,1.0,1.0,1.0
+2,7,4,1,False,rank_merge,Lisa Rinna,Lisa Rinna,Lisa Rinna,Lisa Rinna,False,True,True,True,1.0,1.0,1.0,1.0
+2,8,3,0,True,finale,Drew Lachey; Jerry Rice; Stacy Keibler,,,,False,False,False,False,,,,
+3,1,11,1,False,percent_merge,Tucker Carlson,Tucker Carlson,Tucker Carlson,Tucker Carlson,False,True,True,True,1.0,1.0,1.0,1.0
+3,2,10,1,False,percent_merge,Shanna Moakler,Jerry Springer,Shanna Moakler,Shanna Moakler,True,False,True,True,0.0,0.0,1.0,1.0
+3,3,9,1,False,percent_merge,Harry Hamlin,Jerry Springer,Harry Hamlin,Harry Hamlin,True,False,True,True,0.0,0.0,1.0,1.0
+3,4,8,1,False,percent_merge,Vivica A. Fox,Sara Evans,Vivica A. Fox,Vivica A. Fox,True,False,True,True,0.0,0.0,1.0,1.0
+3,5,7,2,False,percent_merge,Sara Evans; Willa Ford,Sara Evans; Jerry Springer,Willa Ford; Sara Evans,Willa Ford; Sara Evans,True,False,True,True,0.3333333333333333,0.3333333333333333,1.0,1.0
+3,6,5,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+3,7,5,1,False,percent_merge,Jerry Springer,Jerry Springer,Jerry Springer,Jerry Springer,False,True,True,True,1.0,1.0,1.0,1.0
+3,8,4,1,False,percent_merge,Monique Coleman,Monique Coleman,Monique Coleman,Monique Coleman,False,True,True,True,1.0,1.0,1.0,1.0
+3,9,3,1,False,percent_merge,Joey Lawrence,Joey Lawrence,Joey Lawrence,Joey Lawrence,False,True,True,True,1.0,1.0,1.0,1.0
+3,10,2,0,True,finale,Emmitt Smith; Mario Lopez,,,,False,False,False,False,,,,
+4,1,11,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+4,2,11,1,False,percent_merge,Paulina Porizkova,Clyde Drexler,Paulina Porizkova,Paulina Porizkova,True,False,True,True,0.0,0.0,1.0,1.0
+4,3,10,1,False,percent_merge,Shandi Finnessey,John Ratzenberger,Shandi Finnessey,Shandi Finnessey,True,False,True,True,0.0,0.0,1.0,1.0
+4,4,9,1,False,percent_merge,Leeza Gibbons,Clyde Drexler,Leeza Gibbons,Leeza Gibbons,True,False,True,True,0.0,0.0,1.0,1.0
+4,5,8,1,False,percent_merge,Clyde Drexler,Clyde Drexler,Clyde Drexler,Clyde Drexler,False,True,True,True,1.0,1.0,1.0,1.0
+4,6,7,1,False,percent_merge,Heather Mills,John Ratzenberger,Heather Mills,Heather Mills,True,False,True,True,0.0,0.0,1.0,1.0
+4,7,6,1,False,percent_merge,John Ratzenberger,Billy Ray Cyrus,John Ratzenberger,John Ratzenberger,True,False,True,True,0.0,0.0,1.0,1.0
+4,8,5,1,False,percent_merge,Billy Ray Cyrus,Billy Ray Cyrus,Billy Ray Cyrus,Billy Ray Cyrus,False,True,True,True,1.0,1.0,1.0,1.0
+4,9,4,1,False,percent_merge,Ian Ziering,Ian Ziering,Ian Ziering,Ian Ziering,False,True,True,True,1.0,1.0,1.0,1.0
+4,10,3,0,True,finale,Apolo Anton Ohno; Joey Fatone; Laila Ali,,,,False,False,False,False,,,,
+5,1,12,1,False,percent_merge,Josie Maran,Josie Maran,Josie Maran,Josie Maran,False,True,True,True,1.0,1.0,1.0,1.0
+5,2,11,1,False,percent_merge,Albert Reed,Wayne Newton,Albert Reed,Albert Reed,True,False,True,True,0.0,0.0,1.0,1.0
+5,3,10,1,False,percent_merge,Wayne Newton,Wayne Newton,Wayne Newton,Wayne Newton,False,True,True,True,1.0,1.0,1.0,1.0
+5,4,9,1,False,percent_merge,Floyd Mayweather Jr. ,Mark Cuban,Floyd Mayweather Jr. ,Floyd Mayweather Jr. ,True,False,True,True,0.0,0.0,1.0,1.0
+5,5,8,1,False,percent_merge,Mark Cuban,Mark Cuban,Mark Cuban,Mark Cuban,False,True,True,True,1.0,1.0,1.0,1.0
+5,6,7,1,False,percent_merge,Sabrina Bryan,Jane Seymour,Sabrina Bryan,Sabrina Bryan,True,False,True,True,0.0,0.0,1.0,1.0
+5,7,6,1,False,percent_merge,Jane Seymour,Jane Seymour,Jane Seymour,Jane Seymour,False,True,True,True,1.0,1.0,1.0,1.0
+5,8,5,1,False,percent_merge,Cameron Mathison,Marie Osmond,Cameron Mathison,Cameron Mathison,True,False,True,True,0.0,0.0,1.0,1.0
+5,9,4,1,False,percent_merge,Jennie Garth,Marie Osmond,Jennie Garth,Jennie Garth,True,False,True,True,0.0,0.0,1.0,1.0
+5,10,3,0,True,finale,Helio Castroneves; Marie Osmond; Mel B,,,,False,False,False,False,,,,
+6,1,12,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+6,2,12,2,False,percent_merge,Monica Seles; Penn Jillette,Monica Seles; Penn Jillette,Penn Jillette; Monica Seles,Penn Jillette; Monica Seles,False,True,True,True,1.0,1.0,1.0,1.0
+6,3,10,1,False,percent_merge,Steve Guttenberg,Marissa Jaret Winokur,Steve Guttenberg,Steve Guttenberg,True,False,True,True,0.0,0.0,1.0,1.0
+6,4,9,1,False,percent_merge,Adam Carolla,Adam Carolla,Adam Carolla,Adam Carolla,False,True,True,True,1.0,1.0,1.0,1.0
+6,5,8,1,False,percent_merge,Priscilla Presley,Priscilla Presley,Priscilla Presley,Priscilla Presley,False,True,True,True,1.0,1.0,1.0,1.0
+6,6,7,1,False,percent_merge,Marlee Matlin,Marlee Matlin,Marlee Matlin,Marlee Matlin,False,True,True,True,1.0,1.0,1.0,1.0
+6,7,6,1,False,percent_merge,Shannon Elizabeth,Shannon Elizabeth,Shannon Elizabeth,Shannon Elizabeth,False,True,True,True,1.0,1.0,1.0,1.0
+6,8,5,1,False,percent_merge,Mario,Marissa Jaret Winokur,Mario,Mario,True,False,True,True,0.0,0.0,1.0,1.0
+6,9,4,1,False,percent_merge,Marissa Jaret Winokur,Marissa Jaret Winokur,Marissa Jaret Winokur,Marissa Jaret Winokur,False,True,True,True,1.0,1.0,1.0,1.0
+6,10,3,0,True,finale,Cristian de la Fuente; Jason Taylor; Kristi Yamaguchi,,,,False,False,False,False,,,,
+7,1,13,2,False,percent_merge,Jeffrey Ross; Ted McGinley,Jeffrey Ross; Cloris Leachman,Jeffrey Ross; Ted McGinley,Jeffrey Ross; Ted McGinley,True,False,True,True,0.3333333333333333,0.3333333333333333,1.0,1.0
+7,2,11,2,False,percent_merge,Kim Kardashian; Misty May-Treanor,Kim Kardashian; Rocco DiSpirito,Kim Kardashian; Misty May-Treanor,Kim Kardashian; Misty May-Treanor,True,False,True,True,0.3333333333333333,0.3333333333333333,1.0,1.0
+7,3,9,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+7,4,9,1,False,percent_merge,Rocco DiSpirito,Rocco DiSpirito,Rocco DiSpirito,Rocco DiSpirito,False,True,True,True,1.0,1.0,1.0,1.0
+7,5,8,1,False,percent_merge,Toni Braxton,Lance Bass,Toni Braxton,Toni Braxton,True,False,True,True,0.0,0.0,1.0,1.0
+7,6,7,1,False,percent_merge,Cloris Leachman,Cloris Leachman,Cloris Leachman,Cloris Leachman,False,True,True,True,1.0,1.0,1.0,1.0
+7,7,6,1,False,percent_merge,Susan Lucci,Warren Sapp,Susan Lucci,Susan Lucci,True,False,True,True,0.0,0.0,1.0,1.0
+7,8,5,1,False,percent_merge,Maurice Greene,Maurice Greene,Maurice Greene,Maurice Greene,False,True,True,True,1.0,1.0,1.0,1.0
+7,9,4,1,False,percent_merge,Cody Linley,Cody Linley,Cody Linley,Cody Linley,False,True,True,True,1.0,1.0,1.0,1.0
+7,10,3,0,True,finale,Brooke Burke; Lance Bass; Warren Sapp,,,,False,False,False,False,,,,
+8,1,13,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+8,2,13,1,False,percent_merge,Belinda Carlisle,Steve Wozniak,Belinda Carlisle,Belinda Carlisle,True,False,True,True,0.0,0.0,1.0,1.0
+8,3,12,1,False,percent_merge,Denise Richards,Steve Wozniak,Denise Richards,Denise Richards,True,False,True,True,0.0,0.0,1.0,1.0
+8,4,11,2,False,percent_merge,Holly Madison; Steve Wozniak,Steve Wozniak; Steve-O,Holly Madison; Steve Wozniak,Holly Madison; Steve Wozniak,True,False,True,True,0.3333333333333333,0.3333333333333333,1.0,1.0
+8,5,9,1,False,percent_merge,David Alan Grier,Steve-O,David Alan Grier,David Alan Grier,True,False,True,True,0.0,0.0,1.0,1.0
+8,6,8,1,False,percent_merge,Steve-O,Steve-O,Steve-O,Steve-O,False,True,True,True,1.0,1.0,1.0,1.0
+8,7,7,1,False,percent_merge,Lawrence Taylor,Lawrence Taylor,Lawrence Taylor,Lawrence Taylor,False,True,True,True,1.0,1.0,1.0,1.0
+8,8,6,1,False,percent_merge,Chuck Wicks,Chuck Wicks,Chuck Wicks,Chuck Wicks,False,True,True,True,1.0,1.0,1.0,1.0
+8,9,5,1,False,percent_merge,Lil' Kim,Ty Murray,Lil' Kim,Lil' Kim,True,False,True,True,0.0,0.0,1.0,1.0
+8,10,4,1,False,percent_merge,Ty Murray,Ty Murray,Ty Murray,Ty Murray,False,True,True,True,1.0,1.0,1.0,1.0
+8,11,3,0,True,finale,Gilles Marini; Melissa Rycroft; Shawn Johnson,,,,False,False,False,False,,,,
+9,1,16,2,False,percent_merge,Ashley Hamiliton; Macy Gray,Ashley Hamiliton; Macy Gray,Ashley Hamiliton; Macy Gray,Ashley Hamiliton; Macy Gray,False,True,True,True,1.0,1.0,1.0,1.0
+9,2,14,1,False,percent_merge,Kathy Ireland,Kathy Ireland,Kathy Ireland,Kathy Ireland,False,True,True,True,1.0,1.0,1.0,1.0
+9,3,13,2,False,percent_merge,Debi Mazar; Tom DeLay,Tom DeLay; Michael Irvin,Tom DeLay; Debi Mazar,Tom DeLay; Debi Mazar,True,False,True,True,0.3333333333333333,0.3333333333333333,1.0,1.0
+9,4,11,1,False,percent_merge,Chuck Liddell,Michael Irvin,Chuck Liddell,Chuck Liddell,True,False,True,True,0.0,0.0,1.0,1.0
+9,5,10,1,False,percent_merge,Natalie Coughlin,Natalie Coughlin,Natalie Coughlin,Natalie Coughlin,False,True,True,True,1.0,1.0,1.0,1.0
+9,6,9,2,False,percent_merge,Louie Vito; Melissa Joan Hart,Melissa Joan Hart; Michael Irvin,Melissa Joan Hart; Louie Vito,Melissa Joan Hart; Louie Vito,True,False,True,True,0.3333333333333333,0.3333333333333333,1.0,1.0
+9,7,7,2,False,percent_merge,Mark Dacascos; Michael Irvin,Mark Dacascos; Michael Irvin,Michael Irvin; Mark Dacascos,Michael Irvin; Mark Dacascos,False,True,True,True,1.0,1.0,1.0,1.0
+9,8,5,1,False,percent_merge,Aaron Carter,Aaron Carter,Aaron Carter,Aaron Carter,False,True,True,True,1.0,1.0,1.0,1.0
+9,9,4,1,False,percent_merge,Joanna Krupa,Donny Osmond,Joanna Krupa,Joanna Krupa,True,False,True,True,0.0,0.0,1.0,1.0
+9,10,3,0,True,finale,Donny Osmond; Kelly Osbourne; Mya,,,,False,False,False,False,,,,
+10,1,11,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+10,2,11,1,False,percent_merge,Shannen Doherty,Kate Gosselin,Shannen Doherty,Shannen Doherty,True,False,True,True,0.0,0.0,1.0,1.0
+10,3,10,1,False,percent_merge,Buzz Aldrin,Buzz Aldrin,Buzz Aldrin,Buzz Aldrin,False,True,True,True,1.0,1.0,1.0,1.0
+10,4,9,1,False,percent_merge,Aiden Turner,Kate Gosselin,Aiden Turner,Aiden Turner,True,False,True,True,0.0,0.0,1.0,1.0
+10,5,8,1,False,percent_merge,Kate Gosselin,Kate Gosselin,Kate Gosselin,Kate Gosselin,False,True,True,True,1.0,1.0,1.0,1.0
+10,6,7,1,False,percent_merge,Jake Pavelka,Jake Pavelka,Jake Pavelka,Jake Pavelka,False,True,True,True,1.0,1.0,1.0,1.0
+10,7,6,1,False,percent_merge,Pamela Anderson,Pamela Anderson,Pamela Anderson,Pamela Anderson,False,True,True,True,1.0,1.0,1.0,1.0
+10,8,5,1,False,percent_merge,Niecy Nash,Niecy Nash,Niecy Nash,Niecy Nash,False,True,True,True,1.0,1.0,1.0,1.0
+10,9,4,1,False,percent_merge,Chad Ochocinco,Chad Ochocinco,Chad Ochocinco,Chad Ochocinco,False,True,True,True,1.0,1.0,1.0,1.0
+10,10,3,0,True,finale,Erin Andrews; Evan Lysacek; Nicole Scherzinger,,,,False,False,False,False,,,,
+11,1,12,1,False,percent_merge,David Hasselhoff,David Hasselhoff,David Hasselhoff,David Hasselhoff,False,True,True,True,1.0,1.0,1.0,1.0
+11,2,11,1,False,percent_merge,Michael Bolton,Michael Bolton,Michael Bolton,Michael Bolton,False,True,True,True,1.0,1.0,1.0,1.0
+11,3,10,1,False,percent_merge,Margaret Cho,Margaret Cho,Margaret Cho,Margaret Cho,False,True,True,True,1.0,1.0,1.0,1.0
+11,4,9,1,False,percent_merge,The Situation,The Situation,The Situation,The Situation,False,True,True,True,1.0,1.0,1.0,1.0
+11,5,8,1,False,percent_merge,Florence Henderson,Bristol Palin,Florence Henderson,Florence Henderson,True,False,True,True,0.0,0.0,1.0,1.0
+11,6,7,1,False,percent_merge,Audrina Patridge,Bristol Palin,Audrina Patridge,Audrina Patridge,True,False,True,True,0.0,0.0,1.0,1.0
+11,7,6,1,False,percent_merge,Rick Fox,Bristol Palin,Rick Fox,Rick Fox,True,False,True,True,0.0,0.0,1.0,1.0
+11,8,5,1,False,percent_merge,Kurt Warner,Bristol Palin,Kurt Warner,Kurt Warner,True,False,True,True,0.0,0.0,1.0,1.0
+11,9,4,1,False,percent_merge,Brandy,Bristol Palin,Brandy,Brandy,True,False,True,True,0.0,0.0,1.0,1.0
+11,10,3,0,True,finale,Bristol Palin; Jennifer Grey; Kyle Massey,,,,False,False,False,False,,,,
+12,1,11,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+12,2,11,1,False,percent_merge,Mike Catherwood,Mike Catherwood,Mike Catherwood,Mike Catherwood,False,True,True,True,1.0,1.0,1.0,1.0
+12,3,10,1,False,percent_merge,Wendy Williams,Wendy Williams,Wendy Williams,Wendy Williams,False,True,True,True,1.0,1.0,1.0,1.0
+12,4,9,1,False,percent_merge,Sugar Ray Leonard,Sugar Ray Leonard,Sugar Ray Leonard,Sugar Ray Leonard,False,True,True,True,1.0,1.0,1.0,1.0
+12,5,8,1,False,percent_merge,Petra Nemcova,Petra Nemcova,Petra Nemcova,Petra Nemcova,False,True,True,True,1.0,1.0,1.0,1.0
+12,6,7,1,False,percent_merge,Chris Jericho,Chris Jericho,Chris Jericho,Chris Jericho,False,True,True,True,1.0,1.0,1.0,1.0
+12,7,6,1,False,percent_merge,Kendra Wilkinson,Romeo,Kendra Wilkinson,Kendra Wilkinson,True,False,True,True,0.0,0.0,1.0,1.0
+12,8,5,1,False,percent_merge,Romeo,Romeo,Romeo,Romeo,False,True,True,True,1.0,1.0,1.0,1.0
+12,9,4,1,False,percent_merge,Ralph Macchio,Ralph Macchio,Ralph Macchio,Ralph Macchio,False,True,True,True,1.0,1.0,1.0,1.0
+12,10,3,0,True,finale,Chelsea Kane; Hines Ward; Kirstie Alley,,,,False,False,False,False,,,,
+13,1,12,1,False,percent_merge,Metta World Peace (Ron),Metta World Peace (Ron),Metta World Peace (Ron),Metta World Peace (Ron),False,True,True,True,1.0,1.0,1.0,1.0
+13,2,11,1,False,percent_merge,Elisabetta Canalis,Chaz Bono,Elisabetta Canalis,Elisabetta Canalis,True,False,True,True,0.0,0.0,1.0,1.0
+13,3,10,1,False,percent_merge,Kristin Cavallari,Nancy Grace,Kristin Cavallari,Kristin Cavallari,True,False,True,True,0.0,0.0,1.0,1.0
+13,4,9,1,False,percent_merge,Chynna Phillips,Chynna Phillips,Chynna Phillips,Chynna Phillips,False,True,True,True,1.0,1.0,1.0,1.0
+13,5,8,1,False,percent_merge,Carson Kressley,Carson Kressley,Carson Kressley,Carson Kressley,False,True,True,True,1.0,1.0,1.0,1.0
+13,6,7,1,False,percent_merge,Chaz Bono,Chaz Bono,Chaz Bono,Chaz Bono,False,True,True,True,1.0,1.0,1.0,1.0
+13,7,6,1,False,percent_merge,David Arquette,Nancy Grace,David Arquette,David Arquette,True,False,True,True,0.0,0.0,1.0,1.0
+13,8,5,1,False,percent_merge,Nancy Grace,Nancy Grace,Nancy Grace,Nancy Grace,False,True,True,True,1.0,1.0,1.0,1.0
+13,9,4,1,False,percent_merge,Hope Solo,Hope Solo,Hope Solo,Hope Solo,False,True,True,True,1.0,1.0,1.0,1.0
+13,10,3,0,True,finale,J.R. Martinez; Ricki Lake; Rob Kardashian,,,,False,False,False,False,,,,
+14,1,12,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+14,2,12,1,False,percent_merge,Martina Navratilova,Martina Navratilova,Martina Navratilova,Martina Navratilova,False,True,True,True,1.0,1.0,1.0,1.0
+14,3,11,1,False,percent_merge,Jack Wagner,Jack Wagner,Jack Wagner,Jack Wagner,False,True,True,True,1.0,1.0,1.0,1.0
+14,4,10,1,False,percent_merge,Sherri Sheperd,Sherri Sheperd,Sherri Sheperd,Sherri Sheperd,False,True,True,True,1.0,1.0,1.0,1.0
+14,5,9,1,False,percent_merge,Gavin DeGraw,Gavin DeGraw,Gavin DeGraw,Gavin DeGraw,False,True,True,True,1.0,1.0,1.0,1.0
+14,6,8,1,False,percent_merge,Gladys Knight,Gladys Knight,Gladys Knight,Gladys Knight,False,True,True,True,1.0,1.0,1.0,1.0
+14,7,7,1,False,percent_merge,Jaleel White,Jaleel White,Jaleel White,Jaleel White,False,True,True,True,1.0,1.0,1.0,1.0
+14,8,6,2,False,percent_merge,Melissa Gilbert; Roshon Fegan,Melissa Gilbert; Roshon Fegan,Roshon Fegan; Melissa Gilbert,Roshon Fegan; Melissa Gilbert,False,True,True,True,1.0,1.0,1.0,1.0
+14,9,4,1,False,percent_merge,Maria Menounos,Katherine Jenkins,Maria Menounos,Maria Menounos,True,False,True,True,0.0,0.0,1.0,1.0
+14,10,3,0,True,finale,Donald Driver; Katherine Jenkins; William Levy,,,,False,False,False,False,,,,
+15,1,13,1,False,percent_merge,Pamela Anderson,Pamela Anderson,Pamela Anderson,Pamela Anderson,False,True,True,True,1.0,1.0,1.0,1.0
+15,2,12,1,False,percent_merge,Joey Fatone,Kirstie Alley,Joey Fatone,Joey Fatone,True,False,True,True,0.0,0.0,1.0,1.0
+15,3,11,2,False,percent_merge,Drew Lachey; Helio Castroneves,Drew Lachey; Bristol Palin,Drew Lachey; Helio Castroneves,Drew Lachey; Helio Castroneves,True,False,True,True,0.3333333333333333,0.3333333333333333,1.0,1.0
+15,4,9,1,False,percent_merge,Bristol Palin,Kirstie Alley,Bristol Palin,Bristol Palin,True,False,True,True,0.0,0.0,1.0,1.0
+15,5,8,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+15,6,8,1,False,percent_merge,Sabrina Bryan,Emmitt Smith,Sabrina Bryan,Sabrina Bryan,True,False,True,True,0.0,0.0,1.0,1.0
+15,7,7,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+15,8,7,2,False,percent_merge,Gilles Marini; Kirstie Alley,Kirstie Alley; Shawn Johnson,Kirstie Alley; Gilles Marini,Kirstie Alley; Gilles Marini,True,False,True,True,0.3333333333333333,0.3333333333333333,1.0,1.0
+15,9,5,2,False,percent_merge,Apolo Anton Ohno; Emmitt Smith,Emmitt Smith; Apolo Anton Ohno,Apolo Anton Ohno; Emmitt Smith,Apolo Anton Ohno; Emmitt Smith,False,True,True,True,1.0,1.0,1.0,1.0
+15,10,3,0,True,finale,Kelly Monaco; Melissa Rycroft; Shawn Johnson,,,,False,False,False,False,,,,
+16,1,12,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+16,2,12,1,False,percent_merge,Dorothy Hamill,Dorothy Hamill,Dorothy Hamill,Dorothy Hamill,False,True,True,True,1.0,1.0,1.0,1.0
+16,3,11,1,False,percent_merge,Wynonna Judd,Wynonna Judd,Wynonna Judd,Wynonna Judd,False,True,True,True,1.0,1.0,1.0,1.0
+16,4,10,1,False,percent_merge,Lisa Vanderpump,Lisa Vanderpump,Lisa Vanderpump,Lisa Vanderpump,False,True,True,True,1.0,1.0,1.0,1.0
+16,5,9,1,False,percent_merge,D. L. Hughley,D. L. Hughley,D. L. Hughley,D. L. Hughley,False,True,True,True,1.0,1.0,1.0,1.0
+16,6,8,1,False,percent_merge,Victor Ortiz,Victor Ortiz,Victor Ortiz,Victor Ortiz,False,True,True,True,1.0,1.0,1.0,1.0
+16,7,7,1,False,percent_merge,Andy Dick,Andy Dick,Andy Dick,Andy Dick,False,True,True,True,1.0,1.0,1.0,1.0
+16,8,6,1,False,percent_merge,Sean Lowe,Sean Lowe,Sean Lowe,Sean Lowe,False,True,True,True,1.0,1.0,1.0,1.0
+16,9,5,1,False,percent_merge,Ingo Rademacher,Ingo Rademacher,Ingo Rademacher,Ingo Rademacher,False,True,True,True,1.0,1.0,1.0,1.0
+16,10,4,0,True,finale,Alexandra Raisman; Jacoby Jones; Kellie Pickler; Zendaya,,,,False,False,False,False,,,,
+17,1,12,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+17,2,12,1,False,percent_merge,Keyshawn Johnson,Bill Nye,Keyshawn Johnson,Keyshawn Johnson,True,False,True,True,0.0,0.0,1.0,1.0
+17,3,11,1,False,percent_merge,Bill Nye,Bill Nye,Bill Nye,Bill Nye,False,True,True,True,1.0,1.0,1.0,1.0
+17,4,10,1,False,percent_merge,Valerie Harper,Valerie Harper,Valerie Harper,Valerie Harper,False,True,True,True,1.0,1.0,1.0,1.0
+17,5,9,1,False,percent_merge,Christina Milian,Amber Riley,Christina Milian,Christina Milian,True,False,True,True,0.0,0.0,1.0,1.0
+17,6,8,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+17,7,8,1,False,percent_merge,"Nicole ""Snooki"" Polizzi",Leah Remini,"Nicole ""Snooki"" Polizzi","Nicole ""Snooki"" Polizzi",True,False,True,True,0.0,0.0,1.0,1.0
+17,8,7,1,False,percent_merge,Brant Daugherty,Bill Engvall,Brant Daugherty,Brant Daugherty,True,False,True,True,0.0,0.0,1.0,1.0
+17,9,6,1,False,percent_merge,Elizabeth Berkley Lauren,Amber Riley,Elizabeth Berkley Lauren,Elizabeth Berkley Lauren,True,False,True,True,0.0,0.0,1.0,1.0
+17,10,5,1,False,percent_merge,Leah Remini,Bill Engvall,Leah Remini,Leah Remini,True,False,True,True,0.0,0.0,1.0,1.0
+17,11,4,0,True,finale,Amber Riley; Bill Engvall; Corbin Bleu; Jack Osbourne,,,,False,False,False,False,,,,
+18,1,12,1,False,percent_merge,Diana Nyad,Billy Dee Williams,Diana Nyad,Diana Nyad,True,False,True,True,0.0,0.0,1.0,1.0
+18,2,11,2,False,percent_merge,Billy Dee Williams; Sean Avery,Sean Avery; Billy Dee Williams,Sean Avery; Billy Dee Williams,Sean Avery; Billy Dee Williams,False,True,True,True,1.0,1.0,1.0,1.0
+18,3,9,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+18,4,9,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+18,5,9,1,False,percent_merge,Cody Simpson,Cody Simpson,Cody Simpson,Cody Simpson,False,True,True,True,1.0,1.0,1.0,1.0
+18,6,8,1,False,percent_merge,Drew Carey,Drew Carey,Drew Carey,Drew Carey,False,True,True,True,1.0,1.0,1.0,1.0
+18,7,7,1,False,percent_merge,NeNe Leakes,NeNe Leakes,NeNe Leakes,NeNe Leakes,False,True,True,True,1.0,1.0,1.0,1.0
+18,8,6,1,False,percent_merge,Danica McKellar,Candace Cameron Bure,Danica McKellar,Danica McKellar,True,False,True,True,0.0,0.0,1.0,1.0
+18,9,5,1,False,percent_merge,Charlie White,Charlie White,Charlie White,Charlie White,False,True,True,True,1.0,1.0,1.0,1.0
+18,10,4,0,True,finale,Amy Purdy; Candace Cameron Bure; James Maslow; Meryl Davis,,,,False,False,False,False,,,,
+19,1,13,1,False,percent_merge,Lolo Jones,Betsey Johnson,Lolo Jones,Lolo Jones,True,False,True,True,0.0,0.0,1.0,1.0
+19,2,12,1,False,percent_merge,Tavis Smiley,Michael Waltrip,Tavis Smiley,Tavis Smiley,True,False,True,True,0.0,0.0,1.0,1.0
+19,3,11,1,False,percent_merge,Randy Couture,Randy Couture,Randy Couture,Randy Couture,False,True,True,True,1.0,1.0,1.0,1.0
+19,4,10,1,False,percent_merge,Betsey Johnson,Michael Waltrip,Betsey Johnson,Betsey Johnson,True,False,True,True,0.0,0.0,1.0,1.0
+19,5,9,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+19,6,9,1,False,percent_merge,Jonathan Bennett,Tommy Chong,Jonathan Bennett,Jonathan Bennett,True,False,True,True,0.0,0.0,1.0,1.0
+19,7,8,1,False,percent_merge,Antonio Sabato Jr.,Michael Waltrip,Antonio Sabato Jr.,Antonio Sabato Jr.,True,False,True,True,0.0,0.0,1.0,1.0
+19,8,7,1,False,percent_merge,Michael Waltrip,Michael Waltrip,Michael Waltrip,Michael Waltrip,False,True,True,True,1.0,1.0,1.0,1.0
+19,9,6,1,False,percent_merge,Lea Thompson,Tommy Chong,Lea Thompson,Lea Thompson,True,False,True,True,0.0,0.0,1.0,1.0
+19,10,5,1,False,percent_merge,Tommy Chong,Tommy Chong,Tommy Chong,Tommy Chong,False,True,True,True,1.0,1.0,1.0,1.0
+19,11,4,0,True,finale,Alfonso Ribeiro; Bethany Mota; Janel Parrish; Sadie Robertson,,,,False,False,False,False,,,,
+20,1,12,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+20,2,12,1,False,percent_merge,Redfoo,Charlotte McKinney,Redfoo,Redfoo,True,False,True,True,0.0,0.0,1.0,1.0
+20,3,11,1,False,percent_merge,Charlotte McKinney,Charlotte McKinney,Charlotte McKinney,Charlotte McKinney,False,True,True,True,1.0,1.0,1.0,1.0
+20,4,10,1,False,percent_merge,Michael Sam,Suzanne Somers,Michael Sam,Michael Sam,True,False,True,True,0.0,0.0,1.0,1.0
+20,5,9,1,False,percent_merge,Suzanne Somers,Chris Soules,Suzanne Somers,Suzanne Somers,True,False,True,True,0.0,0.0,1.0,1.0
+20,6,8,1,False,percent_merge,Patti LaBelle,Robert Herjavec,Patti LaBelle,Patti LaBelle,True,False,True,True,0.0,0.0,1.0,1.0
+20,7,7,1,False,percent_merge,Willow Shields,Chris Soules,Willow Shields,Willow Shields,True,False,True,True,0.0,0.0,1.0,1.0
+20,8,6,2,False,percent_merge,Chris Soules; Robert Herjavec,Robert Herjavec; Noah Galloway,Robert Herjavec; Chris Soules,Robert Herjavec; Chris Soules,True,False,True,True,0.3333333333333333,0.3333333333333333,1.0,1.0
+20,9,4,1,False,percent_merge,Nastia Liukin,Noah Galloway,Nastia Liukin,Nastia Liukin,True,False,True,True,0.0,0.0,1.0,1.0
+20,10,3,0,True,finale,Noah Galloway; Riker Lynch; Rumer Willis,,,,False,False,False,False,,,,
+21,1,13,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+21,2,13,3,False,percent_merge,Chaka Khan; Kim Zolciak-Biermann; Victor Espinoza,Chaka Khan; Victor Espinoza; Gary Busey,Chaka Khan; Victor Espinoza; Kim Zolciak-Biermann,Chaka Khan; Victor Espinoza; Kim Zolciak-Biermann,True,False,True,True,0.5,0.5,1.0,1.0
+21,3,10,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+21,4,10,1,False,percent_merge,Gary Busey,Gary Busey,Gary Busey,Gary Busey,False,True,True,True,1.0,1.0,1.0,1.0
+21,5,9,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+21,6,9,1,False,percent_merge,Paula Deen,Paula Deen,Paula Deen,Paula Deen,False,True,True,True,1.0,1.0,1.0,1.0
+21,7,8,1,False,percent_merge,Hayes Grier,Nick Carter,Hayes Grier,Hayes Grier,True,False,True,True,0.0,0.0,1.0,1.0
+21,8,7,1,False,percent_merge,Andy Grammer,Andy Grammer,Andy Grammer,Andy Grammer,False,True,True,True,1.0,1.0,1.0,1.0
+21,9,6,2,False,percent_merge,Alexa PenaVega; Tamar Braxton,Tamar Braxton; Carlos PenaVega,Alexa PenaVega; Tamar Braxton,Alexa PenaVega; Tamar Braxton,True,False,True,True,0.3333333333333333,0.3333333333333333,1.0,1.0
+21,10,4,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+21,11,4,0,True,finale,Alek Skarlatos; Bindi Irwin; Carlos PenaVega; Nick Carter,,,,False,False,False,False,,,,
+22,1,12,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+22,2,12,1,False,percent_merge,Geraldo Rivera,Geraldo Rivera,Geraldo Rivera,Geraldo Rivera,False,True,True,True,1.0,1.0,1.0,1.0
+22,3,11,1,False,percent_merge,Mischa Barton,Mischa Barton,Mischa Barton,Mischa Barton,False,True,True,True,1.0,1.0,1.0,1.0
+22,4,10,1,False,percent_merge,Marla Maples,Doug Flutie,Marla Maples,Marla Maples,True,False,True,True,0.0,0.0,1.0,1.0
+22,5,9,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+22,6,9,1,False,percent_merge,Doug Flutie,Doug Flutie,Doug Flutie,Doug Flutie,False,True,True,True,1.0,1.0,1.0,1.0
+22,7,8,2,False,percent_merge,Kim Fields; Von Miller,Kim Fields; Jodie Sweetin,Kim Fields; Von Miller,Kim Fields; Von Miller,True,False,True,True,0.3333333333333333,0.3333333333333333,1.0,1.0
+22,8,6,1,False,percent_merge,Jodie Sweetin,Antonio Brown,Jodie Sweetin,Jodie Sweetin,True,False,True,True,0.0,0.0,1.0,1.0
+22,9,5,2,False,percent_merge,Antonio Brown; Wanya Morris,Antonio Brown; Ginger Zee,Antonio Brown; Wanya Morris,Antonio Brown; Wanya Morris,True,False,True,True,0.3333333333333333,0.3333333333333333,1.0,1.0
+22,10,3,0,True,finale,Ginger Zee; Nyle DiMarco; Paige VanZant,,,,False,False,False,False,,,,
+23,1,13,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+23,2,13,1,False,percent_merge,Jake T. Austin,Jake T. Austin,Jake T. Austin,Jake T. Austin,False,True,True,True,1.0,1.0,1.0,1.0
+23,3,12,1,False,percent_merge,Rick Perry,Rick Perry,Rick Perry,Rick Perry,False,True,True,True,1.0,1.0,1.0,1.0
+23,4,11,2,False,percent_merge,Babyface; Vanilla Ice,Babyface; Ryan Lochte,Babyface; Vanilla Ice,Babyface; Vanilla Ice,True,False,True,True,0.3333333333333333,0.3333333333333333,1.0,1.0
+23,5,9,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+23,6,9,1,False,percent_merge,Amber Rose,Amber Rose,Amber Rose,Amber Rose,False,True,True,True,1.0,1.0,1.0,1.0
+23,7,8,1,False,percent_merge,Maureen McCormick,Maureen McCormick,Maureen McCormick,Maureen McCormick,False,True,True,True,1.0,1.0,1.0,1.0
+23,8,7,1,False,percent_merge,Ryan Lochte,Marilu Henner,Ryan Lochte,Ryan Lochte,True,False,True,True,0.0,0.0,1.0,1.0
+23,9,6,1,False,percent_merge,Marilu Henner,Marilu Henner,Marilu Henner,Marilu Henner,False,True,True,True,1.0,1.0,1.0,1.0
+23,10,5,1,False,percent_merge,Terra Jole,Jana Kramer,Terra Jole,Terra Jole,True,False,True,True,0.0,0.0,1.0,1.0
+23,11,4,0,True,finale,Calvin Johnson Jr.; James Hinchcliffe; Jana Kramer; Laurie Hernandez,,,,False,False,False,False,,,,
+24,1,12,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+24,2,12,1,False,percent_merge,Chris Kattan,Chris Kattan,Chris Kattan,Chris Kattan,False,True,True,True,1.0,1.0,1.0,1.0
+24,3,11,1,False,percent_merge,Charo,Charo,Charo,Charo,False,True,True,True,1.0,1.0,1.0,1.0
+24,4,10,1,False,percent_merge,Mr. T,Mr. T,Mr. T,Mr. T,False,True,True,True,1.0,1.0,1.0,1.0
+24,5,9,1,False,percent_merge,Erika Jayne,David Ross,Erika Jayne,Erika Jayne,True,False,True,True,0.0,0.0,1.0,1.0
+24,6,8,1,False,percent_merge,Heather Morris,Nick Viall,Heather Morris,Heather Morris,True,False,True,True,0.0,0.0,1.0,1.0
+24,7,7,2,False,percent_merge,Nancy Kerrigan; Nick Viall,Bonner Bolton; David Ross,Nancy Kerrigan; Nick Viall,Nancy Kerrigan; Nick Viall,True,False,True,True,0.0,0.0,1.0,1.0
+24,8,5,1,False,percent_merge,Bonner Bolton,Bonner Bolton,Bonner Bolton,Bonner Bolton,False,True,True,True,1.0,1.0,1.0,1.0
+24,9,4,1,False,percent_merge,Simone Biles,Normani,Simone Biles,Simone Biles,True,False,True,True,0.0,0.0,1.0,1.0
+24,10,3,0,True,finale,David Ross; Normani; Rashad Jennings,,,,False,False,False,False,,,,
+25,1,13,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+25,2,13,2,False,percent_merge,Barbara Corcoran; Debbie Gibson,Barbara Corcoran; Nick Lachey,Barbara Corcoran; Debbie Gibson,Barbara Corcoran; Debbie Gibson,True,False,True,True,0.3333333333333333,0.3333333333333333,1.0,1.0
+25,3,11,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+25,4,11,1,False,percent_merge,Derek Fisher,Derek Fisher,Derek Fisher,Derek Fisher,False,True,True,True,1.0,1.0,1.0,1.0
+25,5,10,1,False,percent_merge,Sasha Pieterse,Sasha Pieterse,Sasha Pieterse,Sasha Pieterse,False,True,True,True,1.0,1.0,1.0,1.0
+25,6,9,1,False,percent_merge,Nick Lachey,Nick Lachey,Nick Lachey,Nick Lachey,False,True,True,True,1.0,1.0,1.0,1.0
+25,7,8,2,False,percent_merge,Nikki Bella; Vanessa Lachey,Nikki Bella; Terrell Owens,Nikki Bella; Vanessa Lachey,Nikki Bella; Vanessa Lachey,True,False,True,True,0.3333333333333333,0.3333333333333333,1.0,1.0
+25,8,6,1,False,percent_merge,Terrell Owens,Drew Scott,Terrell Owens,Terrell Owens,True,False,True,True,0.0,0.0,1.0,1.0
+25,9,5,1,False,percent_merge,Victoria Arlen,Drew Scott,Victoria Arlen,Victoria Arlen,True,False,True,True,0.0,0.0,1.0,1.0
+25,10,4,0,True,finale,Drew Scott; Frankie Muniz; Jordan Fisher; Lindsey Stirling,,,,False,False,False,False,,,,
+26,1,10,2,False,percent_merge,Jamie Anderson; Johnny Damon,Kareem Abdul-Jabbar; Johnny Damon,Jamie Anderson; Johnny Damon,Jamie Anderson; Johnny Damon,True,False,True,True,0.3333333333333333,0.3333333333333333,1.0,1.0
+26,2,8,2,False,percent_merge,Arike Ogunbowale; Kareem Abdul-Jabbar,Kareem Abdul-Jabbar; Arike Ogunbowale,Kareem Abdul-Jabbar; Arike Ogunbowale,Kareem Abdul-Jabbar; Arike Ogunbowale,False,True,True,True,1.0,1.0,1.0,1.0
+26,3,6,3,False,percent_merge,Chris Mazdzer; Jennie Finch Daigle; Mirai Nagasu,Jennie Finch Daigle; Chris Mazdzer; Mirai Nagasu,Jennie Finch Daigle; Chris Mazdzer; Mirai Nagasu,Jennie Finch Daigle; Chris Mazdzer; Mirai Nagasu,False,True,True,True,1.0,1.0,1.0,1.0
+26,4,3,0,True,finale,Adam Rippon; Josh Norman; Tonya Harding,,,,False,False,False,False,,,,
+27,1,13,1,False,percent_merge,Nikki Glaser,Nikki Glaser,Nikki Glaser,Nikki Glaser,False,True,True,True,1.0,1.0,1.0,1.0
+27,2,12,1,False,percent_merge,Danelle Umstead,Joe Amabile,Danelle Umstead,Danelle Umstead,True,False,True,True,0.0,0.0,1.0,1.0
+27,3,11,1,False,percent_merge,Nancy McKeon,Joe Amabile,Nancy McKeon,Nancy McKeon,True,False,True,True,0.0,0.0,1.0,1.0
+27,4,10,1,False,percent_merge,Tinashe,Bobby Bones,Tinashe,Tinashe,True,False,True,True,0.0,0.0,1.0,1.0
+27,5,9,0,False,percent_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+27,6,9,1,False,percent_merge,Mary Lou Retton,Joe Amabile,Mary Lou Retton,Mary Lou Retton,True,False,True,True,0.0,0.0,1.0,1.0
+27,7,8,2,False,percent_merge,DeMarcus Ware; John Schneider,DeMarcus Ware; John Schneider,John Schneider; DeMarcus Ware,John Schneider; DeMarcus Ware,False,True,True,True,1.0,1.0,1.0,1.0
+27,8,6,2,False,percent_merge,Joe Amabile; Juan Pablo Di Pace,Joe Amabile; Milo Manheim,Joe Amabile; Juan Pablo Di Pace,Joe Amabile; Juan Pablo Di Pace,True,False,True,True,0.3333333333333333,0.3333333333333333,1.0,1.0
+27,9,4,0,True,finale,Alexis Ren; Bobby Bones; Evanna Lynch; Milo Manheim,,,,False,False,False,False,,,,
+28,1,12,0,False,rank_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+28,2,12,2,False,rank_merge,Mary Wilson; Ray Lewis,Mary Wilson; Ray Lewis,Mary Wilson; Ray Lewis,Mary Wilson; Ray Lewis,False,True,True,True,1.0,1.0,1.0,1.0
+28,3,10,0,False,rank_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+28,4,10,1,False,rank_merge,Lamar Odom,Lamar Odom,Lamar Odom,Lamar Odom,False,True,True,True,1.0,1.0,1.0,1.0
+28,5,9,0,False,rank_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+28,6,9,1,False,rank_merge,Sailor Brinkley-Cook,Sean Spicer,Sailor Brinkley-Cook,Sean Spicer,True,False,True,False,0.0,0.0,1.0,0.0
+28,7,8,1,False,rank_merge,Karamo Brown,Sean Spicer,Karamo Brown,Sean Spicer,True,False,True,False,0.0,0.0,1.0,0.0
+28,8,7,1,False,rank_merge,Kate Flannery,Sean Spicer,Kate Flannery,Sean Spicer,True,False,True,False,0.0,0.0,1.0,0.0
+28,9,6,1,False,rank_merge,Sean Spicer,Sean Spicer,Sean Spicer,Sean Spicer,False,True,True,True,1.0,1.0,1.0,1.0
+28,10,5,1,False,rank_merge,James Van Der Beek,James Van Der Beek,James Van Der Beek,James Van Der Beek,False,True,True,True,1.0,1.0,1.0,1.0
+28,11,4,0,True,finale,Ally Brooke; Hannah Brown; Kel Mitchell; Lauren Alaina,,,,False,False,False,False,,,,
+29,1,15,0,False,rank_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+29,2,15,1,False,rank_merge,Charles Oakley,Charles Oakley,Charles Oakley,Charles Oakley,False,True,True,True,1.0,1.0,1.0,1.0
+29,3,14,1,False,rank_merge,Carole Baskin,Carole Baskin,Carole Baskin,Carole Baskin,False,True,True,True,1.0,1.0,1.0,1.0
+29,4,13,1,False,rank_merge,Anne Heche,Anne Heche,Anne Heche,Anne Heche,False,True,True,True,1.0,1.0,1.0,1.0
+29,5,12,1,False,rank_merge,Jesse Metcalfe,Jesse Metcalfe,Jesse Metcalfe,Jesse Metcalfe,False,True,True,True,1.0,1.0,1.0,1.0
+29,6,11,1,False,rank_merge,Veron Davis,Veron Davis,Veron Davis,Veron Davis,False,True,True,True,1.0,1.0,1.0,1.0
+29,7,10,2,False,rank_merge,Jeannie Mai; Monica Aldama,Monica Aldama; Jeannie Mai,Monica Aldama; Jeannie Mai,Monica Aldama; Jeannie Mai,False,True,True,True,1.0,1.0,1.0,1.0
+29,8,8,1,False,rank_merge,Chrishell Stause,Chrishell Stause,Chrishell Stause,Chrishell Stause,False,True,True,True,1.0,1.0,1.0,1.0
+29,9,7,1,False,rank_merge,AJ McLean,AJ McLean,AJ McLean,AJ McLean,False,True,True,True,1.0,1.0,1.0,1.0
+29,10,6,2,False,rank_merge,Johnny Weir; Skai Jackson,Johnny Weir; Skai Jackson,Johnny Weir; Skai Jackson,Johnny Weir; Skai Jackson,False,True,True,True,1.0,1.0,1.0,1.0
+29,11,4,0,True,finale,Justina Machado; Kaitlyn Bristowe; Nelly; Nev Schulman,,,,False,False,False,False,,,,
+30,1,15,0,False,rank_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+30,2,15,1,False,rank_merge,Martin Kove,Martin Kove,Martin Kove,Martin Kove,False,True,True,True,1.0,1.0,1.0,1.0
+30,3,14,1,False,rank_merge,Christine Chiu,Cody Rigsby,Christine Chiu,Cody Rigsby,True,False,True,False,0.0,0.0,1.0,0.0
+30,4,13,2,False,rank_merge,Brian Austin Green; Matt James,Brian Austin Green; Matt James,Brian Austin Green; Matt James,Brian Austin Green; Matt James,False,True,True,True,1.0,1.0,1.0,1.0
+30,5,11,1,False,rank_merge,Melanie C,Iman Shumpert,Melanie C,Iman Shumpert,True,False,True,False,0.0,0.0,1.0,0.0
+30,6,10,1,False,rank_merge,Kenya Moore,Kenya Moore,Kenya Moore,Kenya Moore,False,True,True,True,1.0,1.0,1.0,1.0
+30,7,9,1,False,rank_merge,"Mike ""The Miz"" Mizanin","Mike ""The Miz"" Mizanin","Mike ""The Miz"" Mizanin","Mike ""The Miz"" Mizanin",False,True,True,True,1.0,1.0,1.0,1.0
+30,8,8,2,False,rank_merge,Jimmie Allen; Olivia Jade,Jimmie Allen; Olivia Jade,Olivia Jade; Jimmie Allen,Jimmie Allen; Olivia Jade,False,True,True,True,1.0,1.0,1.0,1.0
+30,9,6,2,False,rank_merge,Melora Hardin; Suni Lee,Melora Hardin; Suni Lee,Melora Hardin; Suni Lee,Melora Hardin; Suni Lee,False,True,True,True,1.0,1.0,1.0,1.0
+30,10,4,0,True,finale,Amanda Kloots; Cody Rigsby; Iman Shumpert; JoJo Siwa,,,,False,False,False,False,,,,
+31,1,16,1,False,rank_merge,Jason Lewis,Jason Lewis,Jason Lewis,Jason Lewis,False,True,True,True,1.0,1.0,1.0,1.0
+31,2,15,1,False,rank_merge,Teresa Giudice,Cheryl Ladd,Teresa Giudice,Cheryl Ladd,True,False,True,False,0.0,0.0,1.0,0.0
+31,3,14,1,False,rank_merge,Cheryl Ladd,Cheryl Ladd,Cheryl Ladd,Cheryl Ladd,False,True,True,True,1.0,1.0,1.0,1.0
+31,4,13,1,False,rank_merge,Sam Champion,Sam Champion,Sam Champion,Sam Champion,False,True,True,True,1.0,1.0,1.0,1.0
+31,5,12,2,False,rank_merge,Joseph Baena; Selma Blair,Joseph Baena; Vinny Guadagnino,Selma Blair; Joseph Baena,Joseph Baena; Vinny Guadagnino,True,False,True,False,0.3333333333333333,0.3333333333333333,1.0,0.3333333333333333
+31,6,10,1,False,rank_merge,Jessie James Decker,Jessie James Decker,Jessie James Decker,Jessie James Decker,False,True,True,True,1.0,1.0,1.0,1.0
+31,7,9,1,False,rank_merge,Jordin Sparks,Jordin Sparks,Jordin Sparks,Jordin Sparks,False,True,True,True,1.0,1.0,1.0,1.0
+31,8,8,2,False,rank_merge,Heidi D'Amelio; Vinny Guadagnino,Vinny Guadagnino; Heidi D'Amelio,Heidi D'Amelio; Vinny Guadagnino,Vinny Guadagnino; Heidi D'Amelio,False,True,True,True,1.0,1.0,1.0,1.0
+31,9,6,2,False,rank_merge,Daniel Durant; Trevor Donovan,Trevor Donovan; Daniel Durant,Trevor Donovan; Daniel Durant,Trevor Donovan; Daniel Durant,False,True,True,True,1.0,1.0,1.0,1.0
+31,10,4,0,True,finale,Charli D'Amelio; Gabby Windey; Shangela; Wayne Brady,,,,False,False,False,False,,,,
+32,1,14,1,False,rank_merge,Matt Walsh,Matt Walsh,Matt Walsh,Matt Walsh,False,True,True,True,1.0,1.0,1.0,1.0
+32,2,13,1,False,rank_merge,Jamie Lynn Spears,Mauricio Umansky,Jamie Lynn Spears,Mauricio Umansky,True,False,True,False,0.0,0.0,1.0,0.0
+32,3,12,1,False,rank_merge,Tyson Beckford,Tyson Beckford,Tyson Beckford,Tyson Beckford,False,True,True,True,1.0,1.0,1.0,1.0
+32,4,11,1,False,rank_merge,Adrian Peterson,Mauricio Umansky,Adrian Peterson,Mauricio Umansky,True,False,True,False,0.0,0.0,1.0,0.0
+32,5,10,1,False,rank_merge,Mira Sorvino,Harry Jowsey,Mira Sorvino,Harry Jowsey,True,False,True,False,0.0,0.0,1.0,0.0
+32,6,9,1,False,rank_merge,Mauricio Umansky,Harry Jowsey,Mauricio Umansky,Harry Jowsey,True,False,True,False,0.0,0.0,1.0,0.0
+32,7,8,1,False,rank_merge,Lele Pons,Harry Jowsey,Lele Pons,Harry Jowsey,True,False,True,False,0.0,0.0,1.0,0.0
+32,8,7,1,False,rank_merge,Barry Williams,Harry Jowsey,Barry Williams,Harry Jowsey,True,False,True,False,0.0,0.0,1.0,0.0
+32,9,6,1,False,rank_merge,Harry Jowsey,Harry Jowsey,Harry Jowsey,Harry Jowsey,False,True,True,True,1.0,1.0,1.0,1.0
+32,10,5,0,False,rank_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+32,11,5,0,True,finale,Alyson Hannigan; Ariana Madix; Charity Lawson; Jason Mraz; Xochitl Gomez,,,,False,False,False,False,,,,
+33,1,13,0,False,rank_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+33,2,13,2,False,rank_merge,Anna Delvey; Tori Spelling,Anna Delvey; Eric Roberts,Anna Delvey; Tori Spelling,Anna Delvey; Eric Roberts,True,False,True,False,0.3333333333333333,0.3333333333333333,1.0,0.3333333333333333
+33,3,11,2,False,rank_merge,Eric Roberts; Reginald VelJohnson,Reginald VelJohnson; Eric Roberts,Reginald VelJohnson; Eric Roberts,Reginald VelJohnson; Eric Roberts,False,True,True,True,1.0,1.0,1.0,1.0
+33,4,9,1,False,rank_merge,Brooks Nader,Dwight Howard ,Brooks Nader,Dwight Howard ,True,False,True,False,0.0,0.0,1.0,0.0
+33,5,8,1,False,rank_merge,Phaedra Parks,Phaedra Parks,Phaedra Parks,Phaedra Parks,False,True,True,True,1.0,1.0,1.0,1.0
+33,6,7,1,False,rank_merge,Jenn Tran,Stephen Nedoroscik,Jenn Tran,Stephen Nedoroscik,True,False,True,False,0.0,0.0,1.0,0.0
+33,7,6,1,False,rank_merge,Dwight Howard ,Dwight Howard ,Dwight Howard ,Dwight Howard ,False,True,True,True,1.0,1.0,1.0,1.0
+33,8,5,0,False,rank_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+33,9,5,0,True,finale,Chandler Kinney; Danny Amendola; Ilona Maher; Joey Graziadei; Stephen Nedoroscik,,,,False,False,False,False,,,,
+34,1,14,0,False,rank_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+34,2,14,2,False,rank_merge,Baron Davis; Corey Feldman,Corey Feldman; Baron Davis,Corey Feldman; Baron Davis,Corey Feldman; Baron Davis,False,True,True,True,1.0,1.0,1.0,1.0
+34,3,12,1,False,rank_merge,Lauren Jauregui,Lauren Jauregui,Lauren Jauregui,Lauren Jauregui,False,True,True,True,1.0,1.0,1.0,1.0
+34,4,11,1,False,rank_merge,Hilaria Baldwin,Andy Richter,Hilaria Baldwin,Andy Richter,True,False,True,False,0.0,0.0,1.0,0.0
+34,5,10,0,False,rank_merge,,,,,False,True,True,True,1.0,1.0,1.0,1.0
+34,6,10,1,False,rank_merge,Scott Hoying,Scott Hoying,Scott Hoying,Scott Hoying,False,True,True,True,1.0,1.0,1.0,1.0
+34,7,9,1,False,rank_merge,Jen Affleck,Andy Richter,Jen Affleck,Andy Richter,True,False,True,False,0.0,0.0,1.0,0.0
+34,8,8,1,False,rank_merge,Danielle Fishel,Danielle Fishel,Danielle Fishel,Danielle Fishel,False,True,True,True,1.0,1.0,1.0,1.0
+34,9,7,1,False,rank_merge,Andy Richter,Andy Richter,Andy Richter,Andy Richter,False,True,True,True,1.0,1.0,1.0,1.0
+34,10,6,1,False,rank_merge,Whitney Leavitt,Elaine Hendrix,Whitney Leavitt,Elaine Hendrix,True,False,True,False,0.0,0.0,1.0,0.0
+34,11,5,0,True,finale,Alix Earle; Dylan Efron; Elaine Hendrix; Jordan Chiles; Robert Irwin,,,,False,False,False,False,,,,

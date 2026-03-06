@@ -1,0 +1,366 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage[margin=1in]{geometry}
+\usepackage{enumitem}
+
+\title{Dancing With The Stars: Mathematical Modeling Framework}
+\author{Modeling Documentation}
+\date{}
+
+\begin{document}
+\maketitle
+\tableofcontents
+\newpage
+
+%==============================================================================
+\section{Introduction}
+%==============================================================================
+
+\subsection{Problem Setting}
+
+In Dancing With The Stars (DWTS), each week celebrities perform dances and receive:
+\begin{itemize}[noitemsep]
+    \item \textbf{Judge scores}: A panel of experts scores each couple (e.g., 1--10 per judge).
+    \item \textbf{Fan votes}: Viewers vote by phone or online. The total fan votes are \emph{confidential}.
+\end{itemize}
+
+The combined judge and fan input determines which couple is eliminated. Two methods have been used to combine them:
+\begin{enumerate}[noitemsep]
+    \item \textbf{Rank method} (Seasons 1, 2, 28--34): Combine by ranks.
+    \item \textbf{Percent method} (Seasons 3--27): Combine by percentages.
+\end{enumerate}
+
+\subsection{Data}
+
+We use two datasets:
+\begin{itemize}[noitemsep]
+    \item \textbf{Processed data}: 421 celebrity-season records with judge scores, age, industry, state weight, ballroom partner, etc.
+    \item \textbf{Fan vote estimates}: Per-week estimates of fan share and fan votes for each contestant. The estimates are validated against actual elimination outcomes. Fan vote estimates are used for judge vs fan impact analysis.
+\end{itemize}
+
+%==============================================================================
+\section{Voting Methods: Mathematical Formulation}
+%==============================================================================
+
+Let $n$ denote the number of contestants in a given week. For contestant $i \in \{1,\ldots,n\}$:
+\begin{itemize}[noitemsep]
+    \item $s_i$ = total judge score
+    \item $v_i$ = fan votes (estimated)
+\end{itemize}
+
+\subsection{Rank Method}
+
+\textbf{Idea}: Rank judges and fans separately. Lower rank = better (1st place = 1, 2nd = 2, etc.). Add the two ranks; the contestant with the \emph{highest} combined rank is eliminated.
+
+\textbf{Definitions}:
+\begin{align}
+    r^{\text{judge}}_i &= \text{rank of } s_i \text{ among } (s_1,\ldots,s_n), \quad \text{1 = highest score} \\
+    r^{\text{fan}}_i   &= \text{rank of } v_i \text{ among } (v_1,\ldots,v_n), \quad \text{1 = most votes}
+\end{align}
+
+Using \emph{min} for ties (e.g., two tied for 2nd both get rank 2):
+\begin{equation}
+    r^{\text{judge}}_i = 1 + \sum_{j \neq i} \mathbb{I}(s_j > s_i), \qquad
+    r^{\text{fan}}_i = 1 + \sum_{j \neq i} \mathbb{I}(v_j > v_i)
+\end{equation}
+
+\textbf{Combined rank}:
+\begin{equation}
+    R_i = r^{\text{judge}}_i + r^{\text{fan}}_i
+\end{equation}
+
+\textbf{Elimination rule}: Contestant $i^*$ is eliminated where
+\begin{equation}
+    i^* = \arg\max_i R_i
+\end{equation}
+
+\textbf{Example} (Season 1, Week 4): Rachel Hunter had judge rank 2 and fan rank 4, so $R = 6$ (highest) and was eliminated. Kelly Monaco had judge rank 1 and fan rank 3, so $R = 4$ (best among survivors).
+
+\subsection{Percent Method}
+
+\textbf{Idea}: Convert judge scores and fan votes to percentages. Add them. The contestant with the \emph{lowest} combined percentage is eliminated.
+
+\textbf{Definitions}:
+\begin{align}
+    p^{\text{judge}}_i &= \frac{s_i}{\sum_{j=1}^n s_j} \in [0,1], \qquad
+    p^{\text{fan}}_i   = \frac{v_i}{\sum_{j=1}^n v_j} \in [0,1]
+\end{align}
+
+\textbf{Combined percent}:
+\begin{equation}
+    P_i = p^{\text{judge}}_i + p^{\text{fan}}_i
+\end{equation}
+
+\textbf{Elimination rule}: Contestant $i^*$ is eliminated where
+\begin{equation}
+    i^* = \arg\min_i P_i
+\end{equation}
+
+\textbf{Example} (Season 5, Week 9): Jennie Garth had the lowest $P_i = 35.8\%$ and was eliminated.
+
+%==============================================================================
+\section{Impact Modeling: Framework}
+%==============================================================================
+
+We model how \textbf{celebrity characteristics} and \textbf{pro dancers} affect performance. Let:
+\begin{itemize}[noitemsep]
+    \item $\mathbf{x}_i \in \mathbb{R}^p$ = feature vector for contestant $i$
+    \item $y_i$ = outcome (e.g., average judge score or mean fan share)
+\end{itemize}
+
+We use three complementary models and compare their feature importances.
+
+%------------------------------------------------------------------------------
+\subsection{Feature Vector}
+%------------------------------------------------------------------------------
+
+For each celebrity-season $i$:
+\begin{equation}
+    \mathbf{x}_i = \big( \underbrace{\text{age\_norm}_i, \text{season}_i, \text{state\_weight}_i}_{\text{continuous}}, \;
+    \underbrace{\text{partner\_mean}_i}_{\text{target encoding}}, \;
+    \underbrace{\mathbb{I}(\text{industry}=k)}_{k=1,\ldots,11} \big)
+\end{equation}
+
+\textbf{Partner target encoding} (leave-one-out to avoid leakage):
+\begin{equation}
+    \text{partner\_mean}_i = \frac{1}{|\mathcal{P}_i|-1} \sum_{j \in \mathcal{P}_i, j \neq i} y_j
+\end{equation}
+where $\mathcal{P}_i$ = set of contestants with the same ballroom partner as $i$. If $|\mathcal{P}_i| = 1$, we use the global mean $\bar{y}$. For partners with $< 3$ appearances, we smooth: $\frac{\text{partner\_mean}_i + \bar{y}}{2}$.
+
+%------------------------------------------------------------------------------
+\subsection{Model 1: Ridge Regression (Mixed Effects Fallback)}
+%------------------------------------------------------------------------------
+
+When a mixed-effects model fails (e.g., singular matrix), we use Ridge regression:
+\begin{equation}
+    \min_{\boldsymbol{\beta}} \;\; \sum_{i=1}^n (y_i - \mathbf{x}_i^\top \boldsymbol{\beta})^2 + \lambda \|\boldsymbol{\beta}\|_2^2
+\end{equation}
+
+The closed-form solution is
+\begin{equation}
+    \hat{\boldsymbol{\beta}} = (\mathbf{X}^\top \mathbf{X} + \lambda \mathbf{I})^{-1} \mathbf{X}^\top \mathbf{y}
+\end{equation}
+
+\textbf{Feature importance}: $|\hat{\beta}_j|$ (or $|\hat{\beta}_j| / \text{SE}(\hat{\beta}_j)$ when using mixed effects).
+
+%------------------------------------------------------------------------------
+\subsection{Model 2: XGBoost}
+%------------------------------------------------------------------------------
+
+XGBoost fits an additive model of regression trees:
+\begin{equation}
+    \hat{y}_i = \sum_{k=1}^{K} f_k(\mathbf{x}_i), \quad f_k \in \mathcal{F}
+\end{equation}
+where $\mathcal{F}$ is the space of regression trees.
+
+Each tree $f_k$ is learned by minimizing a regularized objective:
+\begin{equation}
+    \mathcal{L} = \sum_{i=1}^n \ell(y_i, \hat{y}_i) + \sum_{k=1}^K \Omega(f_k)
+\end{equation}
+with $\ell$ = squared error and $\Omega(f_k) = \gamma T + \frac{1}{2}\lambda \sum_{t=1}^T w_t^2$ (T = number of leaves, $w_t$ = leaf weights).
+
+\textbf{Feature importance (gain)}: For each feature $j$, sum the gain at every split where $j$ is used:
+\begin{equation}
+    \text{Imp}_j^{\text{XGB}} = \frac{1}{K} \sum_{k=1}^K \sum_{\text{splits } s \text{ on } j} \left[ \frac{G_L^2}{H_L + \lambda} + \frac{G_R^2}{H_R + \lambda} - \frac{(G_L+G_R)^2}{H_L+H_R + \lambda} \right]
+\end{equation}
+where $G_L, G_R$ are sums of gradients and $H_L, H_R$ sums of Hessians in left/right child.
+
+%------------------------------------------------------------------------------
+\subsection{Model 3: Random Forest}
+%------------------------------------------------------------------------------
+
+A Random Forest is an ensemble of $B$ trees, each trained on a bootstrap sample with random feature subsets:
+\begin{equation}
+    \hat{y}_i = \frac{1}{B} \sum_{b=1}^B T_b(\mathbf{x}_i)
+\end{equation}
+
+\textbf{Feature importance (Gini)}: For each tree, sum the decrease in Gini impurity when splitting on feature $j$:
+\begin{equation}
+    \text{Imp}_j^{\text{RF}} = \frac{1}{B} \sum_{b=1}^B \sum_{\text{nodes split on } j} \Delta\text{Gini}
+\end{equation}
+
+We also use \textbf{out-of-bag (OOB)} evaluation: each tree is evaluated on samples not in its bootstrap sample, giving an unbiased estimate of generalization.
+
+%------------------------------------------------------------------------------
+\subsection{Integrated Importance}
+%------------------------------------------------------------------------------
+
+We normalize each model's importance to $[0,1]$ and average:
+\begin{equation}
+    \text{Imp}_j^{\text{int}} = \frac{1}{3} \left( Z(\text{Imp}_j^{\text{ME}}) + Z(\text{Imp}_j^{\text{XGB}}) + Z(\text{Imp}_j^{\text{RF}}) \right)
+\end{equation}
+where $Z(x) = (x - x_{\min}) / (x_{\max} - x_{\min})$.
+
+\textbf{Consistency}: Kendall's W measures rank agreement across the three models. With our data, $W = 1.0$ (perfect agreement), indicating robust consensus on feature importance ranking.
+
+%------------------------------------------------------------------------------
+\subsection{Dimension-Level Grouped Importance}
+%------------------------------------------------------------------------------
+
+Features are grouped into five interpretable dimensions: age, season, region (state\_weight), partner, and industry. Industry is represented by 11 one-hot dummies; we treat it as a single dimension by summing their importances:
+\begin{equation}
+    \text{Imp}_D^{\text{RF}} = \sum_{j \in \mathcal{I}_D} \text{Imp}_j^{\text{RF}}
+\end{equation}
+where $\mathcal{I}_D$ is the set of feature indices belonging to dimension $D$. For industry, $\mathcal{I}_{\text{industry}} = \{j : \text{feature } j \text{ is an industry dummy}\}$.
+
+This yields dimension-level importance: age, season, region, partner, industry. Individual profession importances remain available in a separate table for within-dimension comparison.
+
+%==============================================================================
+\section{Judge Scores vs Fan Votes: Same Impact?}
+%==============================================================================
+
+We ask: \emph{Do age, industry, and pro dancers affect judge scores and fan votes in the same way?}
+
+\subsection{Setup}
+
+\begin{itemize}[noitemsep]
+    \item \textbf{Model A (Judge)}: Predict $y_i^{\text{judge}} = \text{avg\_score}_i$ (mean of non-zero weekly judge totals).
+    \item \textbf{Model B (Fan)}: Predict $y_i^{\text{fan}} = \text{mean\_fan\_share}_i$ (mean fan share over weeks contested).
+\end{itemize}
+
+Both use the same feature set $\mathbf{x}_i$ and Random Forest. We obtain:
+\begin{equation}
+    \mathbf{Imp}^{\text{judge}} = (\text{Imp}_1^{\text{judge}}, \ldots, \text{Imp}_p^{\text{judge}}), \quad
+    \mathbf{Imp}^{\text{fan}} = (\text{Imp}_1^{\text{fan}}, \ldots, \text{Imp}_p^{\text{fan}})
+\end{equation}
+
+\subsection{Comparison}
+
+\textbf{Spearman correlation}:
+\begin{equation}
+    \rho = \text{Spearman}(\mathbf{Imp}^{\text{judge}}, \mathbf{Imp}^{\text{fan}})
+\end{equation}
+
+With our data (corrected fan vote estimates), $\rho \approx 0.88$: high agreement. This indicates that celebrity characteristics and pro dancers affect judge scores and fan votes in \emph{partially} the same way.
+
+\textbf{Difference}:
+\begin{equation}
+    \Delta_j = \text{Imp}_j^{\text{judge}} - \text{Imp}_j^{\text{fan}}
+\end{equation}
+Positive $\Delta_j$: feature $j$ matters more for judges; negative: more for fans.
+
+\textbf{Industry dimension grouped importance}:
+\begin{equation}
+    \text{Imp}_{\text{industry}}^{\text{judge}} = \sum_{j \in \mathcal{I}_{\text{industry}}} \text{Imp}_j^{\text{judge}}, \quad
+    \text{Imp}_{\text{industry}}^{\text{fan}} = \sum_{j \in \mathcal{I}_{\text{industry}}} \text{Imp}_j^{\text{fan}}
+\end{equation}
+Empirically: Judge $\approx 0.13$, Fan $\approx 0.11$ (industry matters slightly more for judges).
+
+\textbf{Partner one-hot analysis}: A separate model uses partner one-hot encoding (instead of partner\_mean) to identify which specific pro partners have the largest impact on judge scores and fan votes. Results are reported in a separate table (\texttt{partner\_individual\_impact.csv}).
+
+\textbf{Empirical results}:
+\begin{itemize}[noitemsep]
+    \item \textbf{Judge model $R^2$}: $\approx 0.91$; \textbf{Fan model $R^2$}: $\approx 0.87$
+    \item \textbf{Feature importance Spearman $\rho$}: $\approx 0.88$
+    \item \textbf{Judge-favored}: partner\_mean, industry\_Social Media Personality, age\_normalized
+    \item \textbf{Fan-favored}: season, industry\_Model, industry\_Singer/Rapper
+\end{itemize}
+
+%==============================================================================
+\section{Region Impact (state\_weight)}
+%==============================================================================
+
+We test whether \textbf{region} (state\_weight: celebrity's home state population share) affects judge scores and fan votes. Hypothesis: higher state\_weight $\rightarrow$ larger regional audience $\rightarrow$ more potential fan votes.
+
+\subsection{Methodology}
+
+\begin{enumerate}[noitemsep]
+    \item \textbf{Correlation}: Pearson and Spearman between state\_weight and avg\_score / mean\_fan\_share, with $p$-value.
+    \item \textbf{Simple linear regression}: Marginal effect of state\_weight $+0.01$ on outcomes.
+    \item \textbf{RF feature importance}: state\_weight importance in Judge and Fan models (controlling for age, season, partner, industry).
+\end{enumerate}
+
+\subsection{Results}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{lcc}
+\toprule
+Metric & Judge Score & Fan Share \\
+\midrule
+Pearson $r$ & $-0.0647$ & $-0.0810$ \\
+$p$-value & 0.1855 (n.s.) & 0.1139 (n.s.) \\
+Spearman $\rho$ & $-0.0503$ & $-0.0954$ \\
+Regression ($+0.01$) & avg\_score $\approx -0.086$ & mean\_fan\_share $\approx -0.0009$ \\
+RF importance & 0.1319 & 0.1322 \\
+\bottomrule
+\end{tabular}
+\caption{Region (state\_weight) impact. n.s. = not significant.}
+\end{table}
+
+\subsection{Conclusion}
+
+state\_weight has \textbf{no significant} correlation with judge scores or fan votes ($p > 0.05$). Marginal effects are small and negative, contrary to the ``hometown advantage'' hypothesis. RF importance is $\approx 13\%$ in both models; similar impact, not stronger for fan votes.
+
+%==============================================================================
+\section{Summary of Notation}
+%==============================================================================
+
+\begin{table}[h]
+\centering
+\begin{tabular}{ll}
+\toprule
+Symbol & Meaning \\
+\midrule
+$n$ & Number of contestants (in a week or dataset) \\
+$s_i$ & Total judge score for contestant $i$ \\
+$v_i$ & Fan votes for contestant $i$ \\
+$r^{\text{judge}}_i, r^{\text{fan}}_i$ & Judge and fan ranks (1 = best) \\
+$R_i$ & Combined rank ($r^{\text{judge}}_i + r^{\text{fan}}_i$) \\
+$p^{\text{judge}}_i, p^{\text{fan}}_i$ & Judge and fan percentages \\
+$P_i$ & Combined percent \\
+$\mathbf{x}_i$ & Feature vector \\
+$y_i$ & Target (avg score or mean fan share) \\
+$\boldsymbol{\beta}$ & Regression coefficients \\
+$\lambda$ & Regularization strength \\
+$\text{Imp}_j$ & Importance of feature $j$ \\
+$\text{Imp}_D$ & Dimension-level grouped importance (sum over features in dimension $D$) \\
+$\mathcal{I}_D$ & Set of feature indices belonging to dimension $D$ \\
+$\rho$ & Spearman correlation (judge vs fan importance) \\
+\bottomrule
+\end{tabular}
+\caption{Notation summary}
+\end{table}
+
+%==============================================================================
+\section{Data Summary (Reference)}
+%==============================================================================
+
+\subsection{Integrated Modeling (Judge Scores)}
+
+\begin{itemize}[noitemsep]
+    \item \textbf{Samples}: 421 celebrity-season records
+    \item \textbf{Features}: 15 (age\_normalized, season, state\_weight, partner\_mean\_score, 11 industry dummies)
+    \item \textbf{Random Forest OOB $R^2$}: $\approx 0.30$
+    \item \textbf{Kendall's W} (three-model rank agreement): $1.0$
+    \item \textbf{XGB-RF Spearman correlation}: $\approx 0.87$
+    \item \textbf{Dimension-level importance (RF)}: age $>$ partner $>$ season $>$ region $>$ industry (industry $\approx 0.08$, summed over 11 profession dummies)
+\end{itemize}
+
+\textbf{Note}: Voting method comparison (Rank vs Percent) is not performed. \texttt{placement} = final season ranking (1=champion, 2=runner-up, \ldots) per celebrity-season. Fan vote estimates are used for judge vs fan impact analysis.
+
+\subsection{Judge vs Fan Impact}
+
+\begin{itemize}[noitemsep]
+    \item \textbf{Judge model $R^2$}: $\approx 0.91$
+    \item \textbf{Fan model $R^2$}: $\approx 0.87$
+    \item \textbf{Feature importance Spearman $\rho$}: $\approx 0.88$
+    \item \textbf{Industry dimension grouped importance}: Judge $\approx 0.13$, Fan $\approx 0.11$ (Judge $>$ Fan)
+    \item \textbf{Judge-favored features}: partner\_mean, industry\_Social Media Personality, age\_normalized
+    \item \textbf{Fan-favored features}: season, industry\_Model, industry\_Singer/Rapper
+    \item \textbf{Partner one-hot}: Separate table identifies which specific pro partners have the largest impact on judge scores vs fan votes
+\end{itemize}
+
+\subsection{Region Impact (state\_weight)}
+
+\begin{itemize}[noitemsep]
+    \item \textbf{Pearson $r$}: Judge $-0.0647$ ($p=0.19$), Fan $-0.0810$ ($p=0.11$) -- not significant
+    \item \textbf{RF importance}: Judge 0.1319, Fan 0.1322 ($\approx 13\%$ each)
+    \item \textbf{Conclusion}: No significant region effect; weak/negative marginal effects
+\end{itemize}
+
+\end{document}

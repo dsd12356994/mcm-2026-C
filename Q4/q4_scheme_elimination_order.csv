@@ -1,0 +1,904 @@
+scheme,season,week,eliminated
+A_fair_first,1,2,Evander Holyfield
+A_fair_first,1,3,Kelly Monaco
+A_fair_first,1,4,Joey McIntyre
+A_fair_first,1,5,John O'Hurley
+B_exciting_first,1,2,Trista Sutter
+B_exciting_first,1,3,Evander Holyfield
+B_exciting_first,1,4,Rachel Hunter
+B_exciting_first,1,5,Joey McIntyre
+B_exciting_first,1,6,John O'Hurley
+B_exciting_first,1,6,Kelly Monaco
+C_compromise,1,2,Kelly Monaco
+C_compromise,1,3,Evander Holyfield
+C_compromise,1,4,Joey McIntyre
+C_compromise,1,5,John O'Hurley
+A_fair_first,2,2,Master P
+A_fair_first,2,3,Jerry Rice
+A_fair_first,2,4,George Hamilton
+A_fair_first,2,5,Tia Carrere
+A_fair_first,2,6,Lisa Rinna
+A_fair_first,2,7,Drew Lachey
+A_fair_first,2,8,Stacy Keibler
+B_exciting_first,2,2,Master P
+B_exciting_first,2,3,Jerry Rice
+B_exciting_first,2,4,George Hamilton
+B_exciting_first,2,5,Tia Carrere
+B_exciting_first,2,6,Lisa Rinna
+B_exciting_first,2,7,Drew Lachey
+B_exciting_first,2,8,Stacy Keibler
+C_compromise,2,2,Master P
+C_compromise,2,3,Jerry Rice
+C_compromise,2,4,George Hamilton
+C_compromise,2,5,Tia Carrere
+C_compromise,2,6,Lisa Rinna
+C_compromise,2,7,Drew Lachey
+C_compromise,2,8,Stacy Keibler
+A_fair_first,3,1,Tucker Carlson
+A_fair_first,3,2,Jerry Springer
+A_fair_first,3,3,Emmitt Smith
+A_fair_first,3,4,Sara Evans
+A_fair_first,3,5,Joey Lawrence
+A_fair_first,3,5,Willa Ford
+A_fair_first,3,7,Monique Coleman
+A_fair_first,3,8,Mario Lopez
+B_exciting_first,3,1,Tucker Carlson
+B_exciting_first,3,2,Shanna Moakler
+B_exciting_first,3,3,Harry Hamlin
+B_exciting_first,3,4,Vivica A. Fox
+B_exciting_first,3,5,Willa Ford
+B_exciting_first,3,5,Sara Evans
+B_exciting_first,3,7,Jerry Springer
+B_exciting_first,3,8,Monique Coleman
+B_exciting_first,3,9,Joey Lawrence
+B_exciting_first,3,10,Emmitt Smith
+B_exciting_first,3,10,Mario Lopez
+C_compromise,3,1,Tucker Carlson
+C_compromise,3,2,Jerry Springer
+C_compromise,3,3,Emmitt Smith
+C_compromise,3,4,Sara Evans
+C_compromise,3,5,Joey Lawrence
+C_compromise,3,5,Willa Ford
+C_compromise,3,7,Monique Coleman
+C_compromise,3,8,Mario Lopez
+A_fair_first,4,2,Clyde Drexler
+A_fair_first,4,3,John Ratzenberger
+A_fair_first,4,4,Leeza Gibbons
+A_fair_first,4,5,Billy Ray Cyrus
+A_fair_first,4,6,Heather Mills
+A_fair_first,4,7,Apolo Anton Ohno
+A_fair_first,4,8,Ian Ziering
+A_fair_first,4,9,Joey Fatone
+A_fair_first,4,10,Laila Ali
+B_exciting_first,4,2,Paulina Porizkova
+B_exciting_first,4,3,Shandi Finnessey
+B_exciting_first,4,4,Leeza Gibbons
+B_exciting_first,4,5,Clyde Drexler
+B_exciting_first,4,6,Heather Mills
+B_exciting_first,4,7,John Ratzenberger
+B_exciting_first,4,8,Billy Ray Cyrus
+B_exciting_first,4,9,Ian Ziering
+B_exciting_first,4,10,Laila Ali
+B_exciting_first,4,10,Joey Fatone
+B_exciting_first,4,10,Apolo Anton Ohno
+C_compromise,4,2,Clyde Drexler
+C_compromise,4,3,John Ratzenberger
+C_compromise,4,4,Leeza Gibbons
+C_compromise,4,5,Billy Ray Cyrus
+C_compromise,4,6,Heather Mills
+C_compromise,4,7,Apolo Anton Ohno
+C_compromise,4,8,Ian Ziering
+C_compromise,4,9,Joey Fatone
+C_compromise,4,10,Laila Ali
+A_fair_first,5,1,Josie Maran
+A_fair_first,5,2,Wayne Newton
+A_fair_first,5,3,Mark Cuban
+A_fair_first,5,4,Floyd Mayweather Jr. 
+A_fair_first,5,5,Marie Osmond
+A_fair_first,5,6,Jane Seymour
+A_fair_first,5,7,Cameron Mathison
+A_fair_first,5,8,Jennie Garth
+A_fair_first,5,9,Mel B
+A_fair_first,5,10,Helio Castroneves
+B_exciting_first,5,1,Josie Maran
+B_exciting_first,5,2,Albert Reed
+B_exciting_first,5,3,Wayne Newton
+B_exciting_first,5,4,Floyd Mayweather Jr. 
+B_exciting_first,5,5,Mark Cuban
+B_exciting_first,5,6,Sabrina Bryan
+B_exciting_first,5,7,Jane Seymour
+B_exciting_first,5,8,Cameron Mathison
+B_exciting_first,5,9,Jennie Garth
+B_exciting_first,5,10,Marie Osmond
+B_exciting_first,5,10,Helio Castroneves
+B_exciting_first,5,10,Mel B
+C_compromise,5,1,Josie Maran
+C_compromise,5,2,Wayne Newton
+C_compromise,5,3,Mark Cuban
+C_compromise,5,4,Floyd Mayweather Jr. 
+C_compromise,5,5,Marie Osmond
+C_compromise,5,6,Jane Seymour
+C_compromise,5,7,Cameron Mathison
+C_compromise,5,8,Jennie Garth
+C_compromise,5,9,Mel B
+C_compromise,5,10,Helio Castroneves
+A_fair_first,6,2,Monica Seles
+A_fair_first,6,2,Steve Guttenberg
+A_fair_first,6,3,Marissa Jaret Winokur
+A_fair_first,6,4,Adam Carolla
+A_fair_first,6,5,Priscilla Presley
+A_fair_first,6,6,Marlee Matlin
+A_fair_first,6,7,Cristian de la Fuente
+A_fair_first,6,8,Jason Taylor
+A_fair_first,6,9,Kristi Yamaguchi
+B_exciting_first,6,2,Monica Seles
+B_exciting_first,6,2,Penn Jillette
+B_exciting_first,6,3,Steve Guttenberg
+B_exciting_first,6,4,Adam Carolla
+B_exciting_first,6,5,Priscilla Presley
+B_exciting_first,6,6,Marlee Matlin
+B_exciting_first,6,7,Shannon Elizabeth
+B_exciting_first,6,8,Mario
+B_exciting_first,6,9,Marissa Jaret Winokur
+B_exciting_first,6,10,Cristian de la Fuente
+B_exciting_first,6,10,Jason Taylor
+B_exciting_first,6,10,Kristi Yamaguchi
+C_compromise,6,2,Monica Seles
+C_compromise,6,2,Steve Guttenberg
+C_compromise,6,3,Marissa Jaret Winokur
+C_compromise,6,4,Adam Carolla
+C_compromise,6,5,Priscilla Presley
+C_compromise,6,6,Marlee Matlin
+C_compromise,6,7,Cristian de la Fuente
+C_compromise,6,8,Jason Taylor
+C_compromise,6,9,Kristi Yamaguchi
+A_fair_first,7,1,Jeffrey Ross
+A_fair_first,7,1,Cloris Leachman
+A_fair_first,7,2,Rocco DiSpirito
+A_fair_first,7,2,Kim Kardashian
+A_fair_first,7,4,Maurice Greene
+A_fair_first,7,5,Lance Bass
+A_fair_first,7,6,Cody Linley
+A_fair_first,7,7,Warren Sapp
+A_fair_first,7,8,Brooke Burke
+B_exciting_first,7,1,Jeffrey Ross
+B_exciting_first,7,1,Ted McGinley
+B_exciting_first,7,2,Misty May-Treanor
+B_exciting_first,7,2,Kim Kardashian
+B_exciting_first,7,4,Rocco DiSpirito
+B_exciting_first,7,5,Toni Braxton
+B_exciting_first,7,6,Cloris Leachman
+B_exciting_first,7,7,Susan Lucci
+B_exciting_first,7,8,Maurice Greene
+B_exciting_first,7,9,Cody Linley
+B_exciting_first,7,10,Lance Bass
+B_exciting_first,7,10,Warren Sapp
+B_exciting_first,7,10,Brooke Burke
+C_compromise,7,1,Jeffrey Ross
+C_compromise,7,1,Cloris Leachman
+C_compromise,7,2,Kim Kardashian
+C_compromise,7,2,Rocco DiSpirito
+C_compromise,7,4,Maurice Greene
+C_compromise,7,5,Lance Bass
+C_compromise,7,6,Cody Linley
+C_compromise,7,7,Warren Sapp
+C_compromise,7,8,Brooke Burke
+A_fair_first,8,2,Steve-O
+A_fair_first,8,3,Steve Wozniak
+A_fair_first,8,4,Holly Madison
+A_fair_first,8,4,Lawrence Taylor
+A_fair_first,8,5,Ty Murray
+A_fair_first,8,6,Chuck Wicks
+A_fair_first,8,7,Lil' Kim
+A_fair_first,8,8,Melissa Rycroft
+A_fair_first,8,9,Shawn Johnson
+A_fair_first,8,10,Gilles Marini
+B_exciting_first,8,2,Belinda Carlisle
+B_exciting_first,8,3,Denise Richards
+B_exciting_first,8,4,Steve Wozniak
+B_exciting_first,8,4,Holly Madison
+B_exciting_first,8,5,David Alan Grier
+B_exciting_first,8,6,Steve-O
+B_exciting_first,8,7,Lawrence Taylor
+B_exciting_first,8,8,Chuck Wicks
+B_exciting_first,8,9,Lil' Kim
+B_exciting_first,8,10,Ty Murray
+C_compromise,8,2,Steve-O
+C_compromise,8,3,Steve Wozniak
+C_compromise,8,4,Holly Madison
+C_compromise,8,4,Lawrence Taylor
+C_compromise,8,5,Ty Murray
+C_compromise,8,6,Chuck Wicks
+C_compromise,8,7,Lil' Kim
+C_compromise,8,8,Melissa Rycroft
+C_compromise,8,9,Shawn Johnson
+C_compromise,8,10,Gilles Marini
+A_fair_first,9,1,Macy Gray
+A_fair_first,9,1,Ashley Hamiliton
+A_fair_first,9,2,Kathy Ireland
+A_fair_first,9,3,Michael Irvin
+A_fair_first,9,3,Tom DeLay
+A_fair_first,9,4,Louie Vito
+A_fair_first,9,5,Natalie Coughlin
+A_fair_first,9,6,Melissa Joan Hart
+A_fair_first,9,6,Kelly Osbourne
+A_fair_first,9,7,Mark Dacascos
+A_fair_first,9,7,Mya
+A_fair_first,9,8,Aaron Carter
+A_fair_first,9,9,Donny Osmond
+B_exciting_first,9,1,Macy Gray
+B_exciting_first,9,1,Ashley Hamiliton
+B_exciting_first,9,2,Kathy Ireland
+B_exciting_first,9,3,Debi Mazar
+B_exciting_first,9,3,Tom DeLay
+B_exciting_first,9,4,Chuck Liddell
+B_exciting_first,9,5,Natalie Coughlin
+B_exciting_first,9,6,Louie Vito
+B_exciting_first,9,6,Melissa Joan Hart
+B_exciting_first,9,7,Mark Dacascos
+B_exciting_first,9,7,Michael Irvin
+B_exciting_first,9,8,Aaron Carter
+B_exciting_first,9,9,Joanna Krupa
+B_exciting_first,9,10,Kelly Osbourne
+B_exciting_first,9,10,Mya
+B_exciting_first,9,10,Donny Osmond
+C_compromise,9,1,Macy Gray
+C_compromise,9,1,Ashley Hamiliton
+C_compromise,9,2,Kathy Ireland
+C_compromise,9,3,Michael Irvin
+C_compromise,9,3,Tom DeLay
+C_compromise,9,4,Louie Vito
+C_compromise,9,5,Natalie Coughlin
+C_compromise,9,6,Melissa Joan Hart
+C_compromise,9,6,Kelly Osbourne
+C_compromise,9,7,Mark Dacascos
+C_compromise,9,7,Mya
+C_compromise,9,8,Aaron Carter
+C_compromise,9,9,Donny Osmond
+A_fair_first,10,2,Buzz Aldrin
+A_fair_first,10,3,Kate Gosselin
+A_fair_first,10,4,Aiden Turner
+A_fair_first,10,5,Chad Ochocinco
+A_fair_first,10,6,Jake Pavelka
+A_fair_first,10,7,Niecy Nash
+A_fair_first,10,8,Erin Andrews
+A_fair_first,10,9,Nicole Scherzinger
+A_fair_first,10,10,Evan Lysacek
+B_exciting_first,10,2,Shannen Doherty
+B_exciting_first,10,3,Buzz Aldrin
+B_exciting_first,10,4,Aiden Turner
+B_exciting_first,10,5,Kate Gosselin
+B_exciting_first,10,6,Jake Pavelka
+B_exciting_first,10,7,Pamela Anderson
+B_exciting_first,10,8,Niecy Nash
+B_exciting_first,10,9,Chad Ochocinco
+B_exciting_first,10,10,Evan Lysacek
+B_exciting_first,10,10,Erin Andrews
+B_exciting_first,10,10,Nicole Scherzinger
+C_compromise,10,2,Buzz Aldrin
+C_compromise,10,3,Kate Gosselin
+C_compromise,10,4,Aiden Turner
+C_compromise,10,5,Chad Ochocinco
+C_compromise,10,6,Jake Pavelka
+C_compromise,10,7,Niecy Nash
+C_compromise,10,8,Erin Andrews
+C_compromise,10,9,Nicole Scherzinger
+C_compromise,10,10,Evan Lysacek
+A_fair_first,11,1,David Hasselhoff
+A_fair_first,11,2,Michael Bolton
+A_fair_first,11,3,Margaret Cho
+A_fair_first,11,4,The Situation
+A_fair_first,11,5,Bristol Palin
+A_fair_first,11,6,Kurt Warner
+A_fair_first,11,7,Kyle Massey
+A_fair_first,11,8,Brandy
+A_fair_first,11,9,Jennifer Grey
+B_exciting_first,11,1,David Hasselhoff
+B_exciting_first,11,2,Michael Bolton
+B_exciting_first,11,3,Margaret Cho
+B_exciting_first,11,4,The Situation
+B_exciting_first,11,5,Florence Henderson
+B_exciting_first,11,6,Audrina Patridge
+B_exciting_first,11,7,Rick Fox
+B_exciting_first,11,8,Kurt Warner
+B_exciting_first,11,9,Brandy
+B_exciting_first,11,10,Bristol Palin
+B_exciting_first,11,10,Kyle Massey
+B_exciting_first,11,10,Jennifer Grey
+C_compromise,11,1,David Hasselhoff
+C_compromise,11,2,Michael Bolton
+C_compromise,11,3,Margaret Cho
+C_compromise,11,4,The Situation
+C_compromise,11,5,Bristol Palin
+C_compromise,11,6,Kurt Warner
+C_compromise,11,7,Kyle Massey
+C_compromise,11,8,Brandy
+C_compromise,11,9,Jennifer Grey
+A_fair_first,12,2,Mike Catherwood
+A_fair_first,12,3,Wendy Williams
+A_fair_first,12,4,Kendra Wilkinson
+A_fair_first,12,5,Petra Nemcova
+A_fair_first,12,6,Chris Jericho
+A_fair_first,12,7,Romeo
+A_fair_first,12,8,Ralph Macchio
+A_fair_first,12,9,Kirstie Alley
+A_fair_first,12,10,Hines Ward
+A_fair_first,12,10,Chelsea Kane
+B_exciting_first,12,2,Mike Catherwood
+B_exciting_first,12,3,Wendy Williams
+B_exciting_first,12,4,Sugar Ray Leonard
+B_exciting_first,12,5,Petra Nemcova
+B_exciting_first,12,6,Chris Jericho
+B_exciting_first,12,7,Kendra Wilkinson
+B_exciting_first,12,8,Romeo
+B_exciting_first,12,9,Ralph Macchio
+B_exciting_first,12,10,Kirstie Alley
+B_exciting_first,12,10,Chelsea Kane
+B_exciting_first,12,10,Hines Ward
+C_compromise,12,2,Mike Catherwood
+C_compromise,12,3,Wendy Williams
+C_compromise,12,4,Kendra Wilkinson
+C_compromise,12,5,Petra Nemcova
+C_compromise,12,6,Chris Jericho
+C_compromise,12,7,Romeo
+C_compromise,12,8,Ralph Macchio
+C_compromise,12,9,Kirstie Alley
+C_compromise,12,10,Hines Ward
+C_compromise,12,10,Chelsea Kane
+A_fair_first,13,1,Metta World Peace (Ron)
+A_fair_first,13,2,Chaz Bono
+A_fair_first,13,3,Nancy Grace
+A_fair_first,13,4,Carson Kressley
+A_fair_first,13,5,Hope Solo
+A_fair_first,13,6,Rob Kardashian
+A_fair_first,13,7,David Arquette
+A_fair_first,13,8,Ricki Lake
+A_fair_first,13,9,J.R. Martinez
+B_exciting_first,13,1,Metta World Peace (Ron)
+B_exciting_first,13,2,Elisabetta Canalis
+B_exciting_first,13,3,Kristin Cavallari
+B_exciting_first,13,4,Chynna Phillips
+B_exciting_first,13,5,Carson Kressley
+B_exciting_first,13,6,Chaz Bono
+B_exciting_first,13,7,David Arquette
+B_exciting_first,13,8,Nancy Grace
+B_exciting_first,13,9,Hope Solo
+B_exciting_first,13,10,Ricki Lake
+B_exciting_first,13,10,Rob Kardashian
+B_exciting_first,13,10,J.R. Martinez
+C_compromise,13,1,Metta World Peace (Ron)
+C_compromise,13,2,Chaz Bono
+C_compromise,13,3,Nancy Grace
+C_compromise,13,4,Carson Kressley
+C_compromise,13,5,Hope Solo
+C_compromise,13,6,Rob Kardashian
+C_compromise,13,7,David Arquette
+C_compromise,13,8,Ricki Lake
+C_compromise,13,9,J.R. Martinez
+A_fair_first,14,2,Martina Navratilova
+A_fair_first,14,3,Jack Wagner
+A_fair_first,14,4,Gladys Knight
+A_fair_first,14,5,Gavin DeGraw
+A_fair_first,14,6,Roshon Fegan
+A_fair_first,14,7,Melissa Gilbert
+A_fair_first,14,8,Maria Menounos
+A_fair_first,14,8,Donald Driver
+A_fair_first,14,9,Katherine Jenkins
+A_fair_first,14,10,William Levy
+B_exciting_first,14,2,Martina Navratilova
+B_exciting_first,14,3,Jack Wagner
+B_exciting_first,14,4,Sherri Sheperd
+B_exciting_first,14,5,Gavin DeGraw
+B_exciting_first,14,6,Gladys Knight
+B_exciting_first,14,7,Jaleel White
+B_exciting_first,14,8,Melissa Gilbert
+B_exciting_first,14,8,Roshon Fegan
+B_exciting_first,14,9,Maria Menounos
+B_exciting_first,14,10,Donald Driver
+B_exciting_first,14,10,William Levy
+B_exciting_first,14,10,Katherine Jenkins
+C_compromise,14,2,Martina Navratilova
+C_compromise,14,3,Jack Wagner
+C_compromise,14,4,Gladys Knight
+C_compromise,14,5,Gavin DeGraw
+C_compromise,14,6,Roshon Fegan
+C_compromise,14,7,Melissa Gilbert
+C_compromise,14,8,Maria Menounos
+C_compromise,14,8,Donald Driver
+C_compromise,14,9,Katherine Jenkins
+C_compromise,14,10,William Levy
+A_fair_first,15,1,Pamela Anderson
+A_fair_first,15,2,Bristol Palin
+A_fair_first,15,3,Drew Lachey
+A_fair_first,15,3,Kirstie Alley
+A_fair_first,15,4,Apolo Anton Ohno
+A_fair_first,15,6,Emmitt Smith
+A_fair_first,15,8,Shawn Johnson
+A_fair_first,15,8,Kelly Monaco
+A_fair_first,15,9,Melissa Rycroft
+B_exciting_first,15,1,Pamela Anderson
+B_exciting_first,15,2,Joey Fatone
+B_exciting_first,15,3,Helio Castroneves
+B_exciting_first,15,3,Drew Lachey
+B_exciting_first,15,4,Bristol Palin
+B_exciting_first,15,6,Sabrina Bryan
+B_exciting_first,15,8,Kirstie Alley
+B_exciting_first,15,8,Gilles Marini
+B_exciting_first,15,9,Emmitt Smith
+B_exciting_first,15,9,Apolo Anton Ohno
+B_exciting_first,15,10,Shawn Johnson
+B_exciting_first,15,10,Kelly Monaco
+B_exciting_first,15,10,Melissa Rycroft
+C_compromise,15,1,Pamela Anderson
+C_compromise,15,2,Bristol Palin
+C_compromise,15,3,Drew Lachey
+C_compromise,15,3,Kirstie Alley
+C_compromise,15,4,Apolo Anton Ohno
+C_compromise,15,6,Emmitt Smith
+C_compromise,15,8,Shawn Johnson
+C_compromise,15,8,Kelly Monaco
+C_compromise,15,9,Melissa Rycroft
+A_fair_first,16,2,Dorothy Hamill
+A_fair_first,16,3,Wynonna Judd
+A_fair_first,16,4,Lisa Vanderpump
+A_fair_first,16,5,D. L. Hughley
+A_fair_first,16,6,Victor Ortiz
+A_fair_first,16,7,Andy Dick
+A_fair_first,16,8,Sean Lowe
+A_fair_first,16,9,Ingo Rademacher
+A_fair_first,16,10,Jacoby Jones
+A_fair_first,16,10,Alexandra Raisman
+A_fair_first,16,10,Kellie Pickler
+A_fair_first,16,10,Zendaya
+B_exciting_first,16,2,Dorothy Hamill
+B_exciting_first,16,3,Wynonna Judd
+B_exciting_first,16,4,Lisa Vanderpump
+B_exciting_first,16,5,D. L. Hughley
+B_exciting_first,16,6,Victor Ortiz
+B_exciting_first,16,7,Andy Dick
+B_exciting_first,16,8,Sean Lowe
+B_exciting_first,16,9,Ingo Rademacher
+B_exciting_first,16,10,Jacoby Jones
+B_exciting_first,16,10,Alexandra Raisman
+B_exciting_first,16,10,Kellie Pickler
+B_exciting_first,16,10,Zendaya
+C_compromise,16,2,Dorothy Hamill
+C_compromise,16,3,Wynonna Judd
+C_compromise,16,4,Lisa Vanderpump
+C_compromise,16,5,D. L. Hughley
+C_compromise,16,6,Victor Ortiz
+C_compromise,16,7,Andy Dick
+C_compromise,16,8,Sean Lowe
+C_compromise,16,9,Ingo Rademacher
+C_compromise,16,10,Jacoby Jones
+C_compromise,16,10,Alexandra Raisman
+C_compromise,16,10,Kellie Pickler
+C_compromise,16,10,Zendaya
+A_fair_first,17,2,Bill Nye
+A_fair_first,17,3,Valerie Harper
+A_fair_first,17,4,Bill Engvall
+A_fair_first,17,5,Leah Remini
+A_fair_first,17,7,"Nicole ""Snooki"" Polizzi"
+A_fair_first,17,8,Elizabeth Berkley Lauren
+A_fair_first,17,9,Amber Riley
+A_fair_first,17,10,Jack Osbourne
+B_exciting_first,17,2,Keyshawn Johnson
+B_exciting_first,17,3,Bill Nye
+B_exciting_first,17,4,Valerie Harper
+B_exciting_first,17,5,Christina Milian
+B_exciting_first,17,7,"Nicole ""Snooki"" Polizzi"
+B_exciting_first,17,8,Brant Daugherty
+B_exciting_first,17,9,Elizabeth Berkley Lauren
+B_exciting_first,17,10,Leah Remini
+C_compromise,17,2,Bill Nye
+C_compromise,17,3,Valerie Harper
+C_compromise,17,4,Bill Engvall
+C_compromise,17,5,Leah Remini
+C_compromise,17,7,"Nicole ""Snooki"" Polizzi"
+C_compromise,17,8,Elizabeth Berkley Lauren
+C_compromise,17,9,Amber Riley
+C_compromise,17,10,Jack Osbourne
+A_fair_first,18,1,Billy Dee Williams
+A_fair_first,18,2,Sean Avery
+A_fair_first,18,2,Drew Carey
+A_fair_first,18,5,Cody Simpson
+A_fair_first,18,6,Candace Cameron Bure
+A_fair_first,18,7,NeNe Leakes
+A_fair_first,18,8,Meryl Davis
+A_fair_first,18,9,Charlie White
+A_fair_first,18,10,James Maslow
+A_fair_first,18,10,Amy Purdy
+B_exciting_first,18,1,Diana Nyad
+B_exciting_first,18,2,Billy Dee Williams
+B_exciting_first,18,2,Sean Avery
+B_exciting_first,18,5,Cody Simpson
+B_exciting_first,18,6,Drew Carey
+B_exciting_first,18,7,NeNe Leakes
+B_exciting_first,18,8,Danica McKellar
+B_exciting_first,18,9,Charlie White
+B_exciting_first,18,10,Candace Cameron Bure
+B_exciting_first,18,10,James Maslow
+B_exciting_first,18,10,Amy Purdy
+B_exciting_first,18,10,Meryl Davis
+C_compromise,18,1,Billy Dee Williams
+C_compromise,18,2,Sean Avery
+C_compromise,18,2,Drew Carey
+C_compromise,18,5,Cody Simpson
+C_compromise,18,6,Candace Cameron Bure
+C_compromise,18,7,NeNe Leakes
+C_compromise,18,8,Meryl Davis
+C_compromise,18,9,Charlie White
+C_compromise,18,10,James Maslow
+C_compromise,18,10,Amy Purdy
+A_fair_first,19,1,Betsey Johnson
+A_fair_first,19,2,Michael Waltrip
+A_fair_first,19,3,Randy Couture
+A_fair_first,19,4,Jonathan Bennett
+A_fair_first,19,6,Antonio Sabato Jr.
+A_fair_first,19,7,Tommy Chong
+A_fair_first,19,8,Lea Thompson
+A_fair_first,19,9,Sadie Robertson
+A_fair_first,19,10,Alfonso Ribeiro
+B_exciting_first,19,1,Lolo Jones
+B_exciting_first,19,2,Tavis Smiley
+B_exciting_first,19,3,Randy Couture
+B_exciting_first,19,4,Betsey Johnson
+B_exciting_first,19,6,Jonathan Bennett
+B_exciting_first,19,7,Antonio Sabato Jr.
+B_exciting_first,19,8,Michael Waltrip
+B_exciting_first,19,9,Lea Thompson
+B_exciting_first,19,10,Tommy Chong
+C_compromise,19,1,Betsey Johnson
+C_compromise,19,2,Michael Waltrip
+C_compromise,19,3,Randy Couture
+C_compromise,19,4,Jonathan Bennett
+C_compromise,19,6,Antonio Sabato Jr.
+C_compromise,19,7,Tommy Chong
+C_compromise,19,8,Lea Thompson
+C_compromise,19,9,Sadie Robertson
+C_compromise,19,10,Alfonso Ribeiro
+A_fair_first,20,2,Chris Soules
+A_fair_first,20,3,Charlotte McKinney
+A_fair_first,20,4,Suzanne Somers
+A_fair_first,20,5,Robert Herjavec
+A_fair_first,20,6,Patti LaBelle
+A_fair_first,20,7,Rumer Willis
+A_fair_first,20,8,Noah Galloway
+A_fair_first,20,8,Nastia Liukin
+A_fair_first,20,9,Riker Lynch
+B_exciting_first,20,2,Redfoo
+B_exciting_first,20,3,Charlotte McKinney
+B_exciting_first,20,4,Michael Sam
+B_exciting_first,20,5,Suzanne Somers
+B_exciting_first,20,6,Patti LaBelle
+B_exciting_first,20,7,Willow Shields
+B_exciting_first,20,8,Robert Herjavec
+B_exciting_first,20,8,Chris Soules
+B_exciting_first,20,9,Nastia Liukin
+B_exciting_first,20,10,Noah Galloway
+B_exciting_first,20,10,Riker Lynch
+B_exciting_first,20,10,Rumer Willis
+C_compromise,20,2,Chris Soules
+C_compromise,20,3,Charlotte McKinney
+C_compromise,20,4,Suzanne Somers
+C_compromise,20,5,Robert Herjavec
+C_compromise,20,6,Patti LaBelle
+C_compromise,20,7,Rumer Willis
+C_compromise,20,8,Noah Galloway
+C_compromise,20,8,Nastia Liukin
+C_compromise,20,9,Riker Lynch
+A_fair_first,21,2,Chaka Khan
+A_fair_first,21,2,Victor Espinoza
+A_fair_first,21,2,Gary Busey
+A_fair_first,21,4,Paula Deen
+A_fair_first,21,6,Alek Skarlatos
+A_fair_first,21,7,Nick Carter
+A_fair_first,21,8,Andy Grammer
+A_fair_first,21,9,Tamar Braxton
+A_fair_first,21,9,Carlos PenaVega
+B_exciting_first,21,2,Chaka Khan
+B_exciting_first,21,2,Victor Espinoza
+B_exciting_first,21,2,Kim Zolciak-Biermann
+B_exciting_first,21,4,Gary Busey
+B_exciting_first,21,6,Paula Deen
+B_exciting_first,21,7,Hayes Grier
+B_exciting_first,21,8,Andy Grammer
+B_exciting_first,21,9,Tamar Braxton
+B_exciting_first,21,9,Alexa PenaVega
+C_compromise,21,2,Chaka Khan
+C_compromise,21,2,Gary Busey
+C_compromise,21,2,Victor Espinoza
+C_compromise,21,4,Paula Deen
+C_compromise,21,6,Alek Skarlatos
+C_compromise,21,7,Nick Carter
+C_compromise,21,8,Andy Grammer
+C_compromise,21,9,Tamar Braxton
+C_compromise,21,9,Carlos PenaVega
+A_fair_first,22,2,Geraldo Rivera
+A_fair_first,22,3,Mischa Barton
+A_fair_first,22,4,Doug Flutie
+A_fair_first,22,6,Von Miller
+A_fair_first,22,7,Jodie Sweetin
+A_fair_first,22,7,Kim Fields
+A_fair_first,22,8,Wanya Morris
+A_fair_first,22,9,Antonio Brown
+A_fair_first,22,9,Ginger Zee
+A_fair_first,22,10,Nyle DiMarco
+A_fair_first,22,10,Paige VanZant
+B_exciting_first,22,2,Geraldo Rivera
+B_exciting_first,22,3,Mischa Barton
+B_exciting_first,22,4,Marla Maples
+B_exciting_first,22,6,Doug Flutie
+B_exciting_first,22,7,Kim Fields
+B_exciting_first,22,7,Von Miller
+B_exciting_first,22,8,Jodie Sweetin
+B_exciting_first,22,9,Antonio Brown
+B_exciting_first,22,9,Wanya Morris
+B_exciting_first,22,10,Ginger Zee
+B_exciting_first,22,10,Nyle DiMarco
+B_exciting_first,22,10,Paige VanZant
+C_compromise,22,2,Geraldo Rivera
+C_compromise,22,3,Mischa Barton
+C_compromise,22,4,Doug Flutie
+C_compromise,22,6,Von Miller
+C_compromise,22,7,Jodie Sweetin
+C_compromise,22,7,Kim Fields
+C_compromise,22,8,Wanya Morris
+C_compromise,22,9,Antonio Brown
+C_compromise,22,9,Ginger Zee
+C_compromise,22,10,Nyle DiMarco
+C_compromise,22,10,Paige VanZant
+A_fair_first,23,2,Rick Perry
+A_fair_first,23,3,Vanilla Ice
+A_fair_first,23,4,Babyface
+A_fair_first,23,4,Marilu Henner
+A_fair_first,23,6,Amber Rose
+A_fair_first,23,7,Maureen McCormick
+A_fair_first,23,8,Terra Jole
+A_fair_first,23,9,James Hinchcliffe
+A_fair_first,23,10,Calvin Johnson Jr.
+B_exciting_first,23,2,Jake T. Austin
+B_exciting_first,23,3,Rick Perry
+B_exciting_first,23,4,Babyface
+B_exciting_first,23,4,Vanilla Ice
+B_exciting_first,23,6,Amber Rose
+B_exciting_first,23,7,Maureen McCormick
+B_exciting_first,23,8,Ryan Lochte
+B_exciting_first,23,9,Marilu Henner
+B_exciting_first,23,10,Terra Jole
+C_compromise,23,2,Rick Perry
+C_compromise,23,3,Vanilla Ice
+C_compromise,23,4,Babyface
+C_compromise,23,4,Marilu Henner
+C_compromise,23,6,Amber Rose
+C_compromise,23,7,Maureen McCormick
+C_compromise,23,8,Terra Jole
+C_compromise,23,9,James Hinchcliffe
+C_compromise,23,10,Calvin Johnson Jr.
+A_fair_first,24,2,Chris Kattan
+A_fair_first,24,3,Charo
+A_fair_first,24,4,Mr. T
+A_fair_first,24,5,David Ross
+A_fair_first,24,6,Nick Viall
+A_fair_first,24,7,Bonner Bolton
+A_fair_first,24,7,Nancy Kerrigan
+A_fair_first,24,8,Simone Biles
+A_fair_first,24,9,Normani
+A_fair_first,24,10,Rashad Jennings
+B_exciting_first,24,2,Chris Kattan
+B_exciting_first,24,3,Charo
+B_exciting_first,24,4,Mr. T
+B_exciting_first,24,5,Erika Jayne
+B_exciting_first,24,6,Heather Morris
+B_exciting_first,24,7,Nancy Kerrigan
+B_exciting_first,24,7,Nick Viall
+B_exciting_first,24,8,Bonner Bolton
+B_exciting_first,24,9,Simone Biles
+B_exciting_first,24,10,David Ross
+B_exciting_first,24,10,Normani
+B_exciting_first,24,10,Rashad Jennings
+C_compromise,24,2,Chris Kattan
+C_compromise,24,3,Charo
+C_compromise,24,4,Mr. T
+C_compromise,24,5,David Ross
+C_compromise,24,6,Nick Viall
+C_compromise,24,7,Bonner Bolton
+C_compromise,24,7,Nancy Kerrigan
+C_compromise,24,8,Simone Biles
+C_compromise,24,9,Normani
+C_compromise,24,10,Rashad Jennings
+A_fair_first,25,2,Barbara Corcoran
+A_fair_first,25,2,Nick Lachey
+A_fair_first,25,4,Derek Fisher
+A_fair_first,25,5,Sasha Pieterse
+A_fair_first,25,6,Drew Scott
+A_fair_first,25,7,Nikki Bella
+A_fair_first,25,7,Terrell Owens
+A_fair_first,25,8,Victoria Arlen
+A_fair_first,25,9,Frankie Muniz
+A_fair_first,25,10,Lindsey Stirling
+A_fair_first,25,10,Jordan Fisher
+B_exciting_first,25,2,Barbara Corcoran
+B_exciting_first,25,2,Debbie Gibson
+B_exciting_first,25,4,Derek Fisher
+B_exciting_first,25,5,Sasha Pieterse
+B_exciting_first,25,6,Nick Lachey
+B_exciting_first,25,7,Nikki Bella
+B_exciting_first,25,7,Vanessa Lachey
+B_exciting_first,25,8,Terrell Owens
+B_exciting_first,25,9,Victoria Arlen
+B_exciting_first,25,10,Drew Scott
+B_exciting_first,25,10,Frankie Muniz
+B_exciting_first,25,10,Jordan Fisher
+B_exciting_first,25,10,Lindsey Stirling
+C_compromise,25,2,Barbara Corcoran
+C_compromise,25,2,Nick Lachey
+C_compromise,25,4,Derek Fisher
+C_compromise,25,5,Sasha Pieterse
+C_compromise,25,6,Drew Scott
+C_compromise,25,7,Nikki Bella
+C_compromise,25,7,Terrell Owens
+C_compromise,25,8,Victoria Arlen
+C_compromise,25,9,Frankie Muniz
+C_compromise,25,10,Lindsey Stirling
+C_compromise,25,10,Jordan Fisher
+A_fair_first,26,1,Kareem Abdul-Jabbar
+A_fair_first,26,1,Johnny Damon
+A_fair_first,26,2,Jennie Finch Daigle
+A_fair_first,26,2,Josh Norman
+A_fair_first,26,3,Chris Mazdzer
+A_fair_first,26,3,Mirai Nagasu
+A_fair_first,26,3,Tonya Harding
+A_fair_first,26,4,Adam Rippon
+B_exciting_first,26,1,Jamie Anderson
+B_exciting_first,26,1,Johnny Damon
+B_exciting_first,26,2,Kareem Abdul-Jabbar
+B_exciting_first,26,2,Arike Ogunbowale
+B_exciting_first,26,3,Jennie Finch Daigle
+B_exciting_first,26,3,Chris Mazdzer
+B_exciting_first,26,3,Mirai Nagasu
+B_exciting_first,26,4,Tonya Harding
+B_exciting_first,26,4,Josh Norman
+B_exciting_first,26,4,Adam Rippon
+C_compromise,26,1,Kareem Abdul-Jabbar
+C_compromise,26,1,Johnny Damon
+C_compromise,26,2,Jennie Finch Daigle
+C_compromise,26,2,Josh Norman
+C_compromise,26,3,Chris Mazdzer
+C_compromise,26,3,Mirai Nagasu
+C_compromise,26,3,Tonya Harding
+C_compromise,26,4,Adam Rippon
+A_fair_first,27,1,Joe Amabile
+A_fair_first,27,2,Danelle Umstead
+A_fair_first,27,3,John Schneider
+A_fair_first,27,4,Bobby Bones
+A_fair_first,27,6,Mary Lou Retton
+A_fair_first,27,7,DeMarcus Ware
+A_fair_first,27,7,Alexis Ren
+A_fair_first,27,8,Milo Manheim
+A_fair_first,27,8,Evanna Lynch
+B_exciting_first,27,1,Nikki Glaser
+B_exciting_first,27,2,Danelle Umstead
+B_exciting_first,27,3,Nancy McKeon
+B_exciting_first,27,4,Tinashe
+B_exciting_first,27,6,Mary Lou Retton
+B_exciting_first,27,7,John Schneider
+B_exciting_first,27,7,DeMarcus Ware
+B_exciting_first,27,8,Joe Amabile
+B_exciting_first,27,8,Juan Pablo Di Pace
+B_exciting_first,27,9,Bobby Bones
+B_exciting_first,27,9,Alexis Ren
+B_exciting_first,27,9,Evanna Lynch
+B_exciting_first,27,9,Milo Manheim
+C_compromise,27,1,Joe Amabile
+C_compromise,27,2,Danelle Umstead
+C_compromise,27,3,John Schneider
+C_compromise,27,4,Bobby Bones
+C_compromise,27,6,Mary Lou Retton
+C_compromise,27,7,DeMarcus Ware
+C_compromise,27,7,Alexis Ren
+C_compromise,27,8,Milo Manheim
+C_compromise,27,8,Evanna Lynch
+A_fair_first,28,4,Lamar Odom
+A_fair_first,28,7,Sean Spicer
+A_fair_first,28,8,Lauren Alaina
+A_fair_first,28,9,Hannah Brown
+A_fair_first,28,10,James Van Der Beek
+B_exciting_first,28,4,Lamar Odom
+B_exciting_first,28,7,Karamo Brown
+B_exciting_first,28,8,Kate Flannery
+B_exciting_first,28,9,Sean Spicer
+B_exciting_first,28,10,James Van Der Beek
+C_compromise,28,4,Lamar Odom
+C_compromise,28,7,Kate Flannery
+C_compromise,28,8,Sean Spicer
+C_compromise,28,9,Lauren Alaina
+C_compromise,28,10,James Van Der Beek
+A_fair_first,29,9,Nelly
+A_fair_first,29,10,Skai Jackson
+A_fair_first,29,10,Johnny Weir
+B_exciting_first,29,9,AJ McLean
+B_exciting_first,29,10,Skai Jackson
+B_exciting_first,29,10,Johnny Weir
+C_compromise,29,9,Nelly
+C_compromise,29,10,Skai Jackson
+C_compromise,29,10,Johnny Weir
+A_fair_first,30,7,Iman Shumpert
+A_fair_first,30,8,Jimmie Allen
+A_fair_first,30,8,Olivia Jade
+A_fair_first,30,10,Cody Rigsby
+A_fair_first,30,10,Amanda Kloots
+A_fair_first,30,10,JoJo Siwa
+B_exciting_first,30,7,Iman Shumpert
+B_exciting_first,30,8,Jimmie Allen
+B_exciting_first,30,8,Olivia Jade
+B_exciting_first,30,10,Cody Rigsby
+B_exciting_first,30,10,Amanda Kloots
+B_exciting_first,30,10,JoJo Siwa
+C_compromise,30,7,Iman Shumpert
+C_compromise,30,8,Jimmie Allen
+C_compromise,30,8,Olivia Jade
+C_compromise,30,10,Cody Rigsby
+C_compromise,30,10,Amanda Kloots
+C_compromise,30,10,JoJo Siwa
+A_fair_first,31,6,Vinny Guadagnino
+A_fair_first,31,7,Jordin Sparks
+A_fair_first,31,8,Heidi D'Amelio
+A_fair_first,31,8,Daniel Durant
+A_fair_first,31,9,Trevor Donovan
+A_fair_first,31,9,Shangela
+A_fair_first,31,10,Wayne Brady
+A_fair_first,31,10,Gabby Windey
+A_fair_first,31,10,Charli D'Amelio
+B_exciting_first,31,6,Jessie James Decker
+B_exciting_first,31,7,Jordin Sparks
+B_exciting_first,31,8,Vinny Guadagnino
+B_exciting_first,31,8,Heidi D'Amelio
+B_exciting_first,31,9,Daniel Durant
+B_exciting_first,31,9,Trevor Donovan
+B_exciting_first,31,10,Shangela
+B_exciting_first,31,10,Gabby Windey
+B_exciting_first,31,10,Wayne Brady
+B_exciting_first,31,10,Charli D'Amelio
+C_compromise,31,6,Vinny Guadagnino
+C_compromise,31,7,Jordin Sparks
+C_compromise,31,8,Heidi D'Amelio
+C_compromise,31,8,Daniel Durant
+C_compromise,31,9,Trevor Donovan
+C_compromise,31,9,Shangela
+C_compromise,31,10,Wayne Brady
+C_compromise,31,10,Gabby Windey
+C_compromise,31,10,Charli D'Amelio
+A_fair_first,32,8,Harry Jowsey
+A_fair_first,32,9,Alyson Hannigan
+B_exciting_first,32,8,Barry Williams
+B_exciting_first,32,9,Harry Jowsey
+C_compromise,32,8,Harry Jowsey
+C_compromise,32,9,Alyson Hannigan
+A_fair_first,33,5,Phaedra Parks
+A_fair_first,33,7,Dwight Howard 
+A_fair_first,33,9,Danny Amendola
+A_fair_first,33,9,Ilona Maher
+A_fair_first,33,9,Joey Graziadei
+A_fair_first,33,9,Stephen Nedoroscik
+A_fair_first,33,9,Chandler Kinney
+B_exciting_first,33,5,Phaedra Parks
+B_exciting_first,33,7,Dwight Howard 
+B_exciting_first,33,9,Danny Amendola
+B_exciting_first,33,9,Ilona Maher
+B_exciting_first,33,9,Joey Graziadei
+B_exciting_first,33,9,Stephen Nedoroscik
+B_exciting_first,33,9,Chandler Kinney
+C_compromise,33,5,Phaedra Parks
+C_compromise,33,7,Dwight Howard 
+C_compromise,33,9,Danny Amendola
+C_compromise,33,9,Ilona Maher
+C_compromise,33,9,Joey Graziadei
+C_compromise,33,9,Stephen Nedoroscik
+C_compromise,33,9,Chandler Kinney
+A_fair_first,34,8,Danielle Fishel
+A_fair_first,34,9,Andy Richter
+B_exciting_first,34,8,Danielle Fishel
+B_exciting_first,34,9,Andy Richter
+C_compromise,34,8,Danielle Fishel
+C_compromise,34,9,Andy Richter

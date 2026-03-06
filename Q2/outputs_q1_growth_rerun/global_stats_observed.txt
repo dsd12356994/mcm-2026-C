@@ -1,0 +1,12 @@
+Observed-week comparison (non-finale weeks)
+Tie method for weekly ranks: average
+
+Cohen's kappa (rank vs pct): 0.580409
+Cohen's kappa (rank vs actual): 0.577886
+Cohen's kappa (pct vs actual): 0.996264
+Cohen's kappa (applied vs actual): 0.919570
+
+McNemar mcnemar_rank_vs_pct: b=112, c=112, chi2=0.004464, p=0.946729
+McNemar mcnemar_rank_vs_actual: b=112, c=114, chi2=0.004425, p=0.946965
+McNemar mcnemar_pct_vs_actual: b=0, c=2, chi2=0.500000, p=0.4795
+McNemar mcnemar_applied_vs_actual: b=20, c=23, chi2=0.093023, p=0.760368

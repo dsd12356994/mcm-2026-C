@@ -1,0 +1,5 @@
+﻿season,week,method,judge_save,celebrity_name,n_active,k_eliminate,is_finale_week,judge_share_hat,fan_share_hat,judge_rank_hat,fan_rank_hat,S_pct,S_rank,in_bottom2,eliminated_this_week
+11,1,rank_merge,True,Bristol Palin,12,1,False,0.08676059798773071,0.08299175982691903,5.0,7.0,0.16975235781464976,12.0,False,False
+11,2,rank_merge,True,Bristol Palin,11,1,False,0.09110314675500898,0.08959338218037993,7.0,7.0,0.1806965289353889,14.0,False,False
+11,3,rank_merge,True,Bristol Palin,10,1,False,0.09725018465784109,0.09811988746591063,7.0,7.0,0.19537007212375174,14.0,False,False
+11,4,rank_merge,True,Bristol Palin,9,1,False,0.10559816004520593,0.10892639434325829,9.0,7.0,0.21452455438846424,16.0,True,True

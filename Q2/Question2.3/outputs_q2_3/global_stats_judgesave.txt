@@ -1,0 +1,15 @@
+Q2.3 Judge-save system evaluation (A/B)
+
+Seasons covered: 34
+
+== percent_merge ==
+Champion changed rate: 0.176
+Mean Jaccard(elim-set) A vs B: 0.625
+Mean delta mean(|d|) on eliminated: -0.140
+Mean delta high-|d| rate (>=tau): -0.042
+
+== rank_merge ==
+Champion changed rate: 0.235
+Mean Jaccard(elim-set) A vs B: 0.579
+Mean delta mean(|d|) on eliminated: 0.028
+Mean delta high-|d| rate (>=tau): 0.006

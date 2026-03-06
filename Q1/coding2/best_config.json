@@ -1,0 +1,21 @@
+{
+  "id": 2,
+  "weight": 0.5,
+  "lambda_val": 0.7056243487662976,
+  "alpha": 1.4336456836623859,
+  "beta": 0.24191325414477138,
+  "delta": 2,
+  "entropy_frac": 0.5636069520015798,
+  "min_vote": 1e-06,
+  "rank_penalty": 0.0424519189142514,
+  "separation_margin": 0.005307408498688153,
+  "separation_weight": 0.27428117668978735,
+  "elimination_penalty_weight": 0.017859117168561162,
+  "margin": 1e-06,
+  "solver": "SCS",
+  "avg_consistency": 0.9954379953659753,
+  "avg_certainty": 0.1532697683945369,
+  "feasibility_rate": 1.0,
+  "avg_smoothness": 0.014449910083366612,
+  "score": 0.18581926266170573
+}

@@ -1,0 +1,103 @@
+scheme,season,week,finalist_count,ranking
+A_fair_first,1,6,2,Kelly Monaco > John O'Hurley
+B_exciting_first,1,6,2,Kelly Monaco > John O'Hurley
+C_compromise,1,6,2,Kelly Monaco > John O'Hurley
+A_fair_first,2,8,3,Stacy Keibler > Drew Lachey > Jerry Rice
+B_exciting_first,2,8,3,Jerry Rice > Drew Lachey > Stacy Keibler
+C_compromise,2,8,3,Stacy Keibler > Drew Lachey > Jerry Rice
+A_fair_first,3,10,2,Mario Lopez > Emmitt Smith
+B_exciting_first,3,10,2,Mario Lopez > Emmitt Smith
+C_compromise,3,10,2,Mario Lopez > Emmitt Smith
+A_fair_first,4,10,3,Apolo Anton Ohno > Joey Fatone > Laila Ali
+B_exciting_first,4,10,3,Apolo Anton Ohno > Joey Fatone > Laila Ali
+C_compromise,4,10,3,Apolo Anton Ohno > Joey Fatone > Laila Ali
+A_fair_first,5,10,3,Mel B > Helio Castroneves > Marie Osmond
+B_exciting_first,5,10,3,Mel B > Helio Castroneves > Marie Osmond
+C_compromise,5,10,3,Mel B > Helio Castroneves > Marie Osmond
+A_fair_first,6,10,3,Kristi Yamaguchi > Jason Taylor > Cristian de la Fuente
+B_exciting_first,6,10,3,Kristi Yamaguchi > Jason Taylor > Cristian de la Fuente
+C_compromise,6,10,3,Kristi Yamaguchi > Jason Taylor > Cristian de la Fuente
+A_fair_first,7,10,3,Brooke Burke > Warren Sapp > Lance Bass
+B_exciting_first,7,10,3,Brooke Burke > Warren Sapp > Lance Bass
+C_compromise,7,10,3,Brooke Burke > Warren Sapp > Lance Bass
+A_fair_first,8,11,3,Shawn Johnson > Gilles Marini > Melissa Rycroft
+B_exciting_first,8,11,3,Shawn Johnson > Gilles Marini > Melissa Rycroft
+C_compromise,8,11,3,Shawn Johnson > Gilles Marini > Melissa Rycroft
+A_fair_first,9,10,3,Donny Osmond > Mya > Kelly Osbourne
+B_exciting_first,9,10,3,Donny Osmond > Mya > Kelly Osbourne
+C_compromise,9,10,3,Donny Osmond > Mya > Kelly Osbourne
+A_fair_first,10,10,3,Nicole Scherzinger > Erin Andrews > Evan Lysacek
+B_exciting_first,10,10,3,Nicole Scherzinger > Erin Andrews > Evan Lysacek
+C_compromise,10,10,3,Nicole Scherzinger > Erin Andrews > Evan Lysacek
+A_fair_first,11,10,3,Jennifer Grey > Kyle Massey > Bristol Palin
+B_exciting_first,11,10,3,Jennifer Grey > Kyle Massey > Bristol Palin
+C_compromise,11,10,3,Jennifer Grey > Kyle Massey > Bristol Palin
+A_fair_first,12,10,3,Chelsea Kane > Hines Ward > Kirstie Alley
+B_exciting_first,12,10,3,Hines Ward > Chelsea Kane > Kirstie Alley
+C_compromise,12,10,3,Chelsea Kane > Hines Ward > Kirstie Alley
+A_fair_first,13,10,3,Rob Kardashian > J.R. Martinez > Ricki Lake
+B_exciting_first,13,10,3,J.R. Martinez > Rob Kardashian > Ricki Lake
+C_compromise,13,10,3,Rob Kardashian > J.R. Martinez > Ricki Lake
+A_fair_first,14,10,3,Katherine Jenkins > William Levy > Donald Driver
+B_exciting_first,14,10,3,Katherine Jenkins > William Levy > Donald Driver
+C_compromise,14,10,3,Katherine Jenkins > William Levy > Donald Driver
+A_fair_first,15,10,3,Melissa Rycroft > Kelly Monaco > Shawn Johnson
+B_exciting_first,15,10,3,Melissa Rycroft > Kelly Monaco > Shawn Johnson
+C_compromise,15,10,3,Melissa Rycroft > Kelly Monaco > Shawn Johnson
+A_fair_first,16,10,3,Zendaya > Kellie Pickler > Jacoby Jones
+B_exciting_first,16,10,3,Zendaya > Kellie Pickler > Jacoby Jones
+C_compromise,16,10,3,Zendaya > Kellie Pickler > Jacoby Jones
+A_fair_first,17,11,3,Amber Riley > Corbin Bleu > Jack Osbourne
+B_exciting_first,17,11,3,Amber Riley > Corbin Bleu > Jack Osbourne
+C_compromise,17,11,3,Amber Riley > Corbin Bleu > Jack Osbourne
+A_fair_first,18,10,3,Meryl Davis > Amy Purdy > Candace Cameron Bure
+B_exciting_first,18,10,3,Meryl Davis > Amy Purdy > Candace Cameron Bure
+C_compromise,18,10,3,Meryl Davis > Amy Purdy > Candace Cameron Bure
+A_fair_first,19,11,3,Alfonso Ribeiro > Sadie Robertson > Janel Parrish
+B_exciting_first,19,11,3,Alfonso Ribeiro > Sadie Robertson > Janel Parrish
+C_compromise,19,11,3,Alfonso Ribeiro > Sadie Robertson > Janel Parrish
+A_fair_first,20,10,3,Riker Lynch > Rumer Willis > Noah Galloway
+B_exciting_first,20,10,3,Rumer Willis > Riker Lynch > Noah Galloway
+C_compromise,20,10,3,Riker Lynch > Rumer Willis > Noah Galloway
+A_fair_first,21,11,3,Nick Carter > Bindi Irwin > Alek Skarlatos
+B_exciting_first,21,11,3,Nick Carter > Bindi Irwin > Alek Skarlatos
+C_compromise,21,11,3,Nick Carter > Bindi Irwin > Alek Skarlatos
+A_fair_first,22,10,3,Paige VanZant > Nyle DiMarco > Ginger Zee
+B_exciting_first,22,10,3,Paige VanZant > Nyle DiMarco > Ginger Zee
+C_compromise,22,10,3,Paige VanZant > Nyle DiMarco > Ginger Zee
+A_fair_first,23,11,3,Laurie Hernandez > James Hinchcliffe > Calvin Johnson Jr.
+B_exciting_first,23,11,3,Laurie Hernandez > James Hinchcliffe > Calvin Johnson Jr.
+C_compromise,23,11,3,Laurie Hernandez > James Hinchcliffe > Calvin Johnson Jr.
+A_fair_first,24,10,3,Rashad Jennings > Normani > David Ross
+B_exciting_first,24,10,3,Rashad Jennings > Normani > David Ross
+C_compromise,24,10,3,Rashad Jennings > Normani > David Ross
+A_fair_first,25,10,3,Jordan Fisher > Lindsey Stirling > Frankie Muniz
+B_exciting_first,25,10,3,Lindsey Stirling > Jordan Fisher > Frankie Muniz
+C_compromise,25,10,3,Jordan Fisher > Lindsey Stirling > Frankie Muniz
+A_fair_first,26,4,3,Adam Rippon > Josh Norman > Tonya Harding
+B_exciting_first,26,4,3,Adam Rippon > Josh Norman > Tonya Harding
+C_compromise,26,4,3,Adam Rippon > Josh Norman > Tonya Harding
+A_fair_first,27,9,3,Evanna Lynch > Milo Manheim > Bobby Bones
+B_exciting_first,27,9,3,Milo Manheim > Evanna Lynch > Bobby Bones
+C_compromise,27,9,3,Evanna Lynch > Milo Manheim > Bobby Bones
+A_fair_first,28,11,3,Ally Brooke > Kel Mitchell > Hannah Brown
+B_exciting_first,28,11,3,Ally Brooke > Hannah Brown > Kel Mitchell
+C_compromise,28,11,3,Ally Brooke > Kel Mitchell > Hannah Brown
+A_fair_first,29,11,3,Kaitlyn Bristowe > Nev Schulman > Nelly
+B_exciting_first,29,11,3,Kaitlyn Bristowe > Nev Schulman > Nelly
+C_compromise,29,11,3,Kaitlyn Bristowe > Nev Schulman > Nelly
+A_fair_first,30,10,3,Iman Shumpert > JoJo Siwa > Cody Rigsby
+B_exciting_first,30,10,3,Iman Shumpert > JoJo Siwa > Cody Rigsby
+C_compromise,30,10,3,Iman Shumpert > JoJo Siwa > Cody Rigsby
+A_fair_first,31,10,3,Charli D'Amelio > Gabby Windey > Wayne Brady
+B_exciting_first,31,10,3,Charli D'Amelio > Wayne Brady > Gabby Windey
+C_compromise,31,10,3,Charli D'Amelio > Gabby Windey > Wayne Brady
+A_fair_first,32,11,3,Xochitl Gomez > Jason Mraz > Ariana Madix
+B_exciting_first,32,11,3,Xochitl Gomez > Jason Mraz > Ariana Madix
+C_compromise,32,11,3,Xochitl Gomez > Jason Mraz > Ariana Madix
+A_fair_first,33,9,3,Chandler Kinney > Joey Graziadei > Ilona Maher
+B_exciting_first,33,9,3,Chandler Kinney > Joey Graziadei > Ilona Maher
+C_compromise,33,9,3,Chandler Kinney > Joey Graziadei > Ilona Maher
+A_fair_first,34,11,3,Alix Earle > Jordan Chiles > Robert Irwin
+B_exciting_first,34,11,3,Alix Earle > Jordan Chiles > Robert Irwin
+C_compromise,34,11,3,Alix Earle > Jordan Chiles > Robert Irwin

@@ -1,0 +1,336 @@
+﻿season,week,k_eliminate,is_finale_week,actual_eliminated,sim_rank_eliminated,sim_percent_eliminated,applied_method,applied_predicted_eliminated,jaccard_rank_pct,jaccard_rank_actual,jaccard_pct_actual,jaccard_applied_actual
+1,1,0,False,,,,rank_merge,,1.0,1.0,1.0,1.0
+1,2,1,False,Trista Sutter,Evander Holyfield,Trista Sutter,rank_merge,Evander Holyfield,0.0,0.0,1.0,0.0
+1,3,1,False,Evander Holyfield,Trista Sutter,Evander Holyfield,rank_merge,Trista Sutter,0.0,0.0,1.0,0.0
+1,4,1,False,Rachel Hunter,Joey McIntyre,Rachel Hunter,rank_merge,Joey McIntyre,0.0,0.0,1.0,0.0
+1,5,1,False,Joey McIntyre,Rachel Hunter,Joey McIntyre,rank_merge,Rachel Hunter,0.0,0.0,1.0,0.0
+1,6,0,True,John O'Hurley; Kelly Monaco,,,rank_merge,,1.0,0.0,0.0,0.0
+2,1,1,False,Kenny Mayne,Kenny Mayne,Kenny Mayne,rank_merge,Kenny Mayne,1.0,1.0,1.0,1.0
+2,2,1,False,Tatum O'Neal,Tatum O'Neal,Tatum O'Neal,rank_merge,Tatum O'Neal,1.0,1.0,1.0,1.0
+2,3,1,False,Giselle Fernandez,George Hamilton,Tia Carrere,rank_merge,George Hamilton,0.0,0.0,0.0,0.0
+2,4,1,False,Master P,Master P,Master P,rank_merge,Master P,1.0,1.0,1.0,1.0
+2,5,1,False,Tia Carrere,Tia Carrere,George Hamilton,rank_merge,Tia Carrere,0.0,1.0,0.0,1.0
+2,6,1,False,George Hamilton,Giselle Fernandez,Giselle Fernandez,rank_merge,Giselle Fernandez,1.0,0.0,0.0,0.0
+2,7,1,False,Lisa Rinna,Lisa Rinna,Lisa Rinna,rank_merge,Lisa Rinna,1.0,1.0,1.0,1.0
+2,8,0,True,Drew Lachey; Jerry Rice; Stacy Keibler,,,rank_merge,,1.0,0.0,0.0,0.0
+3,1,1,False,Tucker Carlson,Tucker Carlson,Tucker Carlson,percent_merge,Tucker Carlson,1.0,1.0,1.0,1.0
+3,2,1,False,Shanna Moakler,Sara Evans,Sara Evans,percent_merge,Sara Evans,1.0,0.0,0.0,0.0
+3,3,1,False,Harry Hamlin,Shanna Moakler,Jerry Springer,percent_merge,Jerry Springer,0.0,0.0,0.0,0.0
+3,4,1,False,Vivica A. Fox,Jerry Springer,Harry Hamlin,percent_merge,Harry Hamlin,0.0,0.0,0.0,0.0
+3,5,2,False,Sara Evans; Willa Ford,Vivica A. Fox; Monique Coleman,Vivica A. Fox; Willa Ford,percent_merge,Vivica A. Fox; Willa Ford,0.3333333333333333,0.0,0.3333333333333333,0.3333333333333333
+3,6,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+3,7,1,False,Jerry Springer,Joey Lawrence,Monique Coleman,percent_merge,Monique Coleman,0.0,0.0,0.0,0.0
+3,8,1,False,Monique Coleman,Willa Ford,Joey Lawrence,percent_merge,Joey Lawrence,0.0,0.0,0.0,0.0
+3,9,1,False,Joey Lawrence,Emmitt Smith,Emmitt Smith,percent_merge,Emmitt Smith,1.0,0.0,0.0,0.0
+3,10,0,True,Emmitt Smith; Mario Lopez,,,percent_merge,,1.0,0.0,0.0,0.0
+4,1,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+4,2,1,False,Paulina Porizkova,Leeza Gibbons,Clyde Drexler,percent_merge,Clyde Drexler,0.0,0.0,0.0,0.0
+4,3,1,False,Shandi Finnessey,Clyde Drexler,Billy Ray Cyrus,percent_merge,Billy Ray Cyrus,0.0,0.0,0.0,0.0
+4,4,1,False,Leeza Gibbons,Billy Ray Cyrus,John Ratzenberger,percent_merge,John Ratzenberger,0.0,0.0,0.0,0.0
+4,5,1,False,Clyde Drexler,John Ratzenberger,Leeza Gibbons,percent_merge,Leeza Gibbons,0.0,0.0,0.0,0.0
+4,6,1,False,Heather Mills,Heather Mills,Heather Mills,percent_merge,Heather Mills,1.0,1.0,1.0,1.0
+4,7,1,False,John Ratzenberger,Shandi Finnessey,Ian Ziering,percent_merge,Ian Ziering,0.0,0.0,0.0,0.0
+4,8,1,False,Billy Ray Cyrus,Ian Ziering,Shandi Finnessey,percent_merge,Shandi Finnessey,0.0,0.0,0.0,0.0
+4,9,1,False,Ian Ziering,Laila Ali,Paulina Porizkova,percent_merge,Paulina Porizkova,0.0,0.0,0.0,0.0
+4,10,0,True,Apolo Anton Ohno; Joey Fatone; Laila Ali,,,percent_merge,,1.0,0.0,0.0,0.0
+5,1,1,False,Josie Maran,Josie Maran,Josie Maran,percent_merge,Josie Maran,1.0,1.0,1.0,1.0
+5,2,1,False,Albert Reed,Wayne Newton,Wayne Newton,percent_merge,Wayne Newton,1.0,0.0,0.0,0.0
+5,3,1,False,Wayne Newton,Mark Cuban,Floyd Mayweather Jr. ,percent_merge,Floyd Mayweather Jr. ,0.0,0.0,0.0,0.0
+5,4,1,False,Floyd Mayweather Jr. ,Floyd Mayweather Jr. ,Mark Cuban,percent_merge,Mark Cuban,0.0,1.0,0.0,0.0
+5,5,1,False,Mark Cuban,Cameron Mathison,Marie Osmond,percent_merge,Marie Osmond,0.0,0.0,0.0,0.0
+5,6,1,False,Sabrina Bryan,Sabrina Bryan,Sabrina Bryan,percent_merge,Sabrina Bryan,1.0,1.0,1.0,1.0
+5,7,1,False,Jane Seymour,Jane Seymour,Jane Seymour,percent_merge,Jane Seymour,1.0,1.0,1.0,1.0
+5,8,1,False,Cameron Mathison,Marie Osmond,Cameron Mathison,percent_merge,Cameron Mathison,0.0,0.0,1.0,1.0
+5,9,1,False,Jennie Garth,Jennie Garth,Jennie Garth,percent_merge,Jennie Garth,1.0,1.0,1.0,1.0
+5,10,0,True,Helio Castroneves; Marie Osmond; Mel B,,,percent_merge,,1.0,0.0,0.0,0.0
+6,1,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+6,2,2,False,Monica Seles; Penn Jillette,Monica Seles; Penn Jillette,Monica Seles; Penn Jillette,percent_merge,Monica Seles; Penn Jillette,1.0,1.0,1.0,1.0
+6,3,1,False,Steve Guttenberg,Adam Carolla,Adam Carolla,percent_merge,Adam Carolla,1.0,0.0,0.0,0.0
+6,4,1,False,Adam Carolla,Steve Guttenberg,Steve Guttenberg,percent_merge,Steve Guttenberg,1.0,0.0,0.0,0.0
+6,5,1,False,Priscilla Presley,Marlee Matlin,Marlee Matlin,percent_merge,Marlee Matlin,1.0,0.0,0.0,0.0
+6,6,1,False,Marlee Matlin,Priscilla Presley,Priscilla Presley,percent_merge,Priscilla Presley,1.0,0.0,0.0,0.0
+6,7,1,False,Shannon Elizabeth,Shannon Elizabeth,Shannon Elizabeth,percent_merge,Shannon Elizabeth,1.0,1.0,1.0,1.0
+6,8,1,False,Mario,Mario,Mario,percent_merge,Mario,1.0,1.0,1.0,1.0
+6,9,1,False,Marissa Jaret Winokur,Jason Taylor,Jason Taylor,percent_merge,Jason Taylor,1.0,0.0,0.0,0.0
+6,10,0,True,Cristian de la Fuente; Jason Taylor; Kristi Yamaguchi,,,percent_merge,,1.0,0.0,0.0,0.0
+7,1,2,False,Jeffrey Ross; Ted McGinley,Jeffrey Ross; Ted McGinley,Jeffrey Ross; Ted McGinley,percent_merge,Jeffrey Ross; Ted McGinley,1.0,1.0,1.0,1.0
+7,2,2,False,Kim Kardashian; Misty May-Treanor,Rocco DiSpirito; Kim Kardashian,Kim Kardashian; Cloris Leachman,percent_merge,Kim Kardashian; Cloris Leachman,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.3333333333333333
+7,3,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+7,4,1,False,Rocco DiSpirito,Cloris Leachman,Rocco DiSpirito,percent_merge,Rocco DiSpirito,0.0,0.0,1.0,1.0
+7,5,1,False,Toni Braxton,Toni Braxton,Toni Braxton,percent_merge,Toni Braxton,1.0,1.0,1.0,1.0
+7,6,1,False,Cloris Leachman,Cody Linley,Susan Lucci,percent_merge,Susan Lucci,0.0,0.0,0.0,0.0
+7,7,1,False,Susan Lucci,Maurice Greene,Cody Linley,percent_merge,Cody Linley,0.0,0.0,0.0,0.0
+7,8,1,False,Maurice Greene,Warren Sapp,Maurice Greene,percent_merge,Maurice Greene,0.0,0.0,1.0,1.0
+7,9,1,False,Cody Linley,Susan Lucci,Warren Sapp,percent_merge,Warren Sapp,0.0,0.0,0.0,0.0
+7,10,0,True,Brooke Burke; Lance Bass; Warren Sapp,,,percent_merge,,1.0,0.0,0.0,0.0
+8,1,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+8,2,1,False,Belinda Carlisle,Steve Wozniak,Steve Wozniak,percent_merge,Steve Wozniak,1.0,0.0,0.0,0.0
+8,3,1,False,Denise Richards,Holly Madison,Steve-O,percent_merge,Steve-O,0.0,0.0,0.0,0.0
+8,4,2,False,Holly Madison; Steve Wozniak,Steve-O; Lawrence Taylor,Holly Madison; Lawrence Taylor,percent_merge,Holly Madison; Lawrence Taylor,0.3333333333333333,0.0,0.3333333333333333,0.3333333333333333
+8,5,1,False,David Alan Grier,Ty Murray,Ty Murray,percent_merge,Ty Murray,1.0,0.0,0.0,0.0
+8,6,1,False,Steve-O,Chuck Wicks,Chuck Wicks,percent_merge,Chuck Wicks,1.0,0.0,0.0,0.0
+8,7,1,False,Lawrence Taylor,David Alan Grier,David Alan Grier,percent_merge,David Alan Grier,1.0,0.0,0.0,0.0
+8,8,1,False,Chuck Wicks,Melissa Rycroft,Lil' Kim,percent_merge,Lil' Kim,0.0,0.0,0.0,0.0
+8,9,1,False,Lil' Kim,Shawn Johnson,Melissa Rycroft,percent_merge,Melissa Rycroft,0.0,0.0,0.0,0.0
+8,10,1,False,Ty Murray,Lil' Kim,Gilles Marini,percent_merge,Gilles Marini,0.0,0.0,0.0,0.0
+8,11,0,True,Gilles Marini; Melissa Rycroft; Shawn Johnson,,,percent_merge,,1.0,0.0,0.0,0.0
+9,1,2,False,Ashley Hamiliton; Macy Gray,Tom DeLay; Kathy Ireland,Ashley Hamiliton; Macy Gray,percent_merge,Ashley Hamiliton; Macy Gray,0.0,0.0,1.0,1.0
+9,2,1,False,Kathy Ireland,Ashley Hamiliton,Tom DeLay,percent_merge,Tom DeLay,0.0,0.0,0.0,0.0
+9,3,2,False,Debi Mazar; Tom DeLay,Macy Gray; Chuck Liddell,Michael Irvin; Chuck Liddell,percent_merge,Michael Irvin; Chuck Liddell,0.3333333333333333,0.0,0.0,0.0
+9,4,1,False,Chuck Liddell,Michael Irvin,Louie Vito,percent_merge,Louie Vito,0.0,0.0,0.0,0.0
+9,5,1,False,Natalie Coughlin,Louie Vito,Kelly Osbourne,percent_merge,Kelly Osbourne,0.0,0.0,0.0,0.0
+9,6,2,False,Louie Vito; Melissa Joan Hart,Natalie Coughlin; Kelly Osbourne,Natalie Coughlin; Aaron Carter,percent_merge,Natalie Coughlin; Aaron Carter,0.3333333333333333,0.0,0.0,0.0
+9,7,2,False,Mark Dacascos; Michael Irvin,Aaron Carter; Donny Osmond,Mark Dacascos; Donny Osmond,percent_merge,Mark Dacascos; Donny Osmond,0.3333333333333333,0.0,0.3333333333333333,0.3333333333333333
+9,8,1,False,Aaron Carter,Mya,Joanna Krupa,percent_merge,Joanna Krupa,0.0,0.0,0.0,0.0
+9,9,1,False,Joanna Krupa,Melissa Joan Hart,Mya,percent_merge,Mya,0.0,0.0,0.0,0.0
+9,10,0,True,Donny Osmond; Kelly Osbourne; Mya,,,percent_merge,,1.0,0.0,0.0,0.0
+10,1,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+10,2,1,False,Shannen Doherty,Buzz Aldrin,Buzz Aldrin,percent_merge,Buzz Aldrin,1.0,0.0,0.0,0.0
+10,3,1,False,Buzz Aldrin,Kate Gosselin,Kate Gosselin,percent_merge,Kate Gosselin,1.0,0.0,0.0,0.0
+10,4,1,False,Aiden Turner,Aiden Turner,Aiden Turner,percent_merge,Aiden Turner,1.0,1.0,1.0,1.0
+10,5,1,False,Kate Gosselin,Niecy Nash,Niecy Nash,percent_merge,Niecy Nash,1.0,0.0,0.0,0.0
+10,6,1,False,Jake Pavelka,Chad Ochocinco,Chad Ochocinco,percent_merge,Chad Ochocinco,1.0,0.0,0.0,0.0
+10,7,1,False,Pamela Anderson,Jake Pavelka,Jake Pavelka,percent_merge,Jake Pavelka,1.0,0.0,0.0,0.0
+10,8,1,False,Niecy Nash,Erin Andrews,Pamela Anderson,percent_merge,Pamela Anderson,0.0,0.0,0.0,0.0
+10,9,1,False,Chad Ochocinco,Pamela Anderson,Evan Lysacek,percent_merge,Evan Lysacek,0.0,0.0,0.0,0.0
+10,10,0,True,Erin Andrews; Evan Lysacek; Nicole Scherzinger,,,percent_merge,,1.0,0.0,0.0,0.0
+11,1,1,False,David Hasselhoff,Michael Bolton,Michael Bolton,percent_merge,Michael Bolton,1.0,0.0,0.0,0.0
+11,2,1,False,Michael Bolton,The Situation,David Hasselhoff,percent_merge,David Hasselhoff,0.0,0.0,0.0,0.0
+11,3,1,False,Margaret Cho,Margaret Cho,The Situation,percent_merge,The Situation,0.0,1.0,0.0,0.0
+11,4,1,False,The Situation,Florence Henderson,Florence Henderson,percent_merge,Florence Henderson,1.0,0.0,0.0,0.0
+11,5,1,False,Florence Henderson,Bristol Palin,Bristol Palin,percent_merge,Bristol Palin,1.0,0.0,0.0,0.0
+11,6,1,False,Audrina Patridge,Kurt Warner,Kurt Warner,percent_merge,Kurt Warner,1.0,0.0,0.0,0.0
+11,7,1,False,Rick Fox,Kyle Massey,Audrina Patridge,percent_merge,Audrina Patridge,0.0,0.0,0.0,0.0
+11,8,1,False,Kurt Warner,Audrina Patridge,Kyle Massey,percent_merge,Kyle Massey,0.0,0.0,0.0,0.0
+11,9,1,False,Brandy,Rick Fox,Rick Fox,percent_merge,Rick Fox,1.0,0.0,0.0,0.0
+11,10,0,True,Bristol Palin; Jennifer Grey; Kyle Massey,,,percent_merge,,1.0,0.0,0.0,0.0
+12,1,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+12,2,1,False,Mike Catherwood,Wendy Williams,Mike Catherwood,percent_merge,Mike Catherwood,0.0,0.0,1.0,1.0
+12,3,1,False,Wendy Williams,Mike Catherwood,Wendy Williams,percent_merge,Wendy Williams,0.0,0.0,1.0,1.0
+12,4,1,False,Sugar Ray Leonard,Sugar Ray Leonard,Sugar Ray Leonard,percent_merge,Sugar Ray Leonard,1.0,1.0,1.0,1.0
+12,5,1,False,Petra Nemcova,Kendra Wilkinson,Kendra Wilkinson,percent_merge,Kendra Wilkinson,1.0,0.0,0.0,0.0
+12,6,1,False,Chris Jericho,Ralph Macchio,Ralph Macchio,percent_merge,Ralph Macchio,1.0,0.0,0.0,0.0
+12,7,1,False,Kendra Wilkinson,Chris Jericho,Chris Jericho,percent_merge,Chris Jericho,1.0,0.0,0.0,0.0
+12,8,1,False,Romeo,Romeo,Kirstie Alley,percent_merge,Kirstie Alley,0.0,1.0,0.0,0.0
+12,9,1,False,Ralph Macchio,Kirstie Alley,Romeo,percent_merge,Romeo,0.0,0.0,0.0,0.0
+12,10,0,True,Chelsea Kane; Hines Ward; Kirstie Alley,,,percent_merge,,1.0,0.0,0.0,0.0
+13,1,1,False,Metta World Peace (Ron),Metta World Peace (Ron),Metta World Peace (Ron),percent_merge,Metta World Peace (Ron),1.0,1.0,1.0,1.0
+13,2,1,False,Elisabetta Canalis,Elisabetta Canalis,Elisabetta Canalis,percent_merge,Elisabetta Canalis,1.0,1.0,1.0,1.0
+13,3,1,False,Kristin Cavallari,Carson Kressley,Chaz Bono,percent_merge,Chaz Bono,0.0,0.0,0.0,0.0
+13,4,1,False,Chynna Phillips,Chaz Bono,Carson Kressley,percent_merge,Carson Kressley,0.0,0.0,0.0,0.0
+13,5,1,False,Carson Kressley,Nancy Grace,Nancy Grace,percent_merge,Nancy Grace,1.0,0.0,0.0,0.0
+13,6,1,False,Chaz Bono,Chynna Phillips,Chynna Phillips,percent_merge,Chynna Phillips,1.0,0.0,0.0,0.0
+13,7,1,False,David Arquette,Hope Solo,Hope Solo,percent_merge,Hope Solo,1.0,0.0,0.0,0.0
+13,8,1,False,Nancy Grace,Kristin Cavallari,David Arquette,percent_merge,David Arquette,0.0,0.0,0.0,0.0
+13,9,1,False,Hope Solo,David Arquette,Kristin Cavallari,percent_merge,Kristin Cavallari,0.0,0.0,0.0,0.0
+13,10,0,True,J.R. Martinez; Ricki Lake; Rob Kardashian,,,percent_merge,,1.0,0.0,0.0,0.0
+14,1,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+14,2,1,False,Martina Navratilova,Martina Navratilova,Martina Navratilova,percent_merge,Martina Navratilova,1.0,1.0,1.0,1.0
+14,3,1,False,Jack Wagner,Gavin DeGraw,Gavin DeGraw,percent_merge,Gavin DeGraw,1.0,0.0,0.0,0.0
+14,4,1,False,Sherri Sheperd,Melissa Gilbert,Melissa Gilbert,percent_merge,Melissa Gilbert,1.0,0.0,0.0,0.0
+14,5,1,False,Gavin DeGraw,Gladys Knight,Gladys Knight,percent_merge,Gladys Knight,1.0,0.0,0.0,0.0
+14,6,1,False,Gladys Knight,Roshon Fegan,Roshon Fegan,percent_merge,Roshon Fegan,1.0,0.0,0.0,0.0
+14,7,1,False,Jaleel White,Sherri Sheperd,Sherri Sheperd,percent_merge,Sherri Sheperd,1.0,0.0,0.0,0.0
+14,8,2,False,Melissa Gilbert; Roshon Fegan,Jaleel White; Jack Wagner,Jaleel White; Maria Menounos,percent_merge,Jaleel White; Maria Menounos,0.3333333333333333,0.0,0.0,0.0
+14,9,1,False,Maria Menounos,Maria Menounos,Jack Wagner,percent_merge,Jack Wagner,0.0,1.0,0.0,0.0
+14,10,0,True,Donald Driver; Katherine Jenkins; William Levy,,,percent_merge,,1.0,0.0,0.0,0.0
+15,1,1,False,Pamela Anderson,Pamela Anderson,Pamela Anderson,percent_merge,Pamela Anderson,1.0,1.0,1.0,1.0
+15,2,1,False,Joey Fatone,Bristol Palin,Bristol Palin,percent_merge,Bristol Palin,1.0,0.0,0.0,0.0
+15,3,2,False,Drew Lachey; Helio Castroneves,Joey Fatone; Drew Lachey,Joey Fatone; Kirstie Alley,percent_merge,Joey Fatone; Kirstie Alley,0.3333333333333333,0.3333333333333333,0.0,0.0
+15,4,1,False,Bristol Palin,Kirstie Alley,Drew Lachey,percent_merge,Drew Lachey,0.0,0.0,0.0,0.0
+15,5,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+15,6,1,False,Sabrina Bryan,Gilles Marini,Gilles Marini,percent_merge,Gilles Marini,1.0,0.0,0.0,0.0
+15,7,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+15,8,2,False,Gilles Marini; Kirstie Alley,Emmitt Smith; Sabrina Bryan,Emmitt Smith; Sabrina Bryan,percent_merge,Emmitt Smith; Sabrina Bryan,1.0,0.0,0.0,0.0
+15,9,2,False,Apolo Anton Ohno; Emmitt Smith,Apolo Anton Ohno; Kelly Monaco,Apolo Anton Ohno; Helio Castroneves,percent_merge,Apolo Anton Ohno; Helio Castroneves,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.3333333333333333
+15,10,0,True,Kelly Monaco; Melissa Rycroft; Shawn Johnson,,,percent_merge,,1.0,0.0,0.0,0.0
+16,1,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+16,2,1,False,Dorothy Hamill,D. L. Hughley,D. L. Hughley,percent_merge,D. L. Hughley,1.0,0.0,0.0,0.0
+16,3,1,False,Wynonna Judd,Wynonna Judd,Wynonna Judd,percent_merge,Wynonna Judd,1.0,1.0,1.0,1.0
+16,4,1,False,Lisa Vanderpump,Andy Dick,Andy Dick,percent_merge,Andy Dick,1.0,0.0,0.0,0.0
+16,5,1,False,D. L. Hughley,Victor Ortiz,Victor Ortiz,percent_merge,Victor Ortiz,1.0,0.0,0.0,0.0
+16,6,1,False,Victor Ortiz,Sean Lowe,Sean Lowe,percent_merge,Sean Lowe,1.0,0.0,0.0,0.0
+16,7,1,False,Andy Dick,Ingo Rademacher,Ingo Rademacher,percent_merge,Ingo Rademacher,1.0,0.0,0.0,0.0
+16,8,1,False,Sean Lowe,Jacoby Jones,Jacoby Jones,percent_merge,Jacoby Jones,1.0,0.0,0.0,0.0
+16,9,1,False,Ingo Rademacher,Zendaya,Zendaya,percent_merge,Zendaya,1.0,0.0,0.0,0.0
+16,10,0,True,Alexandra Raisman; Jacoby Jones; Kellie Pickler; Zendaya,,,percent_merge,,1.0,0.0,0.0,0.0
+17,1,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+17,2,1,False,Keyshawn Johnson,Bill Nye,Bill Nye,percent_merge,Bill Nye,1.0,0.0,0.0,0.0
+17,3,1,False,Bill Nye,Valerie Harper,Keyshawn Johnson,percent_merge,Keyshawn Johnson,0.0,0.0,0.0,0.0
+17,4,1,False,Valerie Harper,Keyshawn Johnson,Valerie Harper,percent_merge,Valerie Harper,0.0,0.0,1.0,1.0
+17,5,1,False,Christina Milian,Bill Engvall,Bill Engvall,percent_merge,Bill Engvall,1.0,0.0,0.0,0.0
+17,6,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+17,7,1,False,"Nicole ""Snooki"" Polizzi",Elizabeth Berkley Lauren,Elizabeth Berkley Lauren,percent_merge,Elizabeth Berkley Lauren,1.0,0.0,0.0,0.0
+17,8,1,False,Brant Daugherty,Christina Milian,Christina Milian,percent_merge,Christina Milian,1.0,0.0,0.0,0.0
+17,9,1,False,Elizabeth Berkley Lauren,Leah Remini,Brant Daugherty,percent_merge,Brant Daugherty,0.0,0.0,0.0,0.0
+17,10,1,False,Leah Remini,Brant Daugherty,Leah Remini,percent_merge,Leah Remini,0.0,0.0,1.0,1.0
+17,11,0,True,Amber Riley; Bill Engvall; Corbin Bleu; Jack Osbourne,,,percent_merge,,1.0,0.0,0.0,0.0
+18,1,1,False,Diana Nyad,Diana Nyad,Billy Dee Williams,percent_merge,Billy Dee Williams,0.0,1.0,0.0,0.0
+18,2,2,False,Billy Dee Williams; Sean Avery,Sean Avery; Billy Dee Williams,Diana Nyad; Sean Avery,percent_merge,Diana Nyad; Sean Avery,0.3333333333333333,1.0,0.3333333333333333,0.3333333333333333
+18,3,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+18,4,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+18,5,1,False,Cody Simpson,NeNe Leakes,Drew Carey,percent_merge,Drew Carey,0.0,0.0,0.0,0.0
+18,6,1,False,Drew Carey,Cody Simpson,NeNe Leakes,percent_merge,NeNe Leakes,0.0,0.0,0.0,0.0
+18,7,1,False,NeNe Leakes,Danica McKellar,Danica McKellar,percent_merge,Danica McKellar,1.0,0.0,0.0,0.0
+18,8,1,False,Danica McKellar,Drew Carey,Candace Cameron Bure,percent_merge,Candace Cameron Bure,0.0,0.0,0.0,0.0
+18,9,1,False,Charlie White,James Maslow,Charlie White,percent_merge,Charlie White,0.0,0.0,1.0,1.0
+18,10,0,True,Amy Purdy; Candace Cameron Bure; James Maslow; Meryl Davis,,,percent_merge,,1.0,0.0,0.0,0.0
+19,1,1,False,Lolo Jones,Lolo Jones,Lolo Jones,percent_merge,Lolo Jones,1.0,1.0,1.0,1.0
+19,2,1,False,Tavis Smiley,Betsey Johnson,Betsey Johnson,percent_merge,Betsey Johnson,1.0,0.0,0.0,0.0
+19,3,1,False,Randy Couture,Michael Waltrip,Michael Waltrip,percent_merge,Michael Waltrip,1.0,0.0,0.0,0.0
+19,4,1,False,Betsey Johnson,Antonio Sabato Jr.,Antonio Sabato Jr.,percent_merge,Antonio Sabato Jr.,1.0,0.0,0.0,0.0
+19,5,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+19,6,1,False,Jonathan Bennett,Tommy Chong,Tommy Chong,percent_merge,Tommy Chong,1.0,0.0,0.0,0.0
+19,7,1,False,Antonio Sabato Jr.,Jonathan Bennett,Jonathan Bennett,percent_merge,Jonathan Bennett,1.0,0.0,0.0,0.0
+19,8,1,False,Michael Waltrip,Lea Thompson,Lea Thompson,percent_merge,Lea Thompson,1.0,0.0,0.0,0.0
+19,9,1,False,Lea Thompson,Randy Couture,Randy Couture,percent_merge,Randy Couture,1.0,0.0,0.0,0.0
+19,10,1,False,Tommy Chong,Sadie Robertson,Sadie Robertson,percent_merge,Sadie Robertson,1.0,0.0,0.0,0.0
+19,11,0,True,Alfonso Ribeiro; Bethany Mota; Janel Parrish; Sadie Robertson,,,percent_merge,,1.0,0.0,0.0,0.0
+20,1,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+20,2,1,False,Redfoo,Charlotte McKinney,Charlotte McKinney,percent_merge,Charlotte McKinney,1.0,0.0,0.0,0.0
+20,3,1,False,Charlotte McKinney,Suzanne Somers,Redfoo,percent_merge,Redfoo,0.0,0.0,0.0,0.0
+20,4,1,False,Michael Sam,Patti LaBelle,Chris Soules,percent_merge,Chris Soules,0.0,0.0,0.0,0.0
+20,5,1,False,Suzanne Somers,Chris Soules,Robert Herjavec,percent_merge,Robert Herjavec,0.0,0.0,0.0,0.0
+20,6,1,False,Patti LaBelle,Robert Herjavec,Suzanne Somers,percent_merge,Suzanne Somers,0.0,0.0,0.0,0.0
+20,7,1,False,Willow Shields,Noah Galloway,Noah Galloway,percent_merge,Noah Galloway,1.0,0.0,0.0,0.0
+20,8,2,False,Chris Soules; Robert Herjavec,Rumer Willis; Willow Shields,Willow Shields; Patti LaBelle,percent_merge,Willow Shields; Patti LaBelle,0.3333333333333333,0.0,0.0,0.0
+20,9,1,False,Nastia Liukin,Nastia Liukin,Nastia Liukin,percent_merge,Nastia Liukin,1.0,1.0,1.0,1.0
+20,10,0,True,Noah Galloway; Riker Lynch; Rumer Willis,,,percent_merge,,1.0,0.0,0.0,0.0
+21,1,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+21,2,3,False,Chaka Khan; Kim Zolciak-Biermann; Victor Espinoza,Kim Zolciak-Biermann; Chaka Khan; Victor Espinoza,Chaka Khan; Kim Zolciak-Biermann; Paula Deen,percent_merge,Chaka Khan; Kim Zolciak-Biermann; Paula Deen,0.5,1.0,0.5,0.5
+21,3,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+21,4,1,False,Gary Busey,Paula Deen,Gary Busey,percent_merge,Gary Busey,0.0,0.0,1.0,1.0
+21,5,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+21,6,1,False,Paula Deen,Alexa PenaVega,Alexa PenaVega,percent_merge,Alexa PenaVega,1.0,0.0,0.0,0.0
+21,7,1,False,Hayes Grier,Tamar Braxton,Tamar Braxton,percent_merge,Tamar Braxton,1.0,0.0,0.0,0.0
+21,8,1,False,Andy Grammer,Hayes Grier,Hayes Grier,percent_merge,Hayes Grier,1.0,0.0,0.0,0.0
+21,9,2,False,Alexa PenaVega; Tamar Braxton,Andy Grammer; Alek Skarlatos,Andy Grammer; Alek Skarlatos,percent_merge,Andy Grammer; Alek Skarlatos,1.0,0.0,0.0,0.0
+21,10,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+21,11,0,True,Alek Skarlatos; Bindi Irwin; Carlos PenaVega; Nick Carter,,,percent_merge,,1.0,0.0,0.0,0.0
+22,1,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+22,2,1,False,Geraldo Rivera,Geraldo Rivera,Geraldo Rivera,percent_merge,Geraldo Rivera,1.0,1.0,1.0,1.0
+22,3,1,False,Mischa Barton,Mischa Barton,Mischa Barton,percent_merge,Mischa Barton,1.0,1.0,1.0,1.0
+22,4,1,False,Marla Maples,Doug Flutie,Doug Flutie,percent_merge,Doug Flutie,1.0,0.0,0.0,0.0
+22,5,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+22,6,1,False,Doug Flutie,Von Miller,Von Miller,percent_merge,Von Miller,1.0,0.0,0.0,0.0
+22,7,2,False,Kim Fields; Von Miller,Kim Fields; Antonio Brown,Kim Fields; Antonio Brown,percent_merge,Kim Fields; Antonio Brown,1.0,0.3333333333333333,0.3333333333333333,0.3333333333333333
+22,8,1,False,Jodie Sweetin,Wanya Morris,Wanya Morris,percent_merge,Wanya Morris,1.0,0.0,0.0,0.0
+22,9,2,False,Antonio Brown; Wanya Morris,Jodie Sweetin; Ginger Zee,Jodie Sweetin; Marla Maples,percent_merge,Jodie Sweetin; Marla Maples,0.3333333333333333,0.0,0.0,0.0
+22,10,0,True,Ginger Zee; Nyle DiMarco; Paige VanZant,,,percent_merge,,1.0,0.0,0.0,0.0
+23,1,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+23,2,1,False,Jake T. Austin,Rick Perry,Rick Perry,percent_merge,Rick Perry,1.0,0.0,0.0,0.0
+23,3,1,False,Rick Perry,Jake T. Austin,Jake T. Austin,percent_merge,Jake T. Austin,1.0,0.0,0.0,0.0
+23,4,2,False,Babyface; Vanilla Ice,Ryan Lochte; Vanilla Ice,Ryan Lochte; Amber Rose,percent_merge,Ryan Lochte; Amber Rose,0.3333333333333333,0.3333333333333333,0.0,0.0
+23,5,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+23,6,1,False,Amber Rose,Babyface,Babyface,percent_merge,Babyface,1.0,0.0,0.0,0.0
+23,7,1,False,Maureen McCormick,Terra Jole,Terra Jole,percent_merge,Terra Jole,1.0,0.0,0.0,0.0
+23,8,1,False,Ryan Lochte,Marilu Henner,Marilu Henner,percent_merge,Marilu Henner,1.0,0.0,0.0,0.0
+23,9,1,False,Marilu Henner,Jana Kramer,Jana Kramer,percent_merge,Jana Kramer,1.0,0.0,0.0,0.0
+23,10,1,False,Terra Jole,Laurie Hernandez,Calvin Johnson Jr.,percent_merge,Calvin Johnson Jr.,0.0,0.0,0.0,0.0
+23,11,0,True,Calvin Johnson Jr.; James Hinchcliffe; Jana Kramer; Laurie Hernandez,,,percent_merge,,1.0,0.0,0.0,0.0
+24,1,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+24,2,1,False,Chris Kattan,Chris Kattan,Chris Kattan,percent_merge,Chris Kattan,1.0,1.0,1.0,1.0
+24,3,1,False,Charo,Mr. T,Mr. T,percent_merge,Mr. T,1.0,0.0,0.0,0.0
+24,4,1,False,Mr. T,Charo,Charo,percent_merge,Charo,1.0,0.0,0.0,0.0
+24,5,1,False,Erika Jayne,Nick Viall,Bonner Bolton,percent_merge,Bonner Bolton,0.0,0.0,0.0,0.0
+24,6,1,False,Heather Morris,Nancy Kerrigan,Heather Morris,percent_merge,Heather Morris,0.0,0.0,1.0,1.0
+24,7,2,False,Nancy Kerrigan; Nick Viall,Heather Morris; Bonner Bolton,Nancy Kerrigan; David Ross,percent_merge,Nancy Kerrigan; David Ross,0.0,0.0,0.3333333333333333,0.3333333333333333
+24,8,1,False,Bonner Bolton,Simone Biles,Nick Viall,percent_merge,Nick Viall,0.0,0.0,0.0,0.0
+24,9,1,False,Simone Biles,Rashad Jennings,Simone Biles,percent_merge,Simone Biles,0.0,0.0,1.0,1.0
+24,10,0,True,David Ross; Normani; Rashad Jennings,,,percent_merge,,1.0,0.0,0.0,0.0
+25,1,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+25,2,2,False,Barbara Corcoran; Debbie Gibson,Barbara Corcoran; Terrell Owens,Barbara Corcoran; Debbie Gibson,percent_merge,Barbara Corcoran; Debbie Gibson,0.3333333333333333,0.3333333333333333,1.0,1.0
+25,3,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+25,4,1,False,Derek Fisher,Nick Lachey,Nick Lachey,percent_merge,Nick Lachey,1.0,0.0,0.0,0.0
+25,5,1,False,Sasha Pieterse,Sasha Pieterse,Sasha Pieterse,percent_merge,Sasha Pieterse,1.0,1.0,1.0,1.0
+25,6,1,False,Nick Lachey,Vanessa Lachey,Vanessa Lachey,percent_merge,Vanessa Lachey,1.0,0.0,0.0,0.0
+25,7,2,False,Nikki Bella; Vanessa Lachey,Victoria Arlen; Nikki Bella,Victoria Arlen; Nikki Bella,percent_merge,Victoria Arlen; Nikki Bella,1.0,0.3333333333333333,0.3333333333333333,0.3333333333333333
+25,8,1,False,Terrell Owens,Drew Scott,Drew Scott,percent_merge,Drew Scott,1.0,0.0,0.0,0.0
+25,9,1,False,Victoria Arlen,Frankie Muniz,Terrell Owens,percent_merge,Terrell Owens,0.0,0.0,0.0,0.0
+25,10,0,True,Drew Scott; Frankie Muniz; Jordan Fisher; Lindsey Stirling,,,percent_merge,,1.0,0.0,0.0,0.0
+26,1,2,False,Jamie Anderson; Johnny Damon,Johnny Damon; Jamie Anderson,Jamie Anderson; Johnny Damon,percent_merge,Jamie Anderson; Johnny Damon,1.0,1.0,1.0,1.0
+26,2,2,False,Arike Ogunbowale; Kareem Abdul-Jabbar,Kareem Abdul-Jabbar; Jennie Finch Daigle,Kareem Abdul-Jabbar; Jennie Finch Daigle,percent_merge,Kareem Abdul-Jabbar; Jennie Finch Daigle,1.0,0.3333333333333333,0.3333333333333333,0.3333333333333333
+26,3,3,False,Chris Mazdzer; Jennie Finch Daigle; Mirai Nagasu,Chris Mazdzer; Arike Ogunbowale; Tonya Harding,Chris Mazdzer; Arike Ogunbowale; Mirai Nagasu,percent_merge,Chris Mazdzer; Arike Ogunbowale; Mirai Nagasu,0.5,0.2,0.5,0.5
+26,4,0,True,Adam Rippon; Josh Norman; Tonya Harding,,,percent_merge,,1.0,0.0,0.0,0.0
+27,1,1,False,Nikki Glaser,Nikki Glaser,Nikki Glaser,percent_merge,Nikki Glaser,1.0,1.0,1.0,1.0
+27,2,1,False,Danelle Umstead,Danelle Umstead,Joe Amabile,percent_merge,Joe Amabile,0.0,1.0,0.0,0.0
+27,3,1,False,Nancy McKeon,Nancy McKeon,Danelle Umstead,percent_merge,Danelle Umstead,0.0,1.0,0.0,0.0
+27,4,1,False,Tinashe,John Schneider,John Schneider,percent_merge,John Schneider,1.0,0.0,0.0,0.0
+27,5,0,False,,,,percent_merge,,1.0,1.0,1.0,1.0
+27,6,1,False,Mary Lou Retton,Tinashe,Tinashe,percent_merge,Tinashe,1.0,0.0,0.0,0.0
+27,7,2,False,DeMarcus Ware; John Schneider,Joe Amabile; DeMarcus Ware,DeMarcus Ware; Mary Lou Retton,percent_merge,DeMarcus Ware; Mary Lou Retton,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.3333333333333333
+27,8,2,False,Joe Amabile; Juan Pablo Di Pace,Mary Lou Retton; Juan Pablo Di Pace,Juan Pablo Di Pace; Bobby Bones,percent_merge,Juan Pablo Di Pace; Bobby Bones,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.3333333333333333
+27,9,0,True,Alexis Ren; Bobby Bones; Evanna Lynch; Milo Manheim,,,percent_merge,,1.0,0.0,0.0,0.0
+28,1,0,False,,,,rank_merge,,1.0,1.0,1.0,1.0
+28,2,2,False,Mary Wilson; Ray Lewis,Lamar Odom; Ray Lewis,Lamar Odom; Mary Wilson,rank_merge,Lamar Odom; Ray Lewis,0.3333333333333333,0.3333333333333333,0.3333333333333333,0.3333333333333333
+28,3,0,False,,,,rank_merge,,1.0,1.0,1.0,1.0
+28,4,1,False,Lamar Odom,Mary Wilson,Ray Lewis,rank_merge,Mary Wilson,0.0,0.0,0.0,0.0
+28,5,0,False,,,,rank_merge,,1.0,1.0,1.0,1.0
+28,6,1,False,Sailor Brinkley-Cook,Kate Flannery,Kate Flannery,rank_merge,Kate Flannery,1.0,0.0,0.0,0.0
+28,7,1,False,Karamo Brown,Sean Spicer,Sean Spicer,rank_merge,Sean Spicer,1.0,0.0,0.0,0.0
+28,8,1,False,Kate Flannery,Karamo Brown,Sailor Brinkley-Cook,rank_merge,Karamo Brown,0.0,0.0,0.0,0.0
+28,9,1,False,Sean Spicer,Sailor Brinkley-Cook,Karamo Brown,rank_merge,Sailor Brinkley-Cook,0.0,0.0,0.0,0.0
+28,10,1,False,James Van Der Beek,Lauren Alaina,James Van Der Beek,rank_merge,Lauren Alaina,0.0,0.0,1.0,0.0
+28,11,0,True,Ally Brooke; Hannah Brown; Kel Mitchell; Lauren Alaina,,,rank_merge,,1.0,0.0,0.0,0.0
+29,1,0,False,,,,rank_merge,,1.0,1.0,1.0,1.0
+29,2,1,False,Charles Oakley,Charles Oakley,Charles Oakley,rank_merge,Charles Oakley,1.0,1.0,1.0,1.0
+29,3,1,False,Carole Baskin,Anne Heche,Anne Heche,rank_merge,Anne Heche,1.0,0.0,0.0,0.0
+29,4,1,False,Anne Heche,Chrishell Stause,Jesse Metcalfe,rank_merge,Chrishell Stause,0.0,0.0,0.0,0.0
+29,5,1,False,Jesse Metcalfe,Veron Davis,Chrishell Stause,rank_merge,Veron Davis,0.0,0.0,0.0,0.0
+29,6,1,False,Veron Davis,Jesse Metcalfe,Veron Davis,rank_merge,Jesse Metcalfe,0.0,0.0,1.0,0.0
+29,7,2,False,Jeannie Mai; Monica Aldama,Skai Jackson; Monica Aldama,Monica Aldama; Skai Jackson,rank_merge,Skai Jackson; Monica Aldama,1.0,0.3333333333333333,0.3333333333333333,0.3333333333333333
+29,8,1,False,Chrishell Stause,Jeannie Mai,Jeannie Mai,rank_merge,Jeannie Mai,1.0,0.0,0.0,0.0
+29,9,1,False,AJ McLean,AJ McLean,Johnny Weir,rank_merge,AJ McLean,0.0,1.0,0.0,1.0
+29,10,2,False,Johnny Weir; Skai Jackson,Justina Machado; Nelly,AJ McLean; Justina Machado,rank_merge,Justina Machado; Nelly,0.3333333333333333,0.0,0.0,0.0
+29,11,0,True,Justina Machado; Kaitlyn Bristowe; Nelly; Nev Schulman,,,rank_merge,,1.0,0.0,0.0,0.0
+30,1,0,False,,,,rank_merge,,1.0,1.0,1.0,1.0
+30,2,1,False,Martin Kove,Martin Kove,Martin Kove,rank_merge,Martin Kove,1.0,1.0,1.0,1.0
+30,3,1,False,Christine Chiu,Brian Austin Green,Brian Austin Green,rank_merge,Brian Austin Green,1.0,0.0,0.0,0.0
+30,4,2,False,Brian Austin Green; Matt James,"Matt James; Mike ""The Miz"" Mizanin","Mike ""The Miz"" Mizanin; Matt James",rank_merge,"Matt James; Mike ""The Miz"" Mizanin",1.0,0.3333333333333333,0.3333333333333333,0.3333333333333333
+30,5,1,False,Melanie C,Christine Chiu,Melora Hardin,rank_merge,Christine Chiu,0.0,0.0,0.0,0.0
+30,6,1,False,Kenya Moore,Melanie C,Melanie C,rank_merge,Melanie C,1.0,0.0,0.0,0.0
+30,7,1,False,"Mike ""The Miz"" Mizanin",Kenya Moore,Kenya Moore,rank_merge,Kenya Moore,1.0,0.0,0.0,0.0
+30,8,2,False,Jimmie Allen; Olivia Jade,Suni Lee; Melora Hardin,Olivia Jade; Suni Lee,rank_merge,Suni Lee; Melora Hardin,0.3333333333333333,0.0,0.3333333333333333,0.0
+30,9,2,False,Melora Hardin; Suni Lee,Iman Shumpert; Cody Rigsby,Jimmie Allen; Christine Chiu,rank_merge,Iman Shumpert; Cody Rigsby,0.0,0.0,0.0,0.0
+30,10,0,True,Amanda Kloots; Cody Rigsby; Iman Shumpert; JoJo Siwa,,,rank_merge,,1.0,0.0,0.0,0.0
+31,1,1,False,Jason Lewis,Jason Lewis,Cheryl Ladd,rank_merge,Jason Lewis,0.0,1.0,0.0,1.0
+31,2,1,False,Teresa Giudice,Cheryl Ladd,Jason Lewis,rank_merge,Cheryl Ladd,0.0,0.0,0.0,0.0
+31,3,1,False,Cheryl Ladd,Teresa Giudice,Selma Blair,rank_merge,Teresa Giudice,0.0,0.0,0.0,0.0
+31,4,1,False,Sam Champion,Sam Champion,Joseph Baena,rank_merge,Sam Champion,0.0,1.0,0.0,1.0
+31,5,2,False,Joseph Baena; Selma Blair,Trevor Donovan; Jessie James Decker,Trevor Donovan; Sam Champion,rank_merge,Trevor Donovan; Jessie James Decker,0.3333333333333333,0.0,0.0,0.0
+31,6,1,False,Jessie James Decker,Jordin Sparks,Jordin Sparks,rank_merge,Jordin Sparks,1.0,0.0,0.0,0.0
+31,7,1,False,Jordin Sparks,Vinny Guadagnino,Heidi D'Amelio,rank_merge,Vinny Guadagnino,0.0,0.0,0.0,0.0
+31,8,2,False,Heidi D'Amelio; Vinny Guadagnino,Heidi D'Amelio; Daniel Durant,Jessie James Decker; Vinny Guadagnino,rank_merge,Heidi D'Amelio; Daniel Durant,0.0,0.3333333333333333,0.3333333333333333,0.3333333333333333
+31,9,2,False,Daniel Durant; Trevor Donovan,Wayne Brady; Shangela,Daniel Durant; Wayne Brady,rank_merge,Wayne Brady; Shangela,0.3333333333333333,0.0,0.3333333333333333,0.0
+31,10,0,True,Charli D'Amelio; Gabby Windey; Shangela; Wayne Brady,,,rank_merge,,1.0,0.0,0.0,0.0
+32,1,1,False,Matt Walsh,Matt Walsh,Matt Walsh,rank_merge,Matt Walsh,1.0,1.0,1.0,1.0
+32,2,1,False,Jamie Lynn Spears,Jamie Lynn Spears,Jamie Lynn Spears,rank_merge,Jamie Lynn Spears,1.0,1.0,1.0,1.0
+32,3,1,False,Tyson Beckford,Tyson Beckford,Mira Sorvino,rank_merge,Tyson Beckford,0.0,1.0,0.0,1.0
+32,4,1,False,Adrian Peterson,Barry Williams,Barry Williams,rank_merge,Barry Williams,1.0,0.0,0.0,0.0
+32,5,1,False,Mira Sorvino,Mira Sorvino,Mauricio Umansky,rank_merge,Mira Sorvino,0.0,1.0,0.0,1.0
+32,6,1,False,Mauricio Umansky,Alyson Hannigan,Alyson Hannigan,rank_merge,Alyson Hannigan,1.0,0.0,0.0,0.0
+32,7,1,False,Lele Pons,Lele Pons,Lele Pons,rank_merge,Lele Pons,1.0,1.0,1.0,1.0
+32,8,1,False,Barry Williams,Harry Jowsey,Harry Jowsey,rank_merge,Harry Jowsey,1.0,0.0,0.0,0.0
+32,9,1,False,Harry Jowsey,Jason Mraz,Adrian Peterson,rank_merge,Jason Mraz,0.0,0.0,0.0,0.0
+32,10,0,False,,,,rank_merge,,1.0,1.0,1.0,1.0
+32,11,0,True,Alyson Hannigan; Ariana Madix; Charity Lawson; Jason Mraz; Xochitl Gomez,,,rank_merge,,1.0,0.0,0.0,0.0
+33,1,0,False,,,,rank_merge,,1.0,1.0,1.0,1.0
+33,2,2,False,Anna Delvey; Tori Spelling,Anna Delvey; Reginald VelJohnson,Anna Delvey; Reginald VelJohnson,rank_merge,Anna Delvey; Reginald VelJohnson,1.0,0.3333333333333333,0.3333333333333333,0.3333333333333333
+33,3,2,False,Eric Roberts; Reginald VelJohnson,Tori Spelling; Eric Roberts,Eric Roberts; Tori Spelling,rank_merge,Tori Spelling; Eric Roberts,1.0,0.3333333333333333,0.3333333333333333,0.3333333333333333
+33,4,1,False,Brooks Nader,Dwight Howard ,Dwight Howard ,rank_merge,Dwight Howard ,1.0,0.0,0.0,0.0
+33,5,1,False,Phaedra Parks,Phaedra Parks,Phaedra Parks,rank_merge,Phaedra Parks,1.0,1.0,1.0,1.0
+33,6,1,False,Jenn Tran,Danny Amendola,Brooks Nader,rank_merge,Danny Amendola,0.0,0.0,0.0,0.0
+33,7,1,False,Dwight Howard ,Stephen Nedoroscik,Jenn Tran,rank_merge,Stephen Nedoroscik,0.0,0.0,0.0,0.0
+33,8,0,False,,,,rank_merge,,1.0,1.0,1.0,1.0
+33,9,0,True,Chandler Kinney; Danny Amendola; Ilona Maher; Joey Graziadei; Stephen Nedoroscik,,,rank_merge,,1.0,0.0,0.0,0.0
+34,1,0,False,,,,rank_merge,,1.0,1.0,1.0,1.0
+34,2,2,False,Baron Davis; Corey Feldman,Corey Feldman; Baron Davis,Baron Davis; Corey Feldman,rank_merge,Corey Feldman; Baron Davis,1.0,1.0,1.0,1.0
+34,3,1,False,Lauren Jauregui,Danielle Fishel,Danielle Fishel,rank_merge,Danielle Fishel,1.0,0.0,0.0,0.0
+34,4,1,False,Hilaria Baldwin,Lauren Jauregui,Lauren Jauregui,rank_merge,Lauren Jauregui,1.0,0.0,0.0,0.0
+34,5,0,False,,,,rank_merge,,1.0,1.0,1.0,1.0
+34,6,1,False,Scott Hoying,Andy Richter,Andy Richter,rank_merge,Andy Richter,1.0,0.0,0.0,0.0
+34,7,1,False,Jen Affleck,Jen Affleck,Scott Hoying,rank_merge,Jen Affleck,0.0,1.0,0.0,1.0
+34,8,1,False,Danielle Fishel,Scott Hoying,Jen Affleck,rank_merge,Scott Hoying,0.0,0.0,0.0,0.0
+34,9,1,False,Andy Richter,Hilaria Baldwin,Hilaria Baldwin,rank_merge,Hilaria Baldwin,1.0,0.0,0.0,0.0
+34,10,1,False,Whitney Leavitt,Elaine Hendrix,Elaine Hendrix,rank_merge,Elaine Hendrix,1.0,0.0,0.0,0.0
+34,11,0,True,Alix Earle; Dylan Efron; Elaine Hendrix; Jordan Chiles; Robert Irwin,,,rank_merge,,1.0,0.0,0.0,0.0

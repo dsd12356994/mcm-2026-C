@@ -1,0 +1,104 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+
+\begin{document}
+
+\section{Q4: A New Weekly Combination System (Fair vs. Exciting)}
+
+\subsection{Weekly normalization}
+For season $s$ and week $w$, let $\mathcal{I}_{s,w}$ be the set of couples still competing.
+Let $J_{i,w}$ be the total judges' points for couple $i$ in week $w$ and $V_{i,w}$ be the (estimated) fan votes.
+We normalize them into weekly shares:
+\[
+j_{i,w}=\frac{J_{i,w}}{\sum_{k\in\mathcal{I}_{s,w}} J_{k,w}},\qquad
+v_{i,w}=\frac{V_{i,w}}{\sum_{k\in\mathcal{I}_{s,w}} V_{k,w}}.
+\]
+Hence $\sum_{i\in\mathcal{I}_{s,w}} j_{i,w}=1$ and $\sum_{i\in\mathcal{I}_{s,w}} v_{i,w}=1$.
+
+\subsection{Scheme A (Fair-first): synergy with imbalance penalty}
+To discourage one-dimensional outcomes (high fan votes but low technical scores, or vice versa),
+we use a multiplicative synergy term (weighted geometric mean):
+\[
+G_{i,w}=j_{i,w}^{\alpha}\,v_{i,w}^{1-\alpha},
+\]
+and apply a soft imbalance penalty:
+\[
+P_{i,w}=\exp\!\left(-\lambda\,(j_{i,w}-v_{i,w})^2\right).
+\]
+The weekly composite score is
+\[
+S_{i,w}=G_{i,w}\cdot P_{i,w},
+\]
+with $\alpha=0.6$ and $\lambda=3.0$ in our fair-first setting.
+
+\subsection{Elimination rule: bottom-two + judges' pick}
+Let $k_{s,w}$ be the observed number of eliminations in week $w$ of season $s$.
+Repeat the following $k_{s,w}$ times:
+(1) identify the bottom-two set $\mathcal{B}$ as the two couples with the smallest $S_{i,w}$;
+(2) eliminate the couple in $\mathcal{B}$ with smaller judges' share $j_{i,w}$.
+
+\subsection{Scheme B (Exciting-first): fan-driven with momentum}
+To increase audience engagement, we assign a fan-heavy linear score:
+\[
+S^{(0)}_{i,w}=0.35\,j_{i,w}+0.65\,v_{i,w}.
+\]
+We further add a momentum bonus capturing week-to-week fan-share growth:
+\[
+\Delta v_{i,w}=\max\left(0,\;v_{i,w}-v_{i,w-1}\right),\qquad
+S_{i,w}=S^{(0)}_{i,w}+\eta\,\Delta v_{i,w},
+\]
+with $\eta=0.15$.
+We eliminate the bottom $k_{s,w}$ couples by $S_{i,w}$ (no judges' final pick).
+
+\subsection{Scheme C (Compromise): entropy-adaptive weighting}
+Within a week, a signal that better differentiates couples should receive higher weight.
+Let $p=(p_1,\ldots,p_n)$ be a probability vector over the $n=|\mathcal{I}_{s,w}|$ couples.
+We use normalized Shannon entropy:
+\[
+H(p)= -\frac{1}{\ln n}\sum_{i=1}^{n} p_i\ln p_i \in [0,1],
+\]
+and define diversity $d=1-H$.
+Let $d_J$ be the diversity of $\{j_{i,w}\}$ and $d_F$ of $\{v_{i,w}\}$, then
+\[
+\alpha_w=\frac{d_J}{d_J+d_F},\qquad
+\alpha_w\leftarrow \min\big(0.65,\max(0.35,\alpha_w)\big).
+\]
+The weekly score is
+\[
+S_{i,w}=\left(j_{i,w}^{\alpha_w}v_{i,w}^{1-\alpha_w}\right)\cdot
+\exp\!\left(-\lambda\,(j_{i,w}-v_{i,w})^2\right),
+\]
+with a mild penalty $\lambda=1.0$, and we apply the same bottom-two + judges' pick elimination rule as Scheme A.
+
+\subsection{Evaluation metrics}
+For each season-week with at least one elimination, let $A_{s,w}$ be the set of actually eliminated couples and
+$\hat A_{s,w}$ the predicted set. Let $k_{s,w}=|A_{s,w}|$.
+
+\paragraph{Exact match.}
+\[
+\text{Exact}_{s,w}=\mathbf{1}\{\hat A_{s,w}=A_{s,w}\}.
+\]
+
+\paragraph{Elimination recall.}
+\[
+\text{Recall}_{s,w}=\frac{|\hat A_{s,w}\cap A_{s,w}|}{k_{s,w}}.
+\]
+
+\paragraph{Suspense proxy (margin at the cutoff).}
+Let $S_{(1)}\le\cdots\le S_{(n)}$ be sorted weekly scores (ascending). Define
+\[
+\text{Margin}_{s,w}=S_{(k_{s,w}+1)}-S_{(k_{s,w})},
+\]
+where smaller margin implies a closer race near the elimination boundary.
+
+\subsection{Season-stratified bootstrap (95\% CI)}
+To quantify uncertainty while preserving season structure, we use a season-stratified bootstrap.
+For each scheme, within each season $s$ we resample (with replacement) that season's elimination weeks,
+keeping the same number of elimination weeks as observed. Concatenating all resampled seasons yields one replicate.
+Repeating this procedure $B$ times (we use $B=2000$), we obtain an empirical distribution for each metric.
+The 95\% confidence interval is reported as the $[2.5\%,97.5\%]$ percentile interval.
+
+\end{document}
+

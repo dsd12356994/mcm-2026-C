@@ -1,0 +1,103 @@
+scheme,season,predicted_winner,actual_winner,winner_match,predicted_top3
+A_fair_first,1,Rachel Hunter,Kelly Monaco,False,Rachel Hunter | Trista Sutter | 
+B_exciting_first,1,,Kelly Monaco,False, |  | 
+C_compromise,1,Rachel Hunter,Kelly Monaco,False,Rachel Hunter | Trista Sutter | 
+A_fair_first,2,Giselle Fernandez,Drew Lachey,False,Giselle Fernandez | Tatum O'Neal | 
+B_exciting_first,2,Giselle Fernandez,Drew Lachey,False,Giselle Fernandez | Tatum O'Neal | 
+C_compromise,2,Giselle Fernandez,Drew Lachey,False,Giselle Fernandez | Tatum O'Neal | 
+A_fair_first,3,Harry Hamlin,Emmitt Smith,False,Harry Hamlin | Shanna Moakler | Vivica A. Fox
+B_exciting_first,3,,Emmitt Smith,False, |  | 
+C_compromise,3,Harry Hamlin,Emmitt Smith,False,Harry Hamlin | Shanna Moakler | Vivica A. Fox
+A_fair_first,4,Paulina Porizkova,Apolo Anton Ohno,False,Paulina Porizkova | Shandi Finnessey | 
+B_exciting_first,4,,Apolo Anton Ohno,False, |  | 
+C_compromise,4,Paulina Porizkova,Apolo Anton Ohno,False,Paulina Porizkova | Shandi Finnessey | 
+A_fair_first,5,Albert Reed,Helio Castroneves,False,Albert Reed | Sabrina Bryan | 
+B_exciting_first,5,,Helio Castroneves,False, |  | 
+C_compromise,5,Albert Reed,Helio Castroneves,False,Albert Reed | Sabrina Bryan | 
+A_fair_first,6,Mario,Kristi Yamaguchi,False,Mario | Penn Jillette | Shannon Elizabeth
+B_exciting_first,6,,Kristi Yamaguchi,False, |  | 
+C_compromise,6,Mario,Kristi Yamaguchi,False,Mario | Penn Jillette | Shannon Elizabeth
+A_fair_first,7,Misty May-Treanor,Brooke Burke,False,Misty May-Treanor | Susan Lucci | Ted McGinley
+B_exciting_first,7,,Brooke Burke,False, |  | 
+C_compromise,7,Misty May-Treanor,Brooke Burke,False,Misty May-Treanor | Susan Lucci | Ted McGinley
+A_fair_first,8,Belinda Carlisle,Shawn Johnson,False,Belinda Carlisle | David Alan Grier | Denise Richards
+B_exciting_first,8,Shawn Johnson,Shawn Johnson,True,Shawn Johnson | Gilles Marini | Melissa Rycroft
+C_compromise,8,Belinda Carlisle,Shawn Johnson,False,Belinda Carlisle | David Alan Grier | Denise Richards
+A_fair_first,9,Chuck Liddell,Donny Osmond,False,Chuck Liddell | Debi Mazar | Joanna Krupa
+B_exciting_first,9,,Donny Osmond,False, |  | 
+C_compromise,9,Chuck Liddell,Donny Osmond,False,Chuck Liddell | Debi Mazar | Joanna Krupa
+A_fair_first,10,Pamela Anderson,Nicole Scherzinger,False,Pamela Anderson | Shannen Doherty | 
+B_exciting_first,10,,Nicole Scherzinger,False, |  | 
+C_compromise,10,Pamela Anderson,Nicole Scherzinger,False,Pamela Anderson | Shannen Doherty | 
+A_fair_first,11,Audrina Patridge,Jennifer Grey,False,Audrina Patridge | Florence Henderson | Rick Fox
+B_exciting_first,11,,Jennifer Grey,False, |  | 
+C_compromise,11,Audrina Patridge,Jennifer Grey,False,Audrina Patridge | Florence Henderson | Rick Fox
+A_fair_first,12,Sugar Ray Leonard,Hines Ward,False,Sugar Ray Leonard |  | 
+B_exciting_first,12,,Hines Ward,False, |  | 
+C_compromise,12,Sugar Ray Leonard,Hines Ward,False,Sugar Ray Leonard |  | 
+A_fair_first,13,Chynna Phillips,J.R. Martinez,False,Chynna Phillips | Elisabetta Canalis | Kristin Cavallari
+B_exciting_first,13,,J.R. Martinez,False, |  | 
+C_compromise,13,Chynna Phillips,J.R. Martinez,False,Chynna Phillips | Elisabetta Canalis | Kristin Cavallari
+A_fair_first,14,Jaleel White,Donald Driver,False,Jaleel White | Sherri Sheperd | 
+B_exciting_first,14,,Donald Driver,False, |  | 
+C_compromise,14,Jaleel White,Donald Driver,False,Jaleel White | Sherri Sheperd | 
+A_fair_first,15,Gilles Marini,Melissa Rycroft,False,Gilles Marini | Helio Castroneves | Joey Fatone
+B_exciting_first,15,,Melissa Rycroft,False, |  | 
+C_compromise,15,Gilles Marini,Melissa Rycroft,False,Gilles Marini | Helio Castroneves | Joey Fatone
+A_fair_first,16,,Kellie Pickler,False, |  | 
+B_exciting_first,16,,Kellie Pickler,False, |  | 
+C_compromise,16,,Kellie Pickler,False, |  | 
+A_fair_first,17,Corbin Bleu,Amber Riley,False,Corbin Bleu |  | 
+B_exciting_first,17,Amber Riley,Amber Riley,True,Amber Riley | Corbin Bleu | Jack Osbourne
+C_compromise,17,Corbin Bleu,Amber Riley,False,Corbin Bleu |  | 
+A_fair_first,18,Danica McKellar,Meryl Davis,False,Danica McKellar | Diana Nyad | 
+B_exciting_first,18,,Meryl Davis,False, |  | 
+C_compromise,18,Danica McKellar,Meryl Davis,False,Danica McKellar | Diana Nyad | 
+A_fair_first,19,Janel Parrish,Alfonso Ribeiro,False,Janel Parrish | Bethany Mota | 
+B_exciting_first,19,Alfonso Ribeiro,Alfonso Ribeiro,True,Alfonso Ribeiro | Sadie Robertson | Janel Parrish
+C_compromise,19,Janel Parrish,Alfonso Ribeiro,False,Janel Parrish | Bethany Mota | 
+A_fair_first,20,Michael Sam,Rumer Willis,False,Michael Sam | Redfoo | Willow Shields
+B_exciting_first,20,,Rumer Willis,False, |  | 
+C_compromise,20,Michael Sam,Rumer Willis,False,Michael Sam | Redfoo | Willow Shields
+A_fair_first,21,Bindi Irwin,Bindi Irwin,True,Bindi Irwin |  | 
+B_exciting_first,21,Nick Carter,Bindi Irwin,False,Nick Carter | Carlos PenaVega | Bindi Irwin
+C_compromise,21,Bindi Irwin,Bindi Irwin,True,Bindi Irwin |  | 
+A_fair_first,22,Marla Maples,Nyle DiMarco,False,Marla Maples |  | 
+B_exciting_first,22,,Nyle DiMarco,False, |  | 
+C_compromise,22,Marla Maples,Nyle DiMarco,False,Marla Maples |  | 
+A_fair_first,23,Laurie Hernandez,Laurie Hernandez,True,Laurie Hernandez | Jana Kramer | 
+B_exciting_first,23,Laurie Hernandez,Laurie Hernandez,True,Laurie Hernandez | James Hinchcliffe | Calvin Johnson Jr.
+C_compromise,23,Laurie Hernandez,Laurie Hernandez,True,Laurie Hernandez | Jana Kramer | 
+A_fair_first,24,Erika Jayne,Rashad Jennings,False,Erika Jayne | Heather Morris | 
+B_exciting_first,24,,Rashad Jennings,False, |  | 
+C_compromise,24,Erika Jayne,Rashad Jennings,False,Erika Jayne | Heather Morris | 
+A_fair_first,25,Debbie Gibson,Jordan Fisher,False,Debbie Gibson | Vanessa Lachey | 
+B_exciting_first,25,,Jordan Fisher,False, |  | 
+C_compromise,25,Debbie Gibson,Jordan Fisher,False,Debbie Gibson | Vanessa Lachey | 
+A_fair_first,26,Arike Ogunbowale,Adam Rippon,False,Arike Ogunbowale | Jamie Anderson | 
+B_exciting_first,26,,Adam Rippon,False, |  | 
+C_compromise,26,Arike Ogunbowale,Adam Rippon,False,Arike Ogunbowale | Jamie Anderson | 
+A_fair_first,27,Juan Pablo Di Pace,Bobby Bones,False,Juan Pablo Di Pace | Nancy McKeon | Nikki Glaser
+B_exciting_first,27,,Bobby Bones,False, |  | 
+C_compromise,27,Juan Pablo Di Pace,Bobby Bones,False,Juan Pablo Di Pace | Nancy McKeon | Nikki Glaser
+A_fair_first,28,Ally Brooke,Hannah Brown,False,Ally Brooke | Kel Mitchell | 
+B_exciting_first,28,Ally Brooke,Hannah Brown,False,Ally Brooke | Hannah Brown | Kel Mitchell
+C_compromise,28,Ally Brooke,Hannah Brown,False,Ally Brooke | Kel Mitchell | Hannah Brown
+A_fair_first,29,Justina Machado,Kaitlyn Bristowe,False,Justina Machado | Kaitlyn Bristowe | Nev Schulman
+B_exciting_first,29,Justina Machado,Kaitlyn Bristowe,False,Justina Machado | Kaitlyn Bristowe | Nev Schulman
+C_compromise,29,Justina Machado,Kaitlyn Bristowe,False,Justina Machado | Kaitlyn Bristowe | Nev Schulman
+A_fair_first,30,Melora Hardin,Iman Shumpert,False,"Melora Hardin | Mike ""The Miz"" Mizanin | Suni Lee"
+B_exciting_first,30,Melora Hardin,Iman Shumpert,False,"Melora Hardin | Mike ""The Miz"" Mizanin | Suni Lee"
+C_compromise,30,Melora Hardin,Iman Shumpert,False,"Melora Hardin | Mike ""The Miz"" Mizanin | Suni Lee"
+A_fair_first,31,Jessie James Decker,Charli D'Amelio,False,Jessie James Decker |  | 
+B_exciting_first,31,,Charli D'Amelio,False, |  | 
+C_compromise,31,Jessie James Decker,Charli D'Amelio,False,Jessie James Decker |  | 
+A_fair_first,32,Xochitl Gomez,Xochitl Gomez,True,Xochitl Gomez | Jason Mraz | Charity Lawson
+B_exciting_first,32,Xochitl Gomez,Xochitl Gomez,True,Xochitl Gomez | Jason Mraz | Charity Lawson
+C_compromise,32,Xochitl Gomez,Xochitl Gomez,True,Xochitl Gomez | Jason Mraz | Charity Lawson
+A_fair_first,33,Jenn Tran,Joey Graziadei,False,Jenn Tran |  | 
+B_exciting_first,33,Jenn Tran,Joey Graziadei,False,Jenn Tran |  | 
+C_compromise,33,Jenn Tran,Joey Graziadei,False,Jenn Tran |  | 
+A_fair_first,34,Alix Earle,Robert Irwin,False,Alix Earle | Jordan Chiles | Robert Irwin
+B_exciting_first,34,Alix Earle,Robert Irwin,False,Alix Earle | Jordan Chiles | Robert Irwin
+C_compromise,34,Alix Earle,Robert Irwin,False,Alix Earle | Jordan Chiles | Robert Irwin

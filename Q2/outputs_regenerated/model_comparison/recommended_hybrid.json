@@ -1,0 +1,18 @@
+{
+  "fan_votes": {
+    "new_model": "ridge",
+    "alpha_baseline": 0.6,
+    "rmse": 36477.35051280636,
+    "mae": 22482.114588666787,
+    "mape": 0.23615075437926783,
+    "n": 1266
+  },
+  "judge_total_score": {
+    "new_model": "ridge",
+    "alpha_baseline": 0.25,
+    "rmse": 5.764294237363515,
+    "mae": 4.218579110146288,
+    "mape": 0.1470640227698509,
+    "n": 1266
+  }
+}

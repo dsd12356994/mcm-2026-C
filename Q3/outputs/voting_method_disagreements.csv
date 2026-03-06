@@ -1,0 +1,57 @@
+﻿season,week,method_used,actual_eliminated,pred_by_rank,pred_by_percent,rank_correct,percent_correct,same_result
+1,2,rank,Trista Sutter,Kelly Monaco,Trista Sutter,False,True,False
+1,4,rank,Rachel Hunter,Joey McIntyre,Rachel Hunter,False,True,False
+2,2,rank,Tatum O'Neal,Tatum O'Neal,Master P,True,False,False
+2,3,rank,Giselle Fernandez,Jerry Rice,Master P,False,False,False
+3,3,percent,Harry Hamlin,Jerry Springer,Harry Hamlin,False,True,False
+3,4,percent,Vivica A. Fox,Jerry Springer,Vivica A. Fox,False,True,False
+4,2,percent,Paulina Porizkova,Shandi Finnessey,Paulina Porizkova,False,True,False
+4,3,percent,Shandi Finnessey,John Ratzenberger,Shandi Finnessey,False,True,False
+4,4,percent,Leeza Gibbons,Clyde Drexler,Leeza Gibbons,False,True,False
+4,6,percent,Heather Mills,John Ratzenberger,Heather Mills,False,True,False
+5,2,percent,Albert Reed,Mark Cuban,Albert Reed,False,True,False
+5,6,percent,Sabrina Bryan,Marie Osmond,Sabrina Bryan,False,True,False
+6,8,percent,Mario,Marissa Jaret Winokur,Mario,False,True,False
+7,2,percent,Misty May-Treanor,Kim Kardashian,Misty May-Treanor,False,True,False
+8,2,percent,Belinda Carlisle,Steve Wozniak,Belinda Carlisle,False,True,False
+8,5,percent,David Alan Grier,Lawrence Taylor,David Alan Grier,False,True,False
+8,9,percent,Lil' Kim,Ty Murray,Lil' Kim,False,True,False
+10,2,percent,Shannen Doherty,Kate Gosselin,Buzz Aldrin,False,False,False
+11,6,percent,Audrina Patridge,Bristol Palin,Kurt Warner,False,False,False
+11,7,percent,Rick Fox,Kyle Massey,Rick Fox,False,True,False
+12,7,percent,Kendra Wilkinson,Romeo,Kendra Wilkinson,False,True,False
+13,2,percent,Elisabetta Canalis,Hope Solo,Elisabetta Canalis,False,True,False
+13,3,percent,Kristin Cavallari,Nancy Grace,Kristin Cavallari,False,True,False
+14,9,percent,Maria Menounos,William Levy,Maria Menounos,False,True,False
+15,2,percent,Joey Fatone,Kirstie Alley,Joey Fatone,False,True,False
+15,3,percent,Helio Castroneves,Drew Lachey,Helio Castroneves,False,True,False
+15,4,percent,Bristol Palin,Kirstie Alley,Bristol Palin,False,True,False
+15,6,percent,Sabrina Bryan,Kirstie Alley,Sabrina Bryan,False,True,False
+17,7,percent,"Nicole ""Snooki"" Polizzi",Leah Remini,"Nicole ""Snooki"" Polizzi",False,True,False
+17,9,percent,Elizabeth Berkley Lauren,Amber Riley,Bill Engvall,False,False,False
+18,1,percent,Diana Nyad,Billy Dee Williams,Diana Nyad,False,True,False
+18,9,percent,Charlie White,Candace Cameron Bure,Charlie White,False,True,False
+19,2,percent,Tavis Smiley,Michael Waltrip,Tavis Smiley,False,True,False
+19,4,percent,Betsey Johnson,Michael Waltrip,Betsey Johnson,False,True,False
+19,6,percent,Jonathan Bennett,Michael Waltrip,Jonathan Bennett,False,True,False
+20,2,percent,Redfoo,Noah Galloway,Chris Soules,False,False,False
+20,4,percent,Michael Sam,Suzanne Somers,Michael Sam,False,True,False
+20,5,percent,Suzanne Somers,Chris Soules,Suzanne Somers,False,True,False
+20,9,percent,Nastia Liukin,Rumer Willis,Nastia Liukin,False,True,False
+21,7,percent,Hayes Grier,Nick Carter,Hayes Grier,False,True,False
+22,4,percent,Marla Maples,Jodie Sweetin,Marla Maples,False,True,False
+22,7,percent,Kim Fields,Jodie Sweetin,Von Miller,False,False,False
+22,8,percent,Jodie Sweetin,Antonio Brown,Wanya Morris,False,False,False
+23,8,percent,Ryan Lochte,Marilu Henner,Ryan Lochte,False,True,False
+23,10,percent,Terra Jole,Jana Kramer,Terra Jole,False,True,False
+24,5,percent,Erika Jayne,Bonner Bolton,Erika Jayne,False,True,False
+24,6,percent,Heather Morris,Nick Viall,Heather Morris,False,True,False
+24,9,percent,Simone Biles,Normani,Simone Biles,False,True,False
+25,9,percent,Victoria Arlen,Frankie Muniz,Victoria Arlen,False,True,False
+27,7,percent,John Schneider,John Schneider,DeMarcus Ware,True,False,False
+28,7,rank,Karamo Brown,Kate Flannery,Karamo Brown,False,True,False
+28,8,rank,Kate Flannery,Sean Spicer,Kate Flannery,False,True,False
+30,7,rank,"Mike ""The Miz"" Mizanin","Mike ""The Miz"" Mizanin",Iman Shumpert,True,False,False
+31,7,rank,Jordin Sparks,Jordin Sparks,Vinny Guadagnino,True,False,False
+31,9,rank,Trevor Donovan,Trevor Donovan,Daniel Durant,True,False,False
+32,8,rank,Barry Williams,Harry Jowsey,Barry Williams,False,True,False

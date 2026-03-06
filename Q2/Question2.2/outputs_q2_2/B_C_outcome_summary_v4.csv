@@ -1,0 +1,5 @@
+﻿season,celebrity_name,final_rank_percent_merge,final_rank_rank_merge,final_rank_percent_merge_judgesave,final_rank_rank_merge_judgesave,actual_method,actual_placement,actual_elimination_week,counterfactual_method,counterfactual_final_rank_baseline,counterfactual_elimination_week_baseline,counterfactual_final_rank_judgesave,counterfactual_elimination_week_judgesave
+2,Jerry Rice,7.0,7.0,7.0,7.0,rank_merge,2.0,8.0,percent_merge,7.0,4.0,7.0,4.0
+4,Billy Ray Cyrus,10.0,10.0,10.0,10.0,percent_merge,5.0,8.0,rank_merge,10.0,3.0,10.0,3.0
+11,Bristol Palin,8.0,8.0,9.0,9.0,percent_merge,3.0,10.0,rank_merge,8.0,5.0,9.0,4.0
+27,Bobby Bones,6.0,7.0,6.0,10.0,percent_merge,1.0,9.0,rank_merge,7.0,7.0,10.0,4.0

@@ -1,0 +1,4 @@
+﻿season,week,method,judge_save,celebrity_name,n_active,k_eliminate,is_finale_week,judge_share_hat,fan_share_hat,judge_rank_hat,fan_rank_hat,S_pct,S_rank,in_bottom2,eliminated_this_week
+4,1,rank_merge,True,Billy Ray Cyrus,11,0,False,0.0880810483087011,0.08747345046694374,8.0,8.0,0.17555449877564483,16.0,False,False
+4,2,rank_merge,True,Billy Ray Cyrus,11,1,False,0.0869576554678473,0.08760492270759927,8.0,8.0,0.17456257817544657,16.0,False,False
+4,3,rank_merge,True,Billy Ray Cyrus,10,1,False,0.09336879699610308,0.09617924523440918,10.0,9.0,0.18954804223051225,19.0,True,True

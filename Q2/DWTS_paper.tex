@@ -1,0 +1,119 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{amsmath, amssymb}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{hyperref}
+
+\title{Modeling Judge--Audience Interaction and Decision Rules in DWTS}
+\author{}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Talent shows typically aggregate expert judging and public voting. Small changes in aggregation rules can alter eliminations and champions. Using Dancing with the Stars (DWTS) season-week data (judge scores, contestant identities, and final placements) and externally documented rule variants, we model the interaction between judges' scores, estimated fan votes, and competition outcomes. We compare rank-based and percentage-based aggregation, quantify disagreement patterns, and evaluate an alternative ``judge-save'' elimination mechanism.
+\end{abstract}
+
+\section{Introduction}
+
+\subsection{Background}
+With the rapid development of online media and popularity of reality shows, the audience centred participation has been increasingly important (Pendrorn \& Pitout, 2006). One particular type of shows is talent show. Normally, the results of talent show depend a combination of expert rating and public voting. Therefore, tiny changes in the aggregation rules may cause the altering of weekly elimination and final champion.
+
+A U.S. talent show Dancing with the Stars (DWTS) provides a classical and data-rich phenomenon. A panel of judges mark each performer, while in the meantime, audiences vote for their preferred couples or person. In the past seasons, they adopt two methods, either rank-based combination or percentage-based combination, to make the decisions. Nevertheless, conflicts still exist. Controversial results show that some performers with low scores from judges, i.e., technically weaker dancers, achieve high final results due to significant audience influence. These controversies raise some meaningful questions in both practical and theoretical aspects: How different aggregation methods shift influence and weighting between judges and audiences? How to improve decision rules to balance between fairness, transparency and audience engagement?
+
+\subsection{Problem restatement}
+We are given a dataset for DWTS covering 34 seasons, including contestants, professional partners, weekly judge scores, nationalities, and final placements. Fan votes are not declared. Based on the data and externally documented information about DWTS decision rules, we aim to:
+\begin{itemize}
+  \item estimate fan votes (or weekly fan vote shares) from available information and validate the estimates;
+  \item compare aggregation methods (rank-based vs.\ percentage-based) and quantify how outcomes change under counterfactual rules;
+  \item propose an alternative aggregation/elimination rule that balances fairness, transparency, and audience engagement.
+\end{itemize}
+
+\section{Methods}
+
+\subsection{Two aggregation rules}
+For a given season $s$, week $t$, and contestant $i$, denote judge share $J_{s,t,i}$ and fan share $F_{s,t,i}$ (both normalized within the active contestants that week).
+
+\paragraph{Percentage-based merge (Percent-merge).}
+\[
+S^{(pct)}_{s,t,i} = J_{s,t,i} + F_{s,t,i},
+\]
+where larger values are better. For a non-finale week, eliminate the $k_{s,t}$ contestants with the smallest $S^{(pct)}$.
+
+\paragraph{Rank-based merge (Rank-merge).}
+Let $r^{(J)}_{s,t,i}$ be the rank (1 is best) of $J_{s,t,i}$ among active contestants in week $(s,t)$, and similarly $r^{(F)}_{s,t,i}$ for $F_{s,t,i}$. Define:
+\[
+S^{(rank)}_{s,t,i} = r^{(J)}_{s,t,i} + r^{(F)}_{s,t,i},
+\]
+where smaller values are better. For a non-finale week, eliminate the $k_{s,t}$ contestants with the largest $S^{(rank)}$.
+
+\subsection{Disagreement between judges and fans}
+We measure week-level judge--fan disagreement in rank units:
+\[
+d_{s,t,i} = r^{(J)}_{s,t,i} - r^{(F)}_{s,t,i}.
+\]
+Large $|d|$ indicates a contestant strongly preferred by one side relative to the other.
+
+\subsection{Counterfactual simulation and ``judge-save'' rule}
+To simulate full-season counterfactual paths when early eliminations differ from the observed season, we impute missing future-week ``strength'' signals for judges and fans using a growth-curve model (fit per season), and renormalize within each simulated week to obtain $\hat{J}_{s,t,i}$ and $\hat{F}_{s,t,i}$.
+
+We also evaluate a ``judge-save'' mechanism: for weeks with exactly one elimination ($k_{s,t}=1$), first identify the bottom two contestants under the chosen aggregation rule; then eliminate the contestant with lower judge share among the bottom two.
+
+\section{Results}
+
+\subsection{Global comparison of aggregation rules}
+We first conduct a \emph{weekly observed} comparison aligned to the show mechanics: for each $(s,t)$ we apply both Percent-merge and Rank-merge to the contestants who appear in the data that week. We then compare predicted eliminations and winners to the observed outcomes. Figures~\ref{fig:mc_champacc}--\ref{fig:mc_judgesave_change} summarize cross-season performance, and Table~\ref{tab:mcdm_rank} provides a multi-criteria ranking (TOPSIS with entropy weights).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{outputs_regenerated/method_compare/figures/champion_accuracy_by_method.png}
+  \caption{Champion accuracy by method variant (weekly observed).}
+  \label{fig:mc_champacc}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{outputs_regenerated/method_compare/figures/elim_match_rate_by_method.png}
+  \caption{Weekly elimination match rate versus observed eliminations (non-finale weeks).}
+  \label{fig:mc_elimmatch}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{outputs_regenerated/method_compare/figures/judgesave_change_rate.png}
+  \caption{How often judge-save changes the elimination outcome (weekly observed).}
+  \label{fig:mc_judgesave_change}
+\end{figure}
+
+% Generated by regenerated_models/plot_method_compare.py
+\input{outputs_regenerated/method_compare/evaluation/method_rank_topsis_entropy.tex}
+
+\subsection{Controversial cases and outcome sensitivity}
+For selected controversial contestants (S2 Jerry Rice, S4 Billy Ray Cyrus, S11 Bristol Palin, S27 Bobby Bones), we quantify judge--fan disagreement and compare counterfactual outcomes across rule variants.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{outputs_regenerated/method_compare/figures/controversy_d_timeseries.png}
+  \caption{Weekly judge--fan disagreement \(d=r^{(J)}-r^{(F)}\) for four controversial cases (weekly observed).}
+  \label{fig:mc_controversy_d}
+\end{figure}
+
+\subsection{System-level evaluation of judge-save}
+We evaluate judge-save by (i) how frequently it changes the eliminated couple relative to baseline (Fig.~\ref{fig:mc_judgesave_change}) and (ii) whether it reduces disagreement proxies among eliminated contestants.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\linewidth]{outputs_regenerated/method_compare/figures/disagreement_proxy_by_method.png}
+  \caption{Disagreement proxy comparison across method variants (weekly observed). Lower values indicate lower judge--fan disagreement proxy.}
+  \label{fig:mc_disagreement_proxy}
+\end{figure}
+
+\section{Discussion and recommendation}
+Our comparison indicates that aggregation choice can materially alter eliminations and champions, especially for contestants with large judge--fan disagreement. A judge-save mechanism can increase technical fairness (protecting judge-favored contestants) but may reduce audience influence and introduce a systematic shift toward judge preferences. A practical recommendation is a transparent hybrid: keep Percent-merge as the baseline weekly score for simplicity and audience engagement, and apply judge-save only in clearly defined cases (e.g., $k=1$ and bottom-two gap below a threshold), with public disclosure of the rule.
+
+\end{document}
+

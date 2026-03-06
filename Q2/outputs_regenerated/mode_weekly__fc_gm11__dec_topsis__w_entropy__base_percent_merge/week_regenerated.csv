@@ -1,0 +1,11 @@
+﻿season,week,k_eliminate,is_finale_week,eliminated_names,baseline_bottom_names,actual_eliminated_names,n_contestants,decision,weights,mode,finale_order_decision,finale_order_baseline,winner
+11,1,1,False,David Hasselhoff,David Hasselhoff,David Hasselhoff,12,topsis,entropy,weekly,,,
+11,2,1,False,Brandy,Michael Bolton,Michael Bolton,11,topsis,entropy,weekly,,,
+11,3,1,False,The Situation,Margaret Cho,Margaret Cho,10,topsis,entropy,weekly,,,
+11,4,1,False,The Situation,The Situation,The Situation,9,topsis,entropy,weekly,,,
+11,5,1,False,Florence Henderson,Florence Henderson,Florence Henderson,8,topsis,entropy,weekly,,,
+11,6,1,False,Kurt Warner,Audrina Patridge,Audrina Patridge,7,topsis,entropy,weekly,,,
+11,7,1,False,Bristol Palin,Rick Fox,Rick Fox,6,topsis,entropy,weekly,,,
+11,8,1,False,Kurt Warner,Kurt Warner,Kurt Warner,5,topsis,entropy,weekly,,,
+11,9,1,False,Brandy,Brandy,Brandy,4,topsis,entropy,weekly,,,
+11,10,0,True,,,Kyle Massey;Jennifer Grey;Bristol Palin,3,topsis,entropy,weekly,Jennifer Grey;Kyle Massey;Bristol Palin,Jennifer Grey;Kyle Massey;Bristol Palin,Jennifer Grey

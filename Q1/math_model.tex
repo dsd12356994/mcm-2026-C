@@ -1,0 +1,159 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{geometry}
+\geometry{margin=1in}
+
+\title{Mathematical Model for Inferring Weekly Fan Vote Shares}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{Notation}
+Consider a season $s$ and week $t$. Let $\mathcal{I}_{s,t}$ be the set of contestants who compete in week $t$, with $n_{s,t}=|\mathcal{I}_{s,t}|$. Let $E_{s,t}\subseteq \mathcal{I}_{s,t}$ be the set of contestants eliminated (or withdrawn) \emph{in} week $t$.
+
+Let $J_{s,t,i}>0$ be the observed judge total score for contestant $i\in\mathcal{I}_{s,t}$. Define the normalized judge share
+\begin{equation}
+\sigma_{s,t,i}=\frac{J_{s,t,i}}{\sum_{j\in\mathcal{I}_{s,t}}J_{s,t,j}}.
+\end{equation}
+
+The latent quantity of interest is the weekly fan vote share vector
+\begin{equation}
+\mathbf{v}_{s,t}=(v_{s,t,i})_{i\in\mathcal{I}_{s,t}}\in\Delta^{n_{s,t}-1},
+\qquad
+v_{s,t,i}\ge 0,
+\qquad
+\sum_{i\in\mathcal{I}_{s,t}} v_{s,t,i}=1.
+\end{equation}
+Because true vote totals are unknown, we interpret $\mathbf{v}_{s,t}$ as \emph{relative} audience support.
+
+\section{Observed elimination week}
+In the dataset format where judge scores after elimination become zero, the elimination week can be inferred as
+\begin{equation}
+\mathrm{ElimWeek}(s,i)=\max\{t:\;J_{s,t,i}>0\}.
+\end{equation}
+Then $i\in E_{s,t}$ if and only if $\mathrm{ElimWeek}(s,i)=t$.
+
+\section{Show merge rules}
+\subsection{Combined by percent}
+For percent-merge seasons, define the weekly combined score
+\begin{equation}
+M_{s,t,i}=w\,\sigma_{s,t,i}+(1-w)\,v_{s,t,i},
+\qquad
+w\in[0,1].
+\end{equation}
+The observed elimination implies the ordering constraint
+\begin{equation}
+\max_{i\in E_{s,t}} M_{s,t,i}\;\le\;\min_{j\in \mathcal{I}_{s,t}\setminus E_{s,t}} M_{s,t,j}-\eta,
+\qquad
+\eta>0,
+\label{eq:percent_elim_constraint}
+\end{equation}
+which ensures every eliminated contestant has strictly lower combined score than every non-eliminated contestant.
+
+\subsection{Combined by rank}
+For rank-merge seasons, let $r^{(J)}_{s,t,i}\in\{1,\dots,n_{s,t}\}$ be the judge rank of contestant $i$ in week $t$ (smaller is better). Let $r^{(V)}_{s,t,i}$ be the vote rank induced by $v_{s,t,i}$ (larger share implies smaller rank). Define the combined rank score
+\begin{equation}
+C_{s,t,i}=r^{(J)}_{s,t,i}+r^{(V)}_{s,t,i},
+\end{equation}
+where smaller is better. The elimination implication becomes
+\begin{equation}
+\min_{i\in E_{s,t}} C_{s,t,i}\;\ge\;\max_{j\in \mathcal{I}_{s,t}\setminus E_{s,t}} C_{s,t,j}.
+\label{eq:rank_elim_constraint}
+\end{equation}
+Because $r^{(V)}$ depends on the ordering of $v$ (a non-convex mapping), a practical approach is to construct vote ranks directly to satisfy \eqref{eq:rank_elim_constraint}, then map ranks to a feasible share vector $\mathbf{v}_{s,t}$.
+
+\section{Optimization model for percent-merge weeks}
+For weeks governed by the percent merge rule, we solve for $\mathbf{v}_{s,t}$ via convex optimization:
+\begin{align}
+\min_{\mathbf{v}_{s,t}}
+\quad
+&\alpha\left\|\mathbf{v}_{s,t}-\mathbf{v}^{\text{prior}}_{s,t}\right\|_2^2
+\;+\;
+\beta\left\|\mathbf{v}_{s,t}-\mathbf{v}_{s,t-1}\right\|_2^2
+\;+\;\Omega(\mathbf{v}_{s,t})
+\\
+\text{s.t.}\quad
+&\sum_{i\in\mathcal{I}_{s,t}} v_{s,t,i}=1,
+\\
+&v_{s,t,i}\ge \epsilon\quad\forall i\in\mathcal{I}_{s,t},
+\\
+&-\sum_{i\in\mathcal{I}_{s,t}} v_{s,t,i}\log v_{s,t,i}\ge \rho\log(n_{s,t}),
+\\
+&\max_{i\in E_{s,t}} M_{s,t,i}\;\le\;\min_{j\notin E_{s,t}} M_{s,t,j}-\eta.
+\end{align}
+Here $\epsilon>0$ is a small numerical lower bound, $\rho\in(0,1]$ controls how close the distribution must remain to uniform entropy, and $\Omega(\cdot)$ denotes optional convex penalties (e.g., encouraging separation between eliminated and non-eliminated, or discouraging inversions relative to judge rank).
+
+We set the prior as a convex combination of judge share and uniform:
+\begin{equation}
+v^{\text{prior}}_{s,t,i}=\lambda\,\sigma_{s,t,i}+(1-\lambda)\frac{1}{n_{s,t}},
+\qquad
+\lambda\in[0,1].
+\end{equation}
+
+\section{Evaluation metrics}
+\subsection{Exact elimination match}
+For percent merge, define
+\begin{equation}
+\mathrm{ExactMatch}_{s,t}=
+\mathbf{1}\left[
+\max_{i\in E_{s,t}} M_{s,t,i}
+\le
+\min_{j\notin E_{s,t}} M_{s,t,j}
+\right],
+\end{equation}
+and analogously for rank merge using $C_{s,t,i}$. The overall rate is the average over all observed weeks.
+
+\subsection{Consistency (pairwise)}
+Percent merge consistency is
+\begin{equation}
+\mathrm{Consistency}_{s,t}=
+\frac{1}{|E_{s,t}|\cdot|\mathcal{I}_{s,t}\setminus E_{s,t}|}
+\sum_{i\in E_{s,t}}\sum_{j\notin E_{s,t}}
+\mathbf{1}\left[M_{s,t,i}\le M_{s,t,j}-\gamma\right],
+\end{equation}
+with a small margin $\gamma\ge 0$.
+
+\subsection{Certainty (boundary clarity)}
+Define the boundary gap for percent merge:
+\begin{equation}
+G_{s,t}=\min_{j\notin E_{s,t}} M_{s,t,j}-\max_{i\in E_{s,t}} M_{s,t,i}.
+\end{equation}
+Normalize by the within-week score range:
+\begin{equation}
+\mathrm{WeekCert}_{s,t}=
+\max\left(0,\frac{G_{s,t}}{\max_i M_{s,t,i}-\min_i M_{s,t,i}+\varepsilon}\right)\in[0,1].
+\end{equation}
+
+Contestant-level certainty can be defined as each contestant's normalized distance to the relevant boundary:
+\begin{equation}
+\mathrm{Cert}_{s,t,i}=
+\begin{cases}
+\max\left(0,\dfrac{\min_{j\notin E} M_{s,t,j}-M_{s,t,i}}{\max M-\min M+\varepsilon}\right),
+& i\in E_{s,t},
+\\[1.2em]
+\max\left(0,\dfrac{M_{s,t,i}-\max_{j\in E} M_{s,t,j}}{\max M-\min M+\varepsilon}\right),
+& i\notin E_{s,t}.
+\end{cases}
+\end{equation}
+Larger values indicate clearer separation from the elimination boundary.
+
+\subsection{Final placement match (season-level)}
+Weekly elimination outcomes determine a contestant's \emph{end week} (the last week they appear with positive judge score). However, multiple contestants can share the same end week (e.g., finalists or double eliminations), so an additional tie-break rule is required to fully reproduce season-final placements.
+
+Let $\widehat{\pi}_{s,i}$ denote the inferred season-final placement for contestant $i$ in season $s$. We define $\widehat{\pi}$ by:
+\begin{enumerate}
+  \item Order contestants by decreasing end week (later end week is better).
+  \item Within each end-week tie group, order by a specified rule derived from the inferred votes (e.g., vote strength) and/or the show mechanics.
+\end{enumerate}
+
+We report the exact season-level match rate:
+\begin{equation}
+\mathrm{FinalPlacementMatchRate}
+=\frac{1}{N}\sum_{s}\sum_{i\in \mathcal{I}_s}\mathbf{1}\!\left[\widehat{\pi}_{s,i}=\pi_{s,i}\right],
+\end{equation}
+where $\pi_{s,i}$ is the dataset's reported final placement and $N=\sum_s |\mathcal{I}_s|$.
+
+\end{document}
+

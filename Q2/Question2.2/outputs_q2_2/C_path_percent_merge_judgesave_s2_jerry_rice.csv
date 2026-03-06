@@ -1,0 +1,9 @@
+﻿season,week,method,judge_save,celebrity_name,n_active,k_eliminate,is_finale_week,judge_share_hat,fan_share_hat,judge_rank_hat,fan_rank_hat,S_pct,S_rank,in_bottom2,eliminated_this_week
+2,1,percent_merge,True,Jerry Rice,10,1,False,0.10606945735114713,0.10150592232247634,4.0,7.0,0.20757537967362347,11.0,False,False
+2,2,percent_merge,True,Jerry Rice,9,1,False,0.11333649215711522,0.11452184438864836,5.0,6.0,0.2278583365457636,11.0,False,False
+2,3,percent_merge,True,Jerry Rice,8,1,False,0.12477803680771057,0.13304478068679587,6.0,3.0,0.2578228174945064,9.0,False,False
+2,4,percent_merge,True,Jerry Rice,7,1,False,0.13734708610750643,0.16168678737016978,7.0,2.0,0.2990338734776762,9.0,False,False
+2,5,percent_merge,True,Jerry Rice,6,1,False,0.15735099799012792,0.19356015390020004,6.0,2.0,0.35091115189032795,8.0,False,False
+2,6,percent_merge,True,Jerry Rice,5,1,False,0.18457146374220723,0.232228144921085,5.0,2.0,0.41679960866329224,7.0,False,False
+2,7,percent_merge,True,Jerry Rice,4,1,False,0.22556437446168334,0.28616559056199287,4.0,2.0,0.5117299650236762,6.0,False,False
+2,8,percent_merge,True,Jerry Rice,3,0,True,0.30096236015004574,0.3504269918920893,3.0,2.0,0.651389352042135,5.0,True,False

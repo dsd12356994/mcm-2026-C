@@ -1,0 +1,745 @@
+scheme,season,week,k,exact,recall,margin,upset,elim_judge_pct_mean,elim_fan_pct_mean,predicted_eliminated,actual_eliminated,compromise_alpha
+A_fair_first,1,2,1,0.0,0.0,0.008227366299295172,0.0,0.0,0.4,Evander Holyfield,Trista Sutter,
+B_exciting_first,1,2,1,1.0,1.0,0.02339982680157253,0.0,0.4,0.0,Trista Sutter,Trista Sutter,
+C_compromise,1,2,1,0.0,0.0,0.025410415929660243,0.0,0.19999999999999996,0.19999999999999996,Kelly Monaco,Trista Sutter,0.35
+A_fair_first,1,3,1,1.0,1.0,0.06298545127323432,0.0,0.0,0.0,Evander Holyfield,Evander Holyfield,
+B_exciting_first,1,3,1,1.0,1.0,0.06470509397021593,0.0,0.0,0.0,Evander Holyfield,Evander Holyfield,
+C_compromise,1,3,1,1.0,1.0,0.05716180366609684,0.0,0.0,0.0,Evander Holyfield,Evander Holyfield,0.35
+A_fair_first,1,4,1,0.0,0.0,0.06220482750167647,0.0,0.0,0.33333333333333337,Joey McIntyre,Rachel Hunter,
+B_exciting_first,1,4,1,1.0,1.0,0.0993868046910176,1.0,0.6666666666666667,0.0,Rachel Hunter,Rachel Hunter,
+C_compromise,1,4,1,0.0,0.0,0.10623112783652713,0.0,0.0,0.33333333333333337,Joey McIntyre,Rachel Hunter,0.35
+A_fair_first,1,5,1,1.0,1.0,0.0389870006094889,0.0,0.0,0.0,Joey McIntyre,Joey McIntyre,
+B_exciting_first,1,5,1,1.0,1.0,0.06486038236314556,0.0,0.0,0.0,Joey McIntyre,Joey McIntyre,
+C_compromise,1,5,1,1.0,1.0,0.056865384241447714,0.0,0.0,0.0,Joey McIntyre,Joey McIntyre,0.3553296450341629
+A_fair_first,1,6,2,1.0,1.0,,1.0,0.5,0.5,John O'Hurley | Kelly Monaco,John O'Hurley | Kelly Monaco,
+B_exciting_first,1,6,2,1.0,1.0,,1.0,0.5,0.5,John O'Hurley | Kelly Monaco,John O'Hurley | Kelly Monaco,
+C_compromise,1,6,2,1.0,1.0,,1.0,0.5,0.5,John O'Hurley | Kelly Monaco,John O'Hurley | Kelly Monaco,0.65
+A_fair_first,2,2,1,0.0,0.0,0.0008472843171526759,0.0,0.0,0.125,Master P,Tatum O'Neal,
+B_exciting_first,2,2,1,0.0,0.0,0.0009150073136020009,0.0,0.0,0.125,Master P,Tatum O'Neal,
+C_compromise,2,2,1,0.0,0.0,0.0003783144034347069,0.0,0.0,0.125,Master P,Tatum O'Neal,0.35
+A_fair_first,2,3,1,0.0,0.0,0.002934452906328322,0.0,0.0,0.2857142857142857,Master P,Giselle Fernandez,
+B_exciting_first,2,3,1,0.0,0.0,0.0028224499701196004,0.0,0.1428571428571429,0.1428571428571429,Jerry Rice,Giselle Fernandez,
+C_compromise,2,3,1,0.0,0.0,7.590181414098007e-05,0.0,0.1428571428571429,0.1428571428571429,Jerry Rice,Giselle Fernandez,0.35
+A_fair_first,2,4,1,1.0,1.0,0.0566505364996651,0.0,0.0,0.0,Master P,Master P,
+B_exciting_first,2,4,1,1.0,1.0,0.04556562166156398,0.0,0.0,0.0,Master P,Master P,
+C_compromise,2,4,1,1.0,1.0,0.0432467979256957,0.0,0.0,0.0,Master P,Master P,0.35
+A_fair_first,2,5,1,1.0,1.0,0.016548988429269995,0.0,0.0,0.0,Tia Carrere,Tia Carrere,
+B_exciting_first,2,5,1,1.0,1.0,0.019197229398442026,0.0,0.0,0.0,Tia Carrere,Tia Carrere,
+C_compromise,2,5,1,1.0,1.0,0.020268474621892824,0.0,0.0,0.0,Tia Carrere,Tia Carrere,0.35
+A_fair_first,2,6,1,1.0,1.0,0.03897512632053751,0.0,0.125,0.0,George Hamilton,George Hamilton,
+B_exciting_first,2,6,1,1.0,1.0,0.05176029325733486,0.0,0.125,0.0,George Hamilton,George Hamilton,
+C_compromise,2,6,1,1.0,1.0,0.053325178201752116,0.0,0.125,0.0,George Hamilton,George Hamilton,0.35
+A_fair_first,2,7,1,0.0,0.0,0.03354322150562347,0.0,0.0,0.33333333333333337,Jerry Rice,Lisa Rinna,
+B_exciting_first,2,7,1,1.0,1.0,0.06478523714495471,0.0,0.33333333333333337,0.0,Lisa Rinna,Lisa Rinna,
+C_compromise,2,7,1,0.0,0.0,0.0673049961320818,0.0,0.0,0.33333333333333337,Jerry Rice,Lisa Rinna,0.35
+A_fair_first,2,8,3,1.0,1.0,,1.0,0.5,0.5,Jerry Rice | Stacy Keibler | Drew Lachey,Drew Lachey | Jerry Rice | Stacy Keibler,
+B_exciting_first,2,8,3,1.0,1.0,,1.0,0.5,0.5,Stacy Keibler | Drew Lachey | Jerry Rice,Drew Lachey | Jerry Rice | Stacy Keibler,
+C_compromise,2,8,3,1.0,1.0,,1.0,0.5,0.5,Jerry Rice | Stacy Keibler | Drew Lachey,Drew Lachey | Jerry Rice | Stacy Keibler,0.65
+A_fair_first,3,1,1,1.0,1.0,0.01217422436883453,0.0,0.0,0.0,Tucker Carlson,Tucker Carlson,
+B_exciting_first,3,1,1,1.0,1.0,0.010506172322639715,0.0,0.0,0.0,Tucker Carlson,Tucker Carlson,
+C_compromise,3,1,1,1.0,1.0,0.012427296771464057,0.0,0.0,0.0,Tucker Carlson,Tucker Carlson,0.65
+A_fair_first,3,2,1,0.0,0.0,0.0007602576823603074,0.0,0.0,0.4444444444444444,Jerry Springer,Shanna Moakler,
+B_exciting_first,3,2,1,1.0,1.0,0.006619891660357563,0.0,0.4444444444444444,0.0,Shanna Moakler,Shanna Moakler,
+C_compromise,3,2,1,0.0,0.0,0.0022836878009455386,0.0,0.0,0.4444444444444444,Jerry Springer,Shanna Moakler,0.65
+A_fair_first,3,3,1,0.0,0.0,0.001215656594118264,0.0,0.0,0.625,Emmitt Smith,Harry Hamlin,
+B_exciting_first,3,3,1,1.0,1.0,0.006437577297530153,0.0,0.4375,0.0,Harry Hamlin,Harry Hamlin,
+C_compromise,3,3,1,0.0,0.0,0.0028487275050220473,0.0,0.0,0.625,Emmitt Smith,Harry Hamlin,0.65
+A_fair_first,3,4,1,0.0,0.0,0.0025117127257453242,0.0,0.0,0.5714285714285714,Sara Evans,Vivica A. Fox,
+B_exciting_first,3,4,1,1.0,1.0,0.00849946808545654,0.0,0.4285714285714286,0.0,Vivica A. Fox,Vivica A. Fox,
+C_compromise,3,4,1,0.0,0.0,0.0038112964213972977,0.0,0.0,0.5714285714285714,Sara Evans,Vivica A. Fox,0.65
+A_fair_first,3,5,2,0.0,0.5,0.0008493752714908154,0.0,0.08333333333333337,0.5833333333333333,Sara Evans | Jerry Springer,Sara Evans | Willa Ford,
+B_exciting_first,3,5,2,1.0,1.0,0.006465750381290936,1.0,0.4166666666666667,0.08333333333333331,Willa Ford | Sara Evans,Sara Evans | Willa Ford,
+C_compromise,3,5,2,0.0,0.5,0.0038483319542964023,0.0,0.20833333333333337,0.25,Sara Evans | Joey Lawrence,Sara Evans | Willa Ford,0.4749980635692331
+A_fair_first,3,7,1,1.0,1.0,0.02648078637209411,0.0,0.0,0.0,Jerry Springer,Jerry Springer,
+B_exciting_first,3,7,1,1.0,1.0,0.023798895332315773,0.0,0.0,0.0,Jerry Springer,Jerry Springer,
+C_compromise,3,7,1,1.0,1.0,0.026830886714632435,0.0,0.0,0.0,Jerry Springer,Jerry Springer,0.646244153347474
+A_fair_first,3,8,1,1.0,1.0,0.004318298689590078,0.0,0.0,0.0,Monique Coleman,Monique Coleman,
+B_exciting_first,3,8,1,1.0,1.0,0.003548268167838209,0.0,0.0,0.0,Monique Coleman,Monique Coleman,
+C_compromise,3,8,1,1.0,1.0,0.004351166797707723,0.0,0.0,0.0,Monique Coleman,Monique Coleman,0.65
+A_fair_first,3,9,1,1.0,1.0,0.002136556054896155,1.0,0.5,0.0,Joey Lawrence,Joey Lawrence,
+B_exciting_first,3,9,1,1.0,1.0,0.0030026279300446324,1.0,0.5,0.0,Joey Lawrence,Joey Lawrence,
+C_compromise,3,9,1,1.0,1.0,0.003457512528816986,1.0,0.5,0.0,Joey Lawrence,Joey Lawrence,0.35
+A_fair_first,3,10,2,1.0,1.0,,1.0,0.5,0.5,Emmitt Smith | Mario Lopez,Emmitt Smith | Mario Lopez,
+B_exciting_first,3,10,2,1.0,1.0,,1.0,0.5,0.5,Emmitt Smith | Mario Lopez,Emmitt Smith | Mario Lopez,
+C_compromise,3,10,2,1.0,1.0,,1.0,0.5,0.5,Emmitt Smith | Mario Lopez,Emmitt Smith | Mario Lopez,0.5
+A_fair_first,4,2,1,0.0,0.0,0.0005500891240693973,0.0,0.0,0.5,Clyde Drexler,Paulina Porizkova,
+B_exciting_first,4,2,1,1.0,1.0,0.006617354853321142,0.0,0.35,0.0,Paulina Porizkova,Paulina Porizkova,
+C_compromise,4,2,1,0.0,0.0,0.0009060188667174007,0.0,0.0,0.5,Clyde Drexler,Paulina Porizkova,0.6127479461635498
+A_fair_first,4,3,1,0.0,0.0,0.0030475782192082995,0.0,0.0,0.4444444444444444,Clyde Drexler,Shandi Finnessey,
+B_exciting_first,4,3,1,1.0,1.0,0.012137331265324819,0.0,0.33333333333333337,0.0,Shandi Finnessey,Shandi Finnessey,
+C_compromise,4,3,1,0.0,0.0,0.002228973625000269,0.0,0.0,0.4444444444444444,Clyde Drexler,Shandi Finnessey,0.5850138555342658
+A_fair_first,4,4,1,0.0,0.0,0.0005402238412744315,0.0,0.0,0.25,Clyde Drexler,Leeza Gibbons,
+B_exciting_first,4,4,1,1.0,1.0,0.005012792749334458,0.0,0.1875,0.0,Leeza Gibbons,Leeza Gibbons,
+C_compromise,4,4,1,0.0,0.0,0.00017048962399669743,0.0,0.0,0.25,Clyde Drexler,Leeza Gibbons,0.65
+A_fair_first,4,5,1,1.0,1.0,0.02023226391011633,0.0,0.0,0.0,Clyde Drexler,Clyde Drexler,
+B_exciting_first,4,5,1,1.0,1.0,0.01807768969484505,0.0,0.0,0.0,Clyde Drexler,Clyde Drexler,
+C_compromise,4,5,1,1.0,1.0,0.020543356061680798,0.0,0.0,0.0,Clyde Drexler,Clyde Drexler,0.65
+A_fair_first,4,6,1,0.0,0.0,0.0031641366498675327,0.0,0.0,0.33333333333333337,John Ratzenberger,Heather Mills,
+B_exciting_first,4,6,1,1.0,1.0,0.010493634692638448,0.0,0.33333333333333337,0.0,Heather Mills,Heather Mills,
+C_compromise,4,6,1,0.0,0.0,0.003518562214889151,0.0,0.0,0.33333333333333337,John Ratzenberger,Heather Mills,0.6091137356873131
+A_fair_first,4,7,1,0.0,0.0,0.0038209591340754856,0.0,0.0,0.19999999999999996,Billy Ray Cyrus,John Ratzenberger,
+B_exciting_first,4,7,1,1.0,1.0,0.014586448306010774,0.0,0.19999999999999996,0.0,John Ratzenberger,John Ratzenberger,
+C_compromise,4,7,1,0.0,0.0,0.005988146903810915,0.0,0.0,0.19999999999999996,Billy Ray Cyrus,John Ratzenberger,0.65
+A_fair_first,4,8,1,1.0,1.0,0.031229037902414797,0.0,0.0,0.0,Billy Ray Cyrus,Billy Ray Cyrus,
+B_exciting_first,4,8,1,1.0,1.0,0.029437329746565266,0.0,0.0,0.0,Billy Ray Cyrus,Billy Ray Cyrus,
+C_compromise,4,8,1,1.0,1.0,0.03175305047168667,0.0,0.0,0.0,Billy Ray Cyrus,Billy Ray Cyrus,0.65
+A_fair_first,4,9,1,1.0,1.0,0.005074004646762276,0.0,0.0,0.0,Ian Ziering,Ian Ziering,
+B_exciting_first,4,9,1,1.0,1.0,0.0026019795235478482,0.0,0.0,0.0,Ian Ziering,Ian Ziering,
+C_compromise,4,9,1,1.0,1.0,0.005198004946332324,0.0,0.0,0.0,Ian Ziering,Ian Ziering,0.5431289260488881
+A_fair_first,4,10,3,1.0,1.0,,1.0,0.5,0.5,Laila Ali | Joey Fatone | Apolo Anton Ohno,Apolo Anton Ohno | Joey Fatone | Laila Ali,
+B_exciting_first,4,10,3,1.0,1.0,,1.0,0.5,0.5,Laila Ali | Joey Fatone | Apolo Anton Ohno,Apolo Anton Ohno | Joey Fatone | Laila Ali,
+C_compromise,4,10,3,1.0,1.0,,1.0,0.5,0.5,Laila Ali | Joey Fatone | Apolo Anton Ohno,Apolo Anton Ohno | Joey Fatone | Laila Ali,0.65
+A_fair_first,5,1,1,1.0,1.0,0.006636178233997439,0.0,0.0,0.0,Josie Maran,Josie Maran,
+B_exciting_first,5,1,1,1.0,1.0,0.005777695669059224,0.0,0.0,0.0,Josie Maran,Josie Maran,
+C_compromise,5,1,1,1.0,1.0,0.006780855362445104,0.0,0.0,0.0,Josie Maran,Josie Maran,0.65
+A_fair_first,5,2,1,0.0,0.0,0.0029531996206726696,0.0,0.0,0.6,Wayne Newton,Albert Reed,
+B_exciting_first,5,2,1,1.0,1.0,0.008885527609428553,0.0,0.4,0.0,Albert Reed,Albert Reed,
+C_compromise,5,2,1,0.0,0.0,0.00168690516226698,0.0,0.0,0.6,Wayne Newton,Albert Reed,0.5771989908474787
+A_fair_first,5,3,1,1.0,1.0,0.006579605341759359,0.0,0.0,0.0,Wayne Newton,Wayne Newton,
+B_exciting_first,5,3,1,1.0,1.0,0.006314396002314121,0.0,0.0,0.0,Wayne Newton,Wayne Newton,
+C_compromise,5,3,1,1.0,1.0,0.006802023225553178,0.0,0.0,0.0,Wayne Newton,Wayne Newton,0.65
+A_fair_first,5,4,1,0.0,0.0,0.001090855220852241,0.0,0.0,0.125,Mark Cuban,Floyd Mayweather Jr. ,
+B_exciting_first,5,4,1,1.0,1.0,0.006765421350029832,0.0,0.125,0.0,Floyd Mayweather Jr. ,Floyd Mayweather Jr. ,
+C_compromise,5,4,1,0.0,0.0,0.00042925799625889716,0.0,0.0,0.125,Mark Cuban,Floyd Mayweather Jr. ,0.65
+A_fair_first,5,5,1,1.0,1.0,0.0020257883375921215,0.0,0.0714285714285714,0.0,Mark Cuban,Mark Cuban,
+B_exciting_first,5,5,1,1.0,1.0,0.003302363525885116,0.0,0.0714285714285714,0.0,Mark Cuban,Mark Cuban,
+C_compromise,5,5,1,1.0,1.0,0.0017802395616599576,0.0,0.0714285714285714,0.0,Mark Cuban,Mark Cuban,0.65
+A_fair_first,5,6,1,0.0,0.0,0.0013654246442705575,0.0,0.0,0.5,Jane Seymour,Sabrina Bryan,
+B_exciting_first,5,6,1,1.0,1.0,0.010143484574197809,0.0,0.41666666666666663,0.0,Sabrina Bryan,Sabrina Bryan,
+C_compromise,5,6,1,0.0,0.0,0.0018902046206833167,0.0,0.0,0.5,Jane Seymour,Sabrina Bryan,0.6387237448822204
+A_fair_first,5,7,1,1.0,1.0,0.0027686766403500485,0.0,0.0,0.0,Jane Seymour,Jane Seymour,
+B_exciting_first,5,7,1,1.0,1.0,0.0028072252514630414,0.0,0.0,0.0,Jane Seymour,Jane Seymour,
+C_compromise,5,7,1,1.0,1.0,0.0027911412496134103,0.0,0.0,0.0,Jane Seymour,Jane Seymour,0.6213614690411705
+A_fair_first,5,8,1,0.0,0.0,0.00046373406395563976,0.0,0.0,0.5,Marie Osmond,Cameron Mathison,
+B_exciting_first,5,8,1,1.0,1.0,0.005307152146922067,1.0,0.5,0.0,Cameron Mathison,Cameron Mathison,
+C_compromise,5,8,1,0.0,0.0,0.0005136376453321045,0.0,0.0,0.5,Marie Osmond,Cameron Mathison,0.65
+A_fair_first,5,9,1,0.0,0.0,0.0003210218959945055,0.0,0.0,0.33333333333333337,Marie Osmond,Jennie Garth,
+B_exciting_first,5,9,1,1.0,1.0,0.007520728111030106,0.0,0.33333333333333337,0.0,Jennie Garth,Jennie Garth,
+C_compromise,5,9,1,0.0,0.0,0.002166010148774933,0.0,0.0,0.33333333333333337,Marie Osmond,Jennie Garth,0.5192056116551285
+A_fair_first,5,10,3,1.0,1.0,,1.0,0.5,0.5,Marie Osmond | Helio Castroneves | Mel B,Helio Castroneves | Marie Osmond | Mel B,
+B_exciting_first,5,10,3,1.0,1.0,,1.0,0.5,0.5,Marie Osmond | Helio Castroneves | Mel B,Helio Castroneves | Marie Osmond | Mel B,
+C_compromise,5,10,3,1.0,1.0,,1.0,0.5,0.5,Marie Osmond | Helio Castroneves | Mel B,Helio Castroneves | Marie Osmond | Mel B,0.65
+A_fair_first,6,2,2,0.0,0.5,0.0010129465842792923,0.0,0.04545454545454547,0.09090909090909088,Monica Seles | Steve Guttenberg,Monica Seles | Penn Jillette,
+B_exciting_first,6,2,2,1.0,1.0,0.004616823762479377,0.0,0.09090909090909088,0.04545454545454547,Monica Seles | Penn Jillette,Monica Seles | Penn Jillette,
+C_compromise,6,2,2,0.0,0.5,0.0003979484678245798,0.0,0.04545454545454547,0.09090909090909088,Monica Seles | Steve Guttenberg,Monica Seles | Penn Jillette,0.65
+A_fair_first,6,3,1,0.0,0.0,0.00010678344370972093,0.0,0.0,0.4444444444444444,Marissa Jaret Winokur,Steve Guttenberg,
+B_exciting_first,6,3,1,1.0,1.0,0.005618671143341664,0.0,0.2777777777777778,0.0,Steve Guttenberg,Steve Guttenberg,
+C_compromise,6,3,1,0.0,0.0,0.0009935742387773838,0.0,0.0,0.4444444444444444,Marissa Jaret Winokur,Steve Guttenberg,0.65
+A_fair_first,6,4,1,1.0,1.0,0.012059683119792927,0.0,0.0,0.0,Adam Carolla,Adam Carolla,
+B_exciting_first,6,4,1,1.0,1.0,0.011115797968120011,0.0,0.0,0.0,Adam Carolla,Adam Carolla,
+C_compromise,6,4,1,1.0,1.0,0.012217421133566803,0.0,0.0,0.0,Adam Carolla,Adam Carolla,0.65
+A_fair_first,6,5,1,1.0,1.0,0.004533626821617481,0.0,0.0,0.0,Priscilla Presley,Priscilla Presley,
+B_exciting_first,6,5,1,1.0,1.0,0.004119250647212053,0.0,0.0,0.0,Priscilla Presley,Priscilla Presley,
+C_compromise,6,5,1,1.0,1.0,0.0046033929175743615,0.0,0.0,0.0,Priscilla Presley,Priscilla Presley,0.65
+A_fair_first,6,6,1,1.0,1.0,0.014745515228061001,0.0,0.0,0.0,Marlee Matlin,Marlee Matlin,
+B_exciting_first,6,6,1,1.0,1.0,0.01251628080894554,0.0,0.0,0.0,Marlee Matlin,Marlee Matlin,
+C_compromise,6,6,1,1.0,1.0,0.0149781128796911,0.0,0.0,0.0,Marlee Matlin,Marlee Matlin,0.65
+A_fair_first,6,7,1,0.0,0.0,0.0012969532913418291,0.0,0.0,0.6,Cristian de la Fuente,Shannon Elizabeth,
+B_exciting_first,6,7,1,1.0,1.0,0.010157119846768287,0.0,0.30000000000000004,0.0,Shannon Elizabeth,Shannon Elizabeth,
+C_compromise,6,7,1,0.0,0.0,0.0009764296194912092,0.0,0.0,0.6,Cristian de la Fuente,Shannon Elizabeth,0.5407462180590636
+A_fair_first,6,8,1,0.0,0.0,0.00028803452767470206,0.0,0.0,0.5,Marissa Jaret Winokur,Mario,
+B_exciting_first,6,8,1,1.0,1.0,0.00580260004266081,1.0,0.5,0.0,Mario,Mario,
+C_compromise,6,8,1,0.0,0.0,0.0002823402460531421,0.0,0.0,0.5,Marissa Jaret Winokur,Mario,0.601731150630107
+A_fair_first,6,9,1,1.0,1.0,0.01113775773355663,0.0,0.0,0.0,Marissa Jaret Winokur,Marissa Jaret Winokur,
+B_exciting_first,6,9,1,1.0,1.0,0.011581678576882415,0.0,0.0,0.0,Marissa Jaret Winokur,Marissa Jaret Winokur,
+C_compromise,6,9,1,1.0,1.0,0.01143986402323277,0.0,0.0,0.0,Marissa Jaret Winokur,Marissa Jaret Winokur,0.65
+A_fair_first,6,10,3,1.0,1.0,,1.0,0.5,0.5,Cristian de la Fuente | Jason Taylor | Kristi Yamaguchi,Cristian de la Fuente | Jason Taylor | Kristi Yamaguchi,
+B_exciting_first,6,10,3,1.0,1.0,,1.0,0.5,0.5,Cristian de la Fuente | Jason Taylor | Kristi Yamaguchi,Cristian de la Fuente | Jason Taylor | Kristi Yamaguchi,
+C_compromise,6,10,3,1.0,1.0,,1.0,0.5,0.5,Cristian de la Fuente | Jason Taylor | Kristi Yamaguchi,Cristian de la Fuente | Jason Taylor | Kristi Yamaguchi,0.65
+A_fair_first,7,1,2,0.0,0.5,0.00010725433088287772,0.0,0.041666666666666685,0.25,Jeffrey Ross | Cloris Leachman,Jeffrey Ross | Ted McGinley,
+B_exciting_first,7,1,2,1.0,1.0,0.004656344518322725,0.0,0.16666666666666669,0.041666666666666685,Jeffrey Ross | Ted McGinley,Jeffrey Ross | Ted McGinley,
+C_compromise,7,1,2,0.0,0.5,0.0013327367812818874,0.0,0.041666666666666685,0.25,Jeffrey Ross | Cloris Leachman,Jeffrey Ross | Ted McGinley,0.65
+A_fair_first,7,2,2,0.0,0.0,0.0007150073580483723,0.0,0.04999999999999999,0.5,Cloris Leachman | Rocco DiSpirito,Kim Kardashian | Misty May-Treanor,
+B_exciting_first,7,2,2,1.0,1.0,0.006598989331237731,1.0,0.39999999999999997,0.04999999999999999,Misty May-Treanor | Kim Kardashian,Kim Kardashian | Misty May-Treanor,
+C_compromise,7,2,2,0.0,0.0,0.0010385273356196684,0.0,0.04999999999999999,0.5,Cloris Leachman | Rocco DiSpirito,Kim Kardashian | Misty May-Treanor,0.5802025298915675
+A_fair_first,7,4,1,1.0,1.0,0.009039940392231008,0.0,0.0,0.0,Rocco DiSpirito,Rocco DiSpirito,
+B_exciting_first,7,4,1,1.0,1.0,0.008453516762164784,0.0,0.0,0.0,Rocco DiSpirito,Rocco DiSpirito,
+C_compromise,7,4,1,1.0,1.0,0.009140530810365755,0.0,0.0,0.0,Rocco DiSpirito,Rocco DiSpirito,0.65
+A_fair_first,7,5,1,0.0,0.0,0.0009372190251100976,0.0,0.0714285714285714,0.2857142857142857,Lance Bass,Toni Braxton,
+B_exciting_first,7,5,1,1.0,1.0,0.004965620944326732,0.0,0.3571428571428571,0.0,Toni Braxton,Toni Braxton,
+C_compromise,7,5,1,0.0,0.0,0.00019045505295041398,0.0,0.0714285714285714,0.2857142857142857,Lance Bass,Toni Braxton,0.65
+A_fair_first,7,6,1,1.0,1.0,0.03275895414673925,0.0,0.0,0.0,Cloris Leachman,Cloris Leachman,
+B_exciting_first,7,6,1,1.0,1.0,0.029757887239196243,0.0,0.0,0.0,Cloris Leachman,Cloris Leachman,
+C_compromise,7,6,1,1.0,1.0,0.033328245417220986,0.0,0.0,0.0,Cloris Leachman,Cloris Leachman,0.65
+A_fair_first,7,7,1,0.0,0.0,0.0019922544446045187,0.0,0.0,0.4,Warren Sapp,Susan Lucci,
+B_exciting_first,7,7,1,1.0,1.0,0.010257411029418184,0.0,0.4,0.0,Susan Lucci,Susan Lucci,
+C_compromise,7,7,1,0.0,0.0,0.0024952163905889724,0.0,0.0,0.4,Warren Sapp,Susan Lucci,0.65
+A_fair_first,7,8,1,1.0,1.0,0.0020764763520671192,0.0,0.125,0.0,Maurice Greene,Maurice Greene,
+B_exciting_first,7,8,1,1.0,1.0,0.0053047552258887465,0.0,0.125,0.0,Maurice Greene,Maurice Greene,
+C_compromise,7,8,1,1.0,1.0,0.0018274196568676404,0.0,0.125,0.0,Maurice Greene,Maurice Greene,0.65
+A_fair_first,7,9,1,1.0,1.0,0.013460414323262282,0.0,0.0,0.0,Cody Linley,Cody Linley,
+B_exciting_first,7,9,1,1.0,1.0,0.011497659796838311,0.0,0.0,0.0,Cody Linley,Cody Linley,
+C_compromise,7,9,1,1.0,1.0,0.013630131638098175,0.0,0.0,0.0,Cody Linley,Cody Linley,0.65
+A_fair_first,7,10,3,1.0,1.0,,1.0,0.5,0.5,Lance Bass | Warren Sapp | Brooke Burke,Brooke Burke | Lance Bass | Warren Sapp,
+B_exciting_first,7,10,3,1.0,1.0,,1.0,0.5,0.5,Lance Bass | Warren Sapp | Brooke Burke,Brooke Burke | Lance Bass | Warren Sapp,
+C_compromise,7,10,3,1.0,1.0,,1.0,0.5,0.5,Lance Bass | Warren Sapp | Brooke Burke,Brooke Burke | Lance Bass | Warren Sapp,0.65
+A_fair_first,8,2,1,0.0,0.0,0.0016517537749874273,0.0,0.0,0.5833333333333333,Steve-O,Belinda Carlisle,
+B_exciting_first,8,2,1,1.0,1.0,0.00696419952725727,0.0,0.29166666666666663,0.0,Belinda Carlisle,Belinda Carlisle,
+C_compromise,8,2,1,0.0,0.0,0.003315037403004907,0.0,0.0,0.5833333333333333,Steve-O,Belinda Carlisle,0.6493443828718818
+A_fair_first,8,3,1,0.0,0.0,0.004959545477264418,0.0,0.0,0.2727272727272727,Steve Wozniak,Denise Richards,
+B_exciting_first,8,3,1,1.0,1.0,0.011829324373188926,0.0,0.18181818181818177,0.0,Denise Richards,Denise Richards,
+C_compromise,8,3,1,0.0,0.0,0.007333178392463474,0.0,0.0,0.2727272727272727,Steve Wozniak,Denise Richards,0.65
+A_fair_first,8,4,2,0.0,0.5,0.0008396768090281059,0.0,0.04999999999999999,0.09999999999999998,Steve Wozniak | Steve-O,Holly Madison | Steve Wozniak,
+B_exciting_first,8,4,2,1.0,1.0,0.006021247684730405,0.0,0.09999999999999998,0.04999999999999999,Steve Wozniak | Holly Madison,Holly Madison | Steve Wozniak,
+C_compromise,8,4,2,0.0,0.5,0.0002162699669927548,0.0,0.04999999999999999,0.09999999999999998,Steve Wozniak | Steve-O,Holly Madison | Steve Wozniak,0.65
+A_fair_first,8,5,1,0.0,0.0,0.002085703753303511,0.0,0.0,0.5,Steve-O,David Alan Grier,
+B_exciting_first,8,5,1,1.0,1.0,0.009102936480542195,0.0,0.375,0.0,David Alan Grier,David Alan Grier,
+C_compromise,8,5,1,0.0,0.0,0.0029650099996993695,0.0,0.0,0.5,Steve-O,David Alan Grier,0.6216343478267115
+A_fair_first,8,6,1,1.0,1.0,0.008919511708964808,0.0,0.0,0.0,Steve-O,Steve-O,
+B_exciting_first,8,6,1,1.0,1.0,0.007710820594553469,0.0,0.0,0.0,Steve-O,Steve-O,
+C_compromise,8,6,1,1.0,1.0,0.009143101310421967,0.0,0.0,0.0,Steve-O,Steve-O,0.65
+A_fair_first,8,7,1,1.0,1.0,0.01327335987965797,0.0,0.0,0.0,Lawrence Taylor,Lawrence Taylor,
+B_exciting_first,8,7,1,1.0,1.0,0.014159981865951174,0.0,0.0,0.0,Lawrence Taylor,Lawrence Taylor,
+C_compromise,8,7,1,1.0,1.0,0.01366371362418975,0.0,0.0,0.0,Lawrence Taylor,Lawrence Taylor,0.65
+A_fair_first,8,8,1,0.0,0.0,0.0013069988957451761,0.0,0.0,0.6,Melissa Rycroft,Chuck Wicks,
+B_exciting_first,8,8,1,1.0,1.0,0.010152100544002146,0.0,0.19999999999999996,0.0,Chuck Wicks,Chuck Wicks,
+C_compromise,8,8,1,0.0,0.0,2.5071003633414524e-06,0.0,0.0,0.6,Melissa Rycroft,Chuck Wicks,0.5663539865774436
+A_fair_first,8,9,1,0.0,0.0,0.0031586936391237164,0.0,0.0,0.25,Ty Murray,Lil' Kim,
+B_exciting_first,8,9,1,1.0,1.0,0.015203068715339746,0.0,0.25,0.0,Lil' Kim,Lil' Kim,
+C_compromise,8,9,1,0.0,0.0,0.003947755287471322,0.0,0.0,0.25,Ty Murray,Lil' Kim,0.6207532185796781
+A_fair_first,8,10,1,1.0,1.0,0.02728804015725722,0.0,0.0,0.0,Ty Murray,Ty Murray,
+B_exciting_first,8,10,1,1.0,1.0,0.026494614910571895,0.0,0.0,0.0,Ty Murray,Ty Murray,
+C_compromise,8,10,1,1.0,1.0,0.027825979819314978,0.0,0.0,0.0,Ty Murray,Ty Murray,0.65
+A_fair_first,9,1,2,1.0,1.0,0.001959120091154891,0.0,0.033333333333333326,0.033333333333333326,Macy Gray | Ashley Hamiliton,Ashley Hamiliton | Macy Gray,
+B_exciting_first,9,1,2,1.0,1.0,0.003449823113811104,0.0,0.033333333333333326,0.033333333333333326,Macy Gray | Ashley Hamiliton,Ashley Hamiliton | Macy Gray,
+C_compromise,9,1,2,1.0,1.0,0.001709033319247065,0.0,0.033333333333333326,0.033333333333333326,Macy Gray | Ashley Hamiliton,Ashley Hamiliton | Macy Gray,0.65
+A_fair_first,9,2,1,1.0,1.0,0.002061185820011774,0.0,0.038461538461538436,0.0,Kathy Ireland,Kathy Ireland,
+B_exciting_first,9,2,1,1.0,1.0,0.004122884305388756,0.0,0.038461538461538436,0.0,Kathy Ireland,Kathy Ireland,
+C_compromise,9,2,1,1.0,1.0,0.0018026186477068454,0.0,0.038461538461538436,0.0,Kathy Ireland,Kathy Ireland,0.65
+A_fair_first,9,3,2,0.0,0.5,0.0008518244550320062,0.0,0.041666666666666685,0.20833333333333337,Michael Irvin | Tom DeLay,Debi Mazar | Tom DeLay,
+B_exciting_first,9,3,2,1.0,1.0,0.005405110895123896,0.0,0.14583333333333337,0.041666666666666685,Debi Mazar | Tom DeLay,Debi Mazar | Tom DeLay,
+C_compromise,9,3,2,0.0,0.5,0.0022055250848172503,0.0,0.041666666666666685,0.20833333333333337,Michael Irvin | Tom DeLay,Debi Mazar | Tom DeLay,0.65
+A_fair_first,9,4,1,0.0,0.0,0.0009857040348233703,0.0,0.050000000000000044,0.09999999999999998,Michael Irvin,Chuck Liddell,
+B_exciting_first,9,4,1,1.0,1.0,0.0050475737104313245,0.0,0.19999999999999996,0.0,Chuck Liddell,Chuck Liddell,
+C_compromise,9,4,1,0.0,0.0,0.0003460388922999075,0.0,0.050000000000000044,0.09999999999999998,Michael Irvin,Chuck Liddell,0.65
+A_fair_first,9,5,1,0.0,0.0,0.0011470441131201103,0.0,0.0,0.2222222222222222,Michael Irvin,Natalie Coughlin,
+B_exciting_first,9,5,1,1.0,1.0,0.0055417956607738406,0.0,0.16666666666666663,0.0,Natalie Coughlin,Natalie Coughlin,
+C_compromise,9,5,1,0.0,0.0,0.000492494033857066,0.0,0.0,0.2222222222222222,Michael Irvin,Natalie Coughlin,0.65
+A_fair_first,9,6,2,0.0,0.5,1.1528051273301809e-07,0.0,0.0625,0.1875,Michael Irvin | Melissa Joan Hart,Louie Vito | Melissa Joan Hart,
+B_exciting_first,9,6,2,1.0,1.0,0.00695162810119819,0.0,0.1875,0.0625,Louie Vito | Melissa Joan Hart,Louie Vito | Melissa Joan Hart,
+C_compromise,9,6,2,0.0,0.5,1.4896814198861463e-07,0.0,0.0625,0.1875,Michael Irvin | Melissa Joan Hart,Louie Vito | Melissa Joan Hart,0.65
+A_fair_first,9,7,2,1.0,1.0,0.005759872548528472,0.0,0.08333333333333331,0.08333333333333331,Mark Dacascos | Michael Irvin,Mark Dacascos | Michael Irvin,
+B_exciting_first,9,7,2,1.0,1.0,0.004169552206091498,0.0,0.08333333333333331,0.08333333333333331,Mark Dacascos | Michael Irvin,Mark Dacascos | Michael Irvin,
+C_compromise,9,7,2,1.0,1.0,0.005752283851546219,0.0,0.08333333333333331,0.08333333333333331,Mark Dacascos | Michael Irvin,Mark Dacascos | Michael Irvin,0.65
+A_fair_first,9,8,1,1.0,1.0,0.002073985013953339,0.0,0.125,0.0,Aaron Carter,Aaron Carter,
+B_exciting_first,9,8,1,1.0,1.0,0.0045517960886784226,0.0,0.125,0.0,Aaron Carter,Aaron Carter,
+C_compromise,9,8,1,1.0,1.0,0.001824635620756826,0.0,0.125,0.0,Aaron Carter,Aaron Carter,0.65
+A_fair_first,9,9,1,0.0,0.0,0.002537194181136959,0.0,0.0,0.6666666666666667,Donny Osmond,Joanna Krupa,
+B_exciting_first,9,9,1,1.0,1.0,0.008921932176017777,1.0,0.6666666666666667,0.0,Joanna Krupa,Joanna Krupa,
+C_compromise,9,9,1,0.0,0.0,0.0006963312207185213,0.0,0.0,0.6666666666666667,Donny Osmond,Joanna Krupa,0.5646933150817979
+A_fair_first,9,10,3,1.0,1.0,,1.0,0.5,0.5,Kelly Osbourne | Mya | Donny Osmond,Donny Osmond | Kelly Osbourne | Mya,
+B_exciting_first,9,10,3,1.0,1.0,,1.0,0.5,0.5,Kelly Osbourne | Mya | Donny Osmond,Donny Osmond | Kelly Osbourne | Mya,
+C_compromise,9,10,3,1.0,1.0,,1.0,0.5,0.5,Kelly Osbourne | Mya | Donny Osmond,Donny Osmond | Kelly Osbourne | Mya,0.65
+A_fair_first,10,2,1,0.0,0.0,0.007169443662798036,0.0,0.0,0.5,Buzz Aldrin,Shannen Doherty,
+B_exciting_first,10,2,1,1.0,1.0,0.0104486087560276,0.0,0.44999999999999996,0.0,Shannen Doherty,Shannen Doherty,
+C_compromise,10,2,1,0.0,0.0,0.00770447243932991,0.0,0.0,0.5,Buzz Aldrin,Shannen Doherty,0.6355122968415164
+A_fair_first,10,3,1,1.0,1.0,0.0080728946911936,0.0,0.0,0.0,Buzz Aldrin,Buzz Aldrin,
+B_exciting_first,10,3,1,1.0,1.0,0.006597957735478166,0.0,0.0,0.0,Buzz Aldrin,Buzz Aldrin,
+C_compromise,10,3,1,1.0,1.0,0.008297499325637656,0.0,0.0,0.0,Buzz Aldrin,Buzz Aldrin,0.65
+A_fair_first,10,4,1,0.0,0.0,0.0013192795055666923,0.0,0.0,0.125,Kate Gosselin,Aiden Turner,
+B_exciting_first,10,4,1,1.0,1.0,0.006714235655033929,0.0,0.125,0.0,Aiden Turner,Aiden Turner,
+C_compromise,10,4,1,0.0,0.0,0.000826759263945348,0.0,0.0,0.125,Kate Gosselin,Aiden Turner,0.65
+A_fair_first,10,5,1,1.0,1.0,0.015327942274768289,0.0,0.0,0.0,Kate Gosselin,Kate Gosselin,
+B_exciting_first,10,5,1,1.0,1.0,0.013673387683411559,0.0,0.0,0.0,Kate Gosselin,Kate Gosselin,
+C_compromise,10,5,1,1.0,1.0,0.01557493255944066,0.0,0.0,0.0,Kate Gosselin,Kate Gosselin,0.65
+A_fair_first,10,6,1,1.0,1.0,0.0031600852442524724,0.0,0.0,0.0,Jake Pavelka,Jake Pavelka,
+B_exciting_first,10,6,1,1.0,1.0,0.004644150470999336,0.0,0.0,0.0,Jake Pavelka,Jake Pavelka,
+C_compromise,10,6,1,1.0,1.0,0.003355353319172666,0.0,0.0,0.0,Jake Pavelka,Jake Pavelka,0.65
+A_fair_first,10,7,1,0.0,0.0,0.0007971326927644906,0.0,0.0,0.6,Niecy Nash,Pamela Anderson,
+B_exciting_first,10,7,1,1.0,1.0,0.006820403978801903,0.0,0.30000000000000004,0.0,Pamela Anderson,Pamela Anderson,
+C_compromise,10,7,1,0.0,0.0,0.0021211581230184406,0.0,0.0,0.6,Niecy Nash,Pamela Anderson,0.527459835058055
+A_fair_first,10,8,1,1.0,1.0,0.006727573859760694,0.0,0.0,0.0,Niecy Nash,Niecy Nash,
+B_exciting_first,10,8,1,1.0,1.0,0.0065857168267672295,0.0,0.0,0.0,Niecy Nash,Niecy Nash,
+C_compromise,10,8,1,1.0,1.0,0.006860745342104513,0.0,0.0,0.0,Niecy Nash,Niecy Nash,0.65
+A_fair_first,10,9,1,1.0,1.0,0.016020739952754853,0.0,0.0,0.0,Chad Ochocinco,Chad Ochocinco,
+B_exciting_first,10,9,1,1.0,1.0,0.014089500774542352,0.0,0.0,0.0,Chad Ochocinco,Chad Ochocinco,
+C_compromise,10,9,1,1.0,1.0,0.016221464818200637,0.0,0.0,0.0,Chad Ochocinco,Chad Ochocinco,0.65
+A_fair_first,10,10,3,1.0,1.0,,1.0,0.5,0.5,Evan Lysacek | Erin Andrews | Nicole Scherzinger,Erin Andrews | Evan Lysacek | Nicole Scherzinger,
+B_exciting_first,10,10,3,1.0,1.0,,1.0,0.5,0.5,Evan Lysacek | Erin Andrews | Nicole Scherzinger,Erin Andrews | Evan Lysacek | Nicole Scherzinger,
+C_compromise,10,10,3,1.0,1.0,,1.0,0.5,0.5,Evan Lysacek | Erin Andrews | Nicole Scherzinger,Erin Andrews | Evan Lysacek | Nicole Scherzinger,0.65
+A_fair_first,11,1,1,1.0,1.0,0.0020031146961756174,0.0,0.09090909090909094,0.0,David Hasselhoff,David Hasselhoff,
+B_exciting_first,11,1,1,1.0,1.0,0.003449816974019901,0.0,0.09090909090909094,0.0,David Hasselhoff,David Hasselhoff,
+C_compromise,11,1,1,1.0,1.0,0.0017523669658118801,0.0,0.09090909090909094,0.0,David Hasselhoff,David Hasselhoff,0.65
+A_fair_first,11,2,1,1.0,1.0,0.023158372387857055,0.0,0.0,0.0,Michael Bolton,Michael Bolton,
+B_exciting_first,11,2,1,1.0,1.0,0.021434550670382635,0.0,0.0,0.0,Michael Bolton,Michael Bolton,
+C_compromise,11,2,1,1.0,1.0,0.023664280610494914,0.0,0.0,0.0,Michael Bolton,Michael Bolton,0.65
+A_fair_first,11,3,1,1.0,1.0,0.004494225274749936,0.0,0.0,0.0,Margaret Cho,Margaret Cho,
+B_exciting_first,11,3,1,1.0,1.0,0.003919401290431848,0.0,0.0,0.0,Margaret Cho,Margaret Cho,
+C_compromise,11,3,1,1.0,1.0,0.004498451082824928,0.0,0.0,0.0,Margaret Cho,Margaret Cho,0.65
+A_fair_first,11,4,1,1.0,1.0,0.009494066286388783,0.0,0.0,0.0,The Situation,The Situation,
+B_exciting_first,11,4,1,1.0,1.0,0.008911684319036578,0.0,0.0,0.0,The Situation,The Situation,
+C_compromise,11,4,1,1.0,1.0,0.009702178320983301,0.0,0.0,0.0,The Situation,The Situation,0.65
+A_fair_first,11,5,1,0.0,0.0,0.0017019008279835351,0.0,0.0,0.2857142857142857,Bristol Palin,Florence Henderson,
+B_exciting_first,11,5,1,1.0,1.0,0.007983693425590313,0.0,0.2857142857142857,0.0,Florence Henderson,Florence Henderson,
+C_compromise,11,5,1,0.0,0.0,0.0026560751839963953,0.0,0.0,0.2857142857142857,Bristol Palin,Florence Henderson,0.6273892763377971
+A_fair_first,11,6,1,0.0,0.0,0.018695020259897763,0.0,0.0,0.8333333333333334,Kurt Warner,Audrina Patridge,
+B_exciting_first,11,6,1,1.0,1.0,0.002542041804157874,1.0,0.8333333333333334,0.0,Audrina Patridge,Audrina Patridge,
+C_compromise,11,6,1,0.0,0.0,0.019799533329301067,0.0,0.0,0.8333333333333334,Kurt Warner,Audrina Patridge,0.65
+A_fair_first,11,7,1,0.0,0.0,0.00017854633266092823,0.0,0.0,0.4,Bristol Palin,Rick Fox,
+B_exciting_first,11,7,1,1.0,1.0,0.006545372669745336,0.0,0.4,0.0,Rick Fox,Rick Fox,
+C_compromise,11,7,1,0.0,0.0,0.0018058563076078504,0.0,0.0,0.4,Bristol Palin,Rick Fox,0.533820220980815
+A_fair_first,11,8,1,0.0,0.0,0.0011175358646094702,0.0,0.0,0.25,Bristol Palin,Kurt Warner,
+B_exciting_first,11,8,1,1.0,1.0,0.005943029530324967,0.0,0.25,0.0,Kurt Warner,Kurt Warner,
+C_compromise,11,8,1,0.0,0.0,0.0005587210075976012,0.0,0.0,0.25,Bristol Palin,Kurt Warner,0.65
+A_fair_first,11,9,1,0.0,0.0,0.0015950029808943778,0.0,0.0,0.6666666666666667,Bristol Palin,Brandy,
+B_exciting_first,11,9,1,1.0,1.0,0.014771670423567362,0.0,0.33333333333333337,0.0,Brandy,Brandy,
+C_compromise,11,9,1,0.0,0.0,0.0014794825823720992,0.0,0.0,0.6666666666666667,Bristol Palin,Brandy,0.5256827459145734
+A_fair_first,11,10,3,1.0,1.0,,1.0,0.5,0.5,Bristol Palin | Kyle Massey | Jennifer Grey,Bristol Palin | Jennifer Grey | Kyle Massey,
+B_exciting_first,11,10,3,1.0,1.0,,1.0,0.5,0.5,Bristol Palin | Kyle Massey | Jennifer Grey,Bristol Palin | Jennifer Grey | Kyle Massey,
+C_compromise,11,10,3,1.0,1.0,,1.0,0.5,0.5,Bristol Palin | Kyle Massey | Jennifer Grey,Bristol Palin | Jennifer Grey | Kyle Massey,0.65
+A_fair_first,12,2,1,1.0,1.0,0.0020827990710420713,0.0,0.09999999999999998,0.0,Mike Catherwood,Mike Catherwood,
+B_exciting_first,12,2,1,1.0,1.0,0.0028027330985833793,0.0,0.09999999999999998,0.0,Mike Catherwood,Mike Catherwood,
+C_compromise,12,2,1,1.0,1.0,0.0018230349949251157,0.0,0.09999999999999998,0.0,Mike Catherwood,Mike Catherwood,0.65
+A_fair_first,12,3,1,1.0,1.0,0.020340356437477627,0.0,0.0,0.0,Wendy Williams,Wendy Williams,
+B_exciting_first,12,3,1,1.0,1.0,0.018136187272631082,0.0,0.0,0.0,Wendy Williams,Wendy Williams,
+C_compromise,12,3,1,1.0,1.0,0.020717782420018552,0.0,0.0,0.0,Wendy Williams,Wendy Williams,0.65
+A_fair_first,12,4,1,0.0,0.0,0.0013311996888605154,0.0,0.0,0.125,Kendra Wilkinson,Sugar Ray Leonard,
+B_exciting_first,12,4,1,1.0,1.0,0.008718299145543049,0.0,0.125,0.0,Sugar Ray Leonard,Sugar Ray Leonard,
+C_compromise,12,4,1,0.0,0.0,0.002467172009638627,0.0,0.0,0.125,Kendra Wilkinson,Sugar Ray Leonard,0.6355234802998039
+A_fair_first,12,5,1,1.0,1.0,0.002066448609737509,0.0,0.1428571428571429,0.0,Petra Nemcova,Petra Nemcova,
+B_exciting_first,12,5,1,1.0,1.0,0.003350349250004811,0.0,0.1428571428571429,0.0,Petra Nemcova,Petra Nemcova,
+C_compromise,12,5,1,1.0,1.0,0.0018125414564063302,0.0,0.1428571428571429,0.0,Petra Nemcova,Petra Nemcova,0.65
+A_fair_first,12,6,1,1.0,1.0,0.008835510049084394,0.0,0.0,0.0,Chris Jericho,Chris Jericho,
+B_exciting_first,12,6,1,1.0,1.0,0.009616694706875706,0.0,0.0,0.0,Chris Jericho,Chris Jericho,
+C_compromise,12,6,1,1.0,1.0,0.00911081326338739,0.0,0.0,0.0,Chris Jericho,Chris Jericho,0.65
+A_fair_first,12,7,1,0.0,0.0,0.0015716057563602837,0.0,0.09999999999999998,0.19999999999999996,Romeo,Kendra Wilkinson,
+B_exciting_first,12,7,1,1.0,1.0,0.0037066845616475497,0.0,0.4,0.0,Kendra Wilkinson,Kendra Wilkinson,
+C_compromise,12,7,1,0.0,0.0,0.0010472738637787027,0.0,0.09999999999999998,0.19999999999999996,Romeo,Kendra Wilkinson,0.65
+A_fair_first,12,8,1,0.0,0.0,0.0028196366624679836,0.0,0.0,0.75,Ralph Macchio,Romeo,
+B_exciting_first,12,8,1,1.0,1.0,0.013693451194010636,0.0,0.25,0.0,Romeo,Romeo,
+C_compromise,12,8,1,0.0,0.0,0.001127431200185186,0.0,0.0,0.75,Ralph Macchio,Romeo,0.5249767910215496
+A_fair_first,12,9,1,1.0,1.0,0.02179722496440656,0.0,0.0,0.0,Ralph Macchio,Ralph Macchio,
+B_exciting_first,12,9,1,1.0,1.0,0.021268785783466887,0.0,0.0,0.0,Ralph Macchio,Ralph Macchio,
+C_compromise,12,9,1,1.0,1.0,0.0221864849817745,0.0,0.0,0.0,Ralph Macchio,Ralph Macchio,0.65
+A_fair_first,12,10,3,1.0,1.0,,1.0,0.5,0.5,Kirstie Alley | Hines Ward | Chelsea Kane,Chelsea Kane | Hines Ward | Kirstie Alley,
+B_exciting_first,12,10,3,1.0,1.0,,1.0,0.5,0.5,Kirstie Alley | Chelsea Kane | Hines Ward,Chelsea Kane | Hines Ward | Kirstie Alley,
+C_compromise,12,10,3,1.0,1.0,,1.0,0.5,0.5,Kirstie Alley | Hines Ward | Chelsea Kane,Chelsea Kane | Hines Ward | Kirstie Alley,0.5664490895736352
+A_fair_first,13,1,1,1.0,1.0,0.003927052930271929,0.0,0.0,0.0,Metta World Peace (Ron),Metta World Peace (Ron),
+B_exciting_first,13,1,1,1.0,1.0,0.0034213648801343644,0.0,0.0,0.0,Metta World Peace (Ron),Metta World Peace (Ron),
+C_compromise,13,1,1,1.0,1.0,0.004012939701534476,0.0,0.0,0.0,Metta World Peace (Ron),Metta World Peace (Ron),0.65
+A_fair_first,13,2,1,0.0,0.0,0.002783541567347253,0.0,0.0,0.5,Chaz Bono,Elisabetta Canalis,
+B_exciting_first,13,2,1,1.0,1.0,0.0074994112405599445,1.0,0.55,0.0,Elisabetta Canalis,Elisabetta Canalis,
+C_compromise,13,2,1,0.0,0.0,0.0028968933129074476,0.0,0.0,0.5,Chaz Bono,Elisabetta Canalis,0.607983715330271
+A_fair_first,13,3,1,0.0,0.0,0.0029994292905335673,0.0,0.0,0.6666666666666667,Chaz Bono,Kristin Cavallari,
+B_exciting_first,13,3,1,1.0,1.0,0.008175073494122567,1.0,0.5,0.0,Kristin Cavallari,Kristin Cavallari,
+C_compromise,13,3,1,0.0,0.0,0.0009246491602010187,0.0,0.0,0.6666666666666667,Chaz Bono,Kristin Cavallari,0.5295681929520145
+A_fair_first,13,4,1,0.0,0.0,0.0009483909499322513,0.0,0.0,0.375,Carson Kressley,Chynna Phillips,
+B_exciting_first,13,4,1,1.0,1.0,0.004561645961606506,0.0,0.25,0.0,Chynna Phillips,Chynna Phillips,
+C_compromise,13,4,1,0.0,0.0,0.00024368446527807397,0.0,0.0,0.375,Carson Kressley,Chynna Phillips,0.65
+A_fair_first,13,5,1,1.0,1.0,0.008857588880347544,0.0,0.0,0.0,Carson Kressley,Carson Kressley,
+B_exciting_first,13,5,1,1.0,1.0,0.008971091960909422,0.0,0.0,0.0,Carson Kressley,Carson Kressley,
+C_compromise,13,5,1,1.0,1.0,0.009075122622728637,0.0,0.0,0.0,Carson Kressley,Carson Kressley,0.65
+A_fair_first,13,6,1,1.0,1.0,0.005720462205406826,0.0,0.0,0.0,Chaz Bono,Chaz Bono,
+B_exciting_first,13,6,1,1.0,1.0,0.004642547227589819,0.0,0.0,0.0,Chaz Bono,Chaz Bono,
+C_compromise,13,6,1,1.0,1.0,0.0057575591803318005,0.0,0.0,0.0,Chaz Bono,Chaz Bono,0.65
+A_fair_first,13,7,1,0.0,0.0,0.00016979318931076293,0.0,0.0,0.19999999999999996,Nancy Grace,David Arquette,
+B_exciting_first,13,7,1,1.0,1.0,0.008540962395028523,0.0,0.19999999999999996,0.0,David Arquette,David Arquette,
+C_compromise,13,7,1,0.0,0.0,0.0005285587011189252,0.0,0.0,0.19999999999999996,Nancy Grace,David Arquette,0.6164413769499397
+A_fair_first,13,8,1,1.0,1.0,0.023068368197346784,0.0,0.0,0.0,Nancy Grace,Nancy Grace,
+B_exciting_first,13,8,1,1.0,1.0,0.022413876542261735,0.0,0.0,0.0,Nancy Grace,Nancy Grace,
+C_compromise,13,8,1,1.0,1.0,0.02353238419894363,0.0,0.0,0.0,Nancy Grace,Nancy Grace,0.65
+A_fair_first,13,9,1,1.0,1.0,0.026189866625774355,0.0,0.0,0.0,Hope Solo,Hope Solo,
+B_exciting_first,13,9,1,1.0,1.0,0.02396151196630303,0.0,0.0,0.0,Hope Solo,Hope Solo,
+C_compromise,13,9,1,1.0,1.0,0.02654462363668761,0.0,0.0,0.0,Hope Solo,Hope Solo,0.65
+A_fair_first,13,10,3,1.0,1.0,,1.0,0.5,0.5,Ricki Lake | J.R. Martinez | Rob Kardashian,J.R. Martinez | Ricki Lake | Rob Kardashian,
+B_exciting_first,13,10,3,1.0,1.0,,1.0,0.5,0.5,Ricki Lake | Rob Kardashian | J.R. Martinez,J.R. Martinez | Ricki Lake | Rob Kardashian,
+C_compromise,13,10,3,1.0,1.0,,1.0,0.5,0.5,Ricki Lake | J.R. Martinez | Rob Kardashian,J.R. Martinez | Ricki Lake | Rob Kardashian,0.594447174480512
+A_fair_first,14,2,1,1.0,1.0,0.006696248985070347,0.0,0.0,0.0,Martina Navratilova,Martina Navratilova,
+B_exciting_first,14,2,1,1.0,1.0,0.006149519722884897,0.0,0.0,0.0,Martina Navratilova,Martina Navratilova,
+C_compromise,14,2,1,1.0,1.0,0.00678964276053555,0.0,0.0,0.0,Martina Navratilova,Martina Navratilova,0.65
+A_fair_first,14,3,1,1.0,1.0,0.0021278295808285913,0.0,0.19999999999999996,0.0,Jack Wagner,Jack Wagner,
+B_exciting_first,14,3,1,1.0,1.0,0.003572607787274626,0.0,0.19999999999999996,0.0,Jack Wagner,Jack Wagner,
+C_compromise,14,3,1,1.0,1.0,0.001907240637313859,0.0,0.19999999999999996,0.0,Jack Wagner,Jack Wagner,0.6414479396389571
+A_fair_first,14,4,1,0.0,0.0,0.0010858714089568566,0.0,0.0,0.11111111111111116,Gladys Knight,Sherri Sheperd,
+B_exciting_first,14,4,1,1.0,1.0,0.005999932154406223,0.0,0.11111111111111116,0.0,Sherri Sheperd,Sherri Sheperd,
+C_compromise,14,4,1,0.0,0.0,0.00041947790218416214,0.0,0.0,0.11111111111111116,Gladys Knight,Sherri Sheperd,0.65
+A_fair_first,14,5,1,1.0,1.0,0.00749630538893889,0.0,0.0,0.0,Gavin DeGraw,Gavin DeGraw,
+B_exciting_first,14,5,1,1.0,1.0,0.006930074350772739,0.0,0.0,0.0,Gavin DeGraw,Gavin DeGraw,
+C_compromise,14,5,1,1.0,1.0,0.007672923253333186,0.0,0.0,0.0,Gavin DeGraw,Gavin DeGraw,0.65
+A_fair_first,14,6,1,1.0,1.0,0.013878670778083316,0.0,0.0,0.0,Gladys Knight,Gladys Knight,
+B_exciting_first,14,6,1,1.0,1.0,0.012489870070851825,0.0,0.0,0.0,Gladys Knight,Gladys Knight,
+C_compromise,14,6,1,1.0,1.0,0.014077516688485392,0.0,0.0,0.0,Gladys Knight,Gladys Knight,0.65
+A_fair_first,14,7,1,0.0,0.0,0.00019471470482629316,0.0,0.0,0.33333333333333337,Melissa Gilbert,Jaleel White,
+B_exciting_first,14,7,1,1.0,1.0,0.010382799129854348,0.0,0.16666666666666663,0.0,Jaleel White,Jaleel White,
+C_compromise,14,7,1,0.0,0.0,0.0006329123797553238,0.0,0.0,0.33333333333333337,Melissa Gilbert,Jaleel White,0.5704213527281131
+A_fair_first,14,8,2,0.0,0.5,0.00031758264318462737,0.0,0.09999999999999998,0.6,Melissa Gilbert | Maria Menounos,Melissa Gilbert | Roshon Fegan,
+B_exciting_first,14,8,2,1.0,1.0,0.005302070456742247,1.0,0.4,0.09999999999999998,Melissa Gilbert | Roshon Fegan,Melissa Gilbert | Roshon Fegan,
+C_compromise,14,8,2,0.0,0.5,0.002450767171394974,0.0,0.09999999999999998,0.6,Melissa Gilbert | Maria Menounos,Melissa Gilbert | Roshon Fegan,0.5095011329686189
+A_fair_first,14,9,1,0.0,0.0,0.00029704325405746634,0.0,0.0,1.0,Katherine Jenkins,Maria Menounos,
+B_exciting_first,14,9,1,1.0,1.0,0.00902549441863082,1.0,1.0,0.0,Maria Menounos,Maria Menounos,
+C_compromise,14,9,1,0.0,0.0,0.0062733695970555725,0.0,0.33333333333333337,0.6666666666666667,Donald Driver,Maria Menounos,0.35
+A_fair_first,14,10,3,1.0,1.0,,1.0,0.5,0.5,Donald Driver | William Levy | Katherine Jenkins,Donald Driver | Katherine Jenkins | William Levy,
+B_exciting_first,14,10,3,1.0,1.0,,1.0,0.5,0.5,Donald Driver | William Levy | Katherine Jenkins,Donald Driver | Katherine Jenkins | William Levy,
+C_compromise,14,10,3,1.0,1.0,,1.0,0.5,0.5,Donald Driver | William Levy | Katherine Jenkins,Donald Driver | Katherine Jenkins | William Levy,0.6264709814461881
+A_fair_first,15,1,1,1.0,1.0,0.016599356271310345,0.0,0.0,0.0,Pamela Anderson,Pamela Anderson,
+B_exciting_first,15,1,1,1.0,1.0,0.02103427732300306,0.0,0.0,0.0,Pamela Anderson,Pamela Anderson,
+C_compromise,15,1,1,1.0,1.0,0.02180312972526391,0.0,0.0,0.0,Pamela Anderson,Pamela Anderson,0.35
+A_fair_first,15,2,1,0.0,0.0,0.001320504991624824,0.0,0.0,0.6363636363636364,Bristol Palin,Joey Fatone,
+B_exciting_first,15,2,1,1.0,1.0,0.007980228106980097,0.0,0.36363636363636365,0.0,Joey Fatone,Joey Fatone,
+C_compromise,15,2,1,0.0,0.0,0.0003860534665216381,0.0,0.0,0.6363636363636364,Bristol Palin,Joey Fatone,0.5551002438315741
+A_fair_first,15,3,2,0.0,0.5,1.9005326943183354e-06,0.0,0.07500000000000001,0.25,Bristol Palin | Drew Lachey,Drew Lachey | Helio Castroneves,
+B_exciting_first,15,3,2,1.0,1.0,0.004877510070530347,1.0,0.35000000000000003,0.04999999999999999,Helio Castroneves | Drew Lachey,Drew Lachey | Helio Castroneves,
+C_compromise,15,3,2,0.0,0.5,0.002981507803014885,0.0,0.15000000000000002,0.14999999999999997,Drew Lachey | Kirstie Alley,Drew Lachey | Helio Castroneves,0.4389189453204752
+A_fair_first,15,4,1,0.0,0.0,0.0005761144122635314,0.0,0.0,0.125,Kirstie Alley,Bristol Palin,
+B_exciting_first,15,4,1,1.0,1.0,0.007835258619052682,0.0,0.125,0.0,Bristol Palin,Bristol Palin,
+C_compromise,15,4,1,0.0,0.0,0.0002581791315746512,0.0,0.0,0.125,Kirstie Alley,Bristol Palin,0.65
+A_fair_first,15,6,1,0.0,0.0,0.0012082339527613867,0.0,0.0,0.8571428571428572,Emmitt Smith,Sabrina Bryan,
+B_exciting_first,15,6,1,1.0,1.0,0.006951246390934779,1.0,0.9285714285714286,0.0,Sabrina Bryan,Sabrina Bryan,
+C_compromise,15,6,1,0.0,0.0,0.0035814035468486743,0.0,0.0,0.8571428571428572,Emmitt Smith,Sabrina Bryan,0.4562025336573214
+A_fair_first,15,8,2,0.0,0.5,0.0007591738044153973,0.0,0.08333333333333331,0.4166666666666667,Kirstie Alley | Shawn Johnson,Gilles Marini | Kirstie Alley,
+B_exciting_first,15,8,2,1.0,1.0,0.004872009568507307,1.0,0.375,0.08333333333333331,Kirstie Alley | Gilles Marini,Gilles Marini | Kirstie Alley,
+C_compromise,15,8,2,0.0,0.5,0.0016333820598073145,0.0,0.08333333333333331,0.4166666666666667,Kirstie Alley | Shawn Johnson,Gilles Marini | Kirstie Alley,0.55497799668033
+A_fair_first,15,9,2,0.0,0.5,5.437598682364597e-05,0.0,0.125,0.625,Emmitt Smith | Kelly Monaco,Apolo Anton Ohno | Emmitt Smith,
+B_exciting_first,15,9,2,1.0,1.0,0.009033376501308726,1.0,0.25,0.125,Emmitt Smith | Apolo Anton Ohno,Apolo Anton Ohno | Emmitt Smith,
+C_compromise,15,9,2,0.0,0.5,0.004168075134815374,0.0,0.125,0.625,Emmitt Smith | Kelly Monaco,Apolo Anton Ohno | Emmitt Smith,0.44172259039046335
+A_fair_first,15,10,3,1.0,1.0,,1.0,0.5,0.5,Shawn Johnson | Kelly Monaco | Melissa Rycroft,Kelly Monaco | Melissa Rycroft | Shawn Johnson,
+B_exciting_first,15,10,3,1.0,1.0,,1.0,0.5,0.5,Shawn Johnson | Kelly Monaco | Melissa Rycroft,Kelly Monaco | Melissa Rycroft | Shawn Johnson,
+C_compromise,15,10,3,1.0,1.0,,1.0,0.5,0.5,Shawn Johnson | Kelly Monaco | Melissa Rycroft,Kelly Monaco | Melissa Rycroft | Shawn Johnson,0.65
+A_fair_first,16,2,1,1.0,1.0,0.003024667407432541,0.0,0.0,0.0,Dorothy Hamill,Dorothy Hamill,
+B_exciting_first,16,2,1,1.0,1.0,0.0031712979335150743,0.0,0.0,0.0,Dorothy Hamill,Dorothy Hamill,
+C_compromise,16,2,1,1.0,1.0,0.003160067956392898,0.0,0.0,0.0,Dorothy Hamill,Dorothy Hamill,0.65
+A_fair_first,16,3,1,1.0,1.0,0.0033124385027603898,0.0,0.0,0.0,Wynonna Judd,Wynonna Judd,
+B_exciting_first,16,3,1,1.0,1.0,0.003208173185194854,0.0,0.0,0.0,Wynonna Judd,Wynonna Judd,
+C_compromise,16,3,1,1.0,1.0,0.003431317894380906,0.0,0.0,0.0,Wynonna Judd,Wynonna Judd,0.65
+A_fair_first,16,4,1,1.0,1.0,0.0019886003147017856,0.0,0.05555555555555558,0.0,Lisa Vanderpump,Lisa Vanderpump,
+B_exciting_first,16,4,1,1.0,1.0,0.0034497938669006134,0.0,0.05555555555555558,0.0,Lisa Vanderpump,Lisa Vanderpump,
+C_compromise,16,4,1,1.0,1.0,0.0017433732099105675,0.0,0.05555555555555558,0.0,Lisa Vanderpump,Lisa Vanderpump,0.65
+A_fair_first,16,5,1,1.0,1.0,0.001965988316608061,0.0,0.0625,0.0,D. L. Hughley,D. L. Hughley,
+B_exciting_first,16,5,1,1.0,1.0,0.003941444321991394,0.0,0.0625,0.0,D. L. Hughley,D. L. Hughley,
+C_compromise,16,5,1,1.0,1.0,0.0017256765819476522,0.0,0.0625,0.0,D. L. Hughley,D. L. Hughley,0.65
+A_fair_first,16,6,1,1.0,1.0,0.006422397294934407,0.0,0.0,0.0,Victor Ortiz,Victor Ortiz,
+B_exciting_first,16,6,1,1.0,1.0,0.00681934762819654,0.0,0.0,0.0,Victor Ortiz,Victor Ortiz,
+C_compromise,16,6,1,1.0,1.0,0.006611254828374533,0.0,0.0,0.0,Victor Ortiz,Victor Ortiz,0.65
+A_fair_first,16,7,1,1.0,1.0,0.03285938230438211,0.0,0.0,0.0,Andy Dick,Andy Dick,
+B_exciting_first,16,7,1,1.0,1.0,0.030680468649264242,0.0,0.0,0.0,Andy Dick,Andy Dick,
+C_compromise,16,7,1,1.0,1.0,0.033482974395629264,0.0,0.0,0.0,Andy Dick,Andy Dick,0.65
+A_fair_first,16,8,1,1.0,1.0,0.01655232035828927,0.0,0.0,0.0,Sean Lowe,Sean Lowe,
+B_exciting_first,16,8,1,1.0,1.0,0.015957431646619058,0.0,0.0,0.0,Sean Lowe,Sean Lowe,
+C_compromise,16,8,1,1.0,1.0,0.01687862087168332,0.0,0.0,0.0,Sean Lowe,Sean Lowe,0.65
+A_fair_first,16,9,1,1.0,1.0,0.013233574907347778,0.0,0.0,0.0,Ingo Rademacher,Ingo Rademacher,
+B_exciting_first,16,9,1,1.0,1.0,0.01105626862762965,0.0,0.0,0.0,Ingo Rademacher,Ingo Rademacher,
+C_compromise,16,9,1,1.0,1.0,0.013347210423135275,0.0,0.0,0.0,Ingo Rademacher,Ingo Rademacher,0.65
+A_fair_first,16,10,4,1.0,1.0,,1.0,0.5,0.5,Jacoby Jones | Alexandra Raisman | Kellie Pickler | Zendaya,Alexandra Raisman | Jacoby Jones | Kellie Pickler | Zendaya,
+B_exciting_first,16,10,4,1.0,1.0,,1.0,0.5,0.5,Jacoby Jones | Alexandra Raisman | Kellie Pickler | Zendaya,Alexandra Raisman | Jacoby Jones | Kellie Pickler | Zendaya,
+C_compromise,16,10,4,1.0,1.0,,1.0,0.5,0.5,Jacoby Jones | Alexandra Raisman | Kellie Pickler | Zendaya,Alexandra Raisman | Jacoby Jones | Kellie Pickler | Zendaya,0.65
+A_fair_first,17,2,1,0.0,0.0,0.0011255145253246668,0.0,0.0,0.09090909090909094,Bill Nye,Keyshawn Johnson,
+B_exciting_first,17,2,1,1.0,1.0,0.0059634997827242575,0.0,0.09090909090909094,0.0,Keyshawn Johnson,Keyshawn Johnson,
+C_compromise,17,2,1,0.0,0.0,0.0005137294007178522,0.0,0.0,0.09090909090909094,Bill Nye,Keyshawn Johnson,0.65
+A_fair_first,17,3,1,1.0,1.0,0.0019250116161241004,0.0,0.050000000000000044,0.0,Bill Nye,Bill Nye,
+B_exciting_first,17,3,1,1.0,1.0,0.003450757196495763,0.0,0.050000000000000044,0.0,Bill Nye,Bill Nye,
+C_compromise,17,3,1,1.0,1.0,0.001683756173435122,0.0,0.050000000000000044,0.0,Bill Nye,Bill Nye,0.65
+A_fair_first,17,4,1,1.0,1.0,0.011678892902227789,0.0,0.0,0.0,Valerie Harper,Valerie Harper,
+B_exciting_first,17,4,1,1.0,1.0,0.009963052244215634,0.0,0.0,0.0,Valerie Harper,Valerie Harper,
+C_compromise,17,4,1,1.0,1.0,0.011801316425223668,0.0,0.0,0.0,Valerie Harper,Valerie Harper,0.65
+A_fair_first,17,5,1,0.0,0.0,0.0054896208105234545,0.0,0.0,0.75,Leah Remini,Christina Milian,
+B_exciting_first,17,5,1,1.0,1.0,0.007374636935240361,1.0,0.9375,0.0,Christina Milian,Christina Milian,
+C_compromise,17,5,1,0.0,0.0,0.0026962292872565324,0.0,0.0,0.75,Leah Remini,Christina Milian,0.5341811405344152
+A_fair_first,17,7,1,0.0,0.0,0.00022015577383387164,0.0,0.0,0.4285714285714286,Bill Engvall,"Nicole ""Snooki"" Polizzi",
+B_exciting_first,17,7,1,1.0,1.0,0.005541695286625001,0.0,0.3571428571428571,0.0,"Nicole ""Snooki"" Polizzi","Nicole ""Snooki"" Polizzi",
+C_compromise,17,7,1,0.0,0.0,0.0007874252695789508,0.0,0.0,0.4285714285714286,Bill Engvall,"Nicole ""Snooki"" Polizzi",0.5763314453752327
+A_fair_first,17,8,1,0.0,0.0,0.0011322279774869382,0.0,0.0,0.33333333333333337,Bill Engvall,Brant Daugherty,
+B_exciting_first,17,8,1,1.0,1.0,0.008612207060379296,0.0,0.33333333333333337,0.0,Brant Daugherty,Brant Daugherty,
+C_compromise,17,8,1,0.0,0.0,0.0015356702153558333,0.0,0.0,0.33333333333333337,Bill Engvall,Brant Daugherty,0.6183082084012709
+A_fair_first,17,9,1,0.0,0.0,0.009388797117494574,0.0,0.0,1.0,Bill Engvall,Elizabeth Berkley Lauren,
+B_exciting_first,17,9,1,1.0,1.0,0.015231830266591612,1.0,0.8,0.0,Elizabeth Berkley Lauren,Elizabeth Berkley Lauren,
+C_compromise,17,9,1,0.0,0.0,0.004397438510241547,0.0,0.0,1.0,Bill Engvall,Elizabeth Berkley Lauren,0.5446323333487104
+A_fair_first,17,10,1,0.0,0.0,0.0014568245272407743,0.0,0.0,0.25,Bill Engvall,Leah Remini,
+B_exciting_first,17,10,1,1.0,1.0,0.009060005719891434,0.0,0.25,0.0,Leah Remini,Leah Remini,
+C_compromise,17,10,1,0.0,0.0,0.002911199465973263,0.0,0.0,0.25,Bill Engvall,Leah Remini,0.65
+A_fair_first,18,1,1,0.0,0.0,0.0010377106596752422,0.0,0.0,0.09090909090909094,Billy Dee Williams,Diana Nyad,
+B_exciting_first,18,1,1,1.0,1.0,0.006884782731626404,0.0,0.09090909090909094,0.0,Diana Nyad,Diana Nyad,
+C_compromise,18,1,1,0.0,0.0,0.0023439050603103334,0.0,0.0,0.09090909090909094,Billy Dee Williams,Diana Nyad,0.65
+A_fair_first,18,2,2,1.0,1.0,0.00211787269593669,0.0,0.125,0.04999999999999999,Billy Dee Williams | Sean Avery,Billy Dee Williams | Sean Avery,
+B_exciting_first,18,2,2,1.0,1.0,0.0027911254363753857,0.0,0.125,0.04999999999999999,Billy Dee Williams | Sean Avery,Billy Dee Williams | Sean Avery,
+C_compromise,18,2,2,1.0,1.0,0.0018533210542645145,0.0,0.125,0.04999999999999999,Billy Dee Williams | Sean Avery,Billy Dee Williams | Sean Avery,0.65
+A_fair_first,18,5,1,0.0,0.0,0.0020312342686990142,0.0,0.0,0.375,Drew Carey,Cody Simpson,
+B_exciting_first,18,5,1,1.0,1.0,0.009310277793016533,0.0,0.125,0.0,Cody Simpson,Cody Simpson,
+C_compromise,18,5,1,0.0,0.0,0.0008727237024655082,0.0,0.0,0.375,Drew Carey,Cody Simpson,0.5738402721618218
+A_fair_first,18,6,1,1.0,1.0,0.0020742446192244524,0.0,0.0714285714285714,0.0,Drew Carey,Drew Carey,
+B_exciting_first,18,6,1,1.0,1.0,0.0042691986996665765,0.0,0.0714285714285714,0.0,Drew Carey,Drew Carey,
+C_compromise,18,6,1,1.0,1.0,0.0018199354901412002,0.0,0.0714285714285714,0.0,Drew Carey,Drew Carey,0.65
+A_fair_first,18,7,1,1.0,1.0,0.006962908013552344,0.0,0.0,0.0,NeNe Leakes,NeNe Leakes,
+B_exciting_first,18,7,1,1.0,1.0,0.006409904789888871,0.0,0.0,0.0,NeNe Leakes,NeNe Leakes,
+C_compromise,18,7,1,1.0,1.0,0.007078704094342275,0.0,0.0,0.0,NeNe Leakes,NeNe Leakes,0.65
+A_fair_first,18,8,1,0.0,0.0,0.0005637059207885542,0.0,0.19999999999999996,0.19999999999999996,Meryl Davis,Danica McKellar,
+B_exciting_first,18,8,1,1.0,1.0,0.006979619229856737,1.0,0.6,0.0,Danica McKellar,Danica McKellar,
+C_compromise,18,8,1,0.0,0.0,0.0009154141568585017,0.0,0.19999999999999996,0.19999999999999996,Meryl Davis,Danica McKellar,0.5823939432838252
+A_fair_first,18,9,1,0.0,0.0,3.337870700134693e-05,0.0,0.0,0.5,Candace Cameron Bure,Charlie White,
+B_exciting_first,18,9,1,1.0,1.0,0.009805554071367684,0.0,0.375,0.0,Charlie White,Charlie White,
+C_compromise,18,9,1,0.0,0.0,0.0022681143336740484,0.0,0.0,0.5,Candace Cameron Bure,Charlie White,0.5128477917036613
+A_fair_first,18,10,4,1.0,1.0,,1.0,0.5,0.5,Candace Cameron Bure | James Maslow | Amy Purdy | Meryl Davis,Amy Purdy | Candace Cameron Bure | James Maslow | Meryl Davis,
+B_exciting_first,18,10,4,1.0,1.0,,1.0,0.5,0.5,Candace Cameron Bure | James Maslow | Amy Purdy | Meryl Davis,Amy Purdy | Candace Cameron Bure | James Maslow | Meryl Davis,
+C_compromise,18,10,4,1.0,1.0,,1.0,0.5,0.5,Candace Cameron Bure | James Maslow | Amy Purdy | Meryl Davis,Amy Purdy | Candace Cameron Bure | James Maslow | Meryl Davis,0.65
+A_fair_first,19,1,1,0.0,0.0,0.0004962729773816746,0.0,0.0,0.08333333333333337,Betsey Johnson,Lolo Jones,
+B_exciting_first,19,1,1,1.0,1.0,0.00506032760136655,0.0,0.08333333333333337,0.0,Lolo Jones,Lolo Jones,
+C_compromise,19,1,1,0.0,0.0,0.0002469657645775905,0.0,0.0,0.08333333333333337,Betsey Johnson,Lolo Jones,0.65
+A_fair_first,19,2,1,0.0,0.0,0.00018722302897442034,0.0,0.0,0.18181818181818177,Michael Waltrip,Tavis Smiley,
+B_exciting_first,19,2,1,1.0,1.0,0.00827566084941607,0.0,0.2272727272727273,0.0,Tavis Smiley,Tavis Smiley,
+C_compromise,19,2,1,0.0,0.0,0.00016122719742557579,0.0,0.0,0.18181818181818177,Michael Waltrip,Tavis Smiley,0.59936958894768
+A_fair_first,19,3,1,1.0,1.0,0.0048102093643035415,0.0,0.0,0.0,Randy Couture,Randy Couture,
+B_exciting_first,19,3,1,1.0,1.0,0.004540088162706055,0.0,0.0,0.0,Randy Couture,Randy Couture,
+C_compromise,19,3,1,1.0,1.0,0.004917076963866063,0.0,0.0,0.0,Randy Couture,Randy Couture,0.65
+A_fair_first,19,4,1,0.0,0.0,0.000978740729645225,0.0,0.0,0.4444444444444444,Jonathan Bennett,Betsey Johnson,
+B_exciting_first,19,4,1,1.0,1.0,0.008519633474688273,0.0,0.38888888888888884,0.0,Betsey Johnson,Betsey Johnson,
+C_compromise,19,4,1,0.0,0.0,0.0012388176679234836,0.0,0.0,0.4444444444444444,Jonathan Bennett,Betsey Johnson,0.65
+A_fair_first,19,6,1,0.0,0.0,1.5597464847472153e-09,0.0,0.0625,0.375,Antonio Sabato Jr.,Jonathan Bennett,
+B_exciting_first,19,6,1,1.0,1.0,0.007746095969293182,0.0,0.4375,0.0,Jonathan Bennett,Jonathan Bennett,
+C_compromise,19,6,1,0.0,0.0,4.762315155172614e-05,0.0,0.0625,0.375,Antonio Sabato Jr.,Jonathan Bennett,0.5892471162850258
+A_fair_first,19,7,1,0.0,0.0,0.0007848608873773921,0.0,0.0,0.1428571428571429,Michael Waltrip,Antonio Sabato Jr.,
+B_exciting_first,19,7,1,1.0,1.0,0.006858623785343451,0.0,0.1428571428571429,0.0,Antonio Sabato Jr.,Antonio Sabato Jr.,
+C_compromise,19,7,1,0.0,0.0,2.4348445352220804e-05,0.0,0.0,0.1428571428571429,Michael Waltrip,Antonio Sabato Jr.,0.65
+A_fair_first,19,8,1,1.0,1.0,0.013806173451309245,0.0,0.0,0.0,Michael Waltrip,Michael Waltrip,
+B_exciting_first,19,8,1,1.0,1.0,0.012826648675258984,0.0,0.0,0.0,Michael Waltrip,Michael Waltrip,
+C_compromise,19,8,1,1.0,1.0,0.014083635443435188,0.0,0.0,0.0,Michael Waltrip,Michael Waltrip,0.65
+A_fair_first,19,9,1,0.0,0.0,0.004610009574816304,0.0,0.0,0.4,Tommy Chong,Lea Thompson,
+B_exciting_first,19,9,1,1.0,1.0,0.019184662160467214,0.0,0.19999999999999996,0.0,Lea Thompson,Lea Thompson,
+C_compromise,19,9,1,0.0,0.0,0.0010497993770929859,0.0,0.0,0.4,Tommy Chong,Lea Thompson,0.5480940479327246
+A_fair_first,19,10,1,1.0,1.0,0.027823797592746335,0.0,0.0,0.0,Tommy Chong,Tommy Chong,
+B_exciting_first,19,10,1,1.0,1.0,0.02738655306331131,0.0,0.0,0.0,Tommy Chong,Tommy Chong,
+C_compromise,19,10,1,1.0,1.0,0.028424609918494603,0.0,0.0,0.0,Tommy Chong,Tommy Chong,0.65
+A_fair_first,20,2,1,0.0,0.0,0.008975897173105055,0.0,0.0,0.5454545454545454,Chris Soules,Redfoo,
+B_exciting_first,20,2,1,1.0,1.0,0.002721997865224257,1.0,0.6363636363636364,0.0,Redfoo,Redfoo,
+C_compromise,20,2,1,0.0,0.0,0.009824589297896091,0.0,0.0,0.5454545454545454,Chris Soules,Redfoo,0.6323180772726362
+A_fair_first,20,3,1,1.0,1.0,0.0019758416709095977,0.0,0.050000000000000044,0.0,Charlotte McKinney,Charlotte McKinney,
+B_exciting_first,20,3,1,1.0,1.0,0.003449884731309194,0.0,0.050000000000000044,0.0,Charlotte McKinney,Charlotte McKinney,
+C_compromise,20,3,1,1.0,1.0,0.0017298552923106364,0.0,0.050000000000000044,0.0,Charlotte McKinney,Charlotte McKinney,0.65
+A_fair_first,20,4,1,0.0,0.0,0.00012911913734824088,0.0,0.0,0.33333333333333337,Chris Soules,Michael Sam,
+B_exciting_first,20,4,1,1.0,1.0,0.00672216027518667,0.0,0.2777777777777778,0.0,Michael Sam,Michael Sam,
+C_compromise,20,4,1,0.0,0.0,0.0007320497909180934,0.0,0.0,0.33333333333333337,Chris Soules,Michael Sam,0.6371682139411855
+A_fair_first,20,5,1,0.0,0.0,0.0014216014803824228,0.0,0.0,0.5,Robert Herjavec,Suzanne Somers,
+B_exciting_first,20,5,1,1.0,1.0,0.006757083036702929,0.0,0.4375,0.0,Suzanne Somers,Suzanne Somers,
+C_compromise,20,5,1,0.0,0.0,0.002977431472912323,0.0,0.0,0.5,Robert Herjavec,Suzanne Somers,0.65
+A_fair_first,20,6,1,0.0,0.0,0.0017706388864199563,0.0,0.0,0.4285714285714286,Robert Herjavec,Patti LaBelle,
+B_exciting_first,20,6,1,1.0,1.0,0.003833168639604312,0.0,0.2142857142857143,0.0,Patti LaBelle,Patti LaBelle,
+C_compromise,20,6,1,0.0,0.0,0.002464405825404331,0.0,0.0,0.4285714285714286,Robert Herjavec,Patti LaBelle,0.5213585912519939
+A_fair_first,20,7,1,0.0,0.0,5.588390861177572e-12,0.0,0.08333333333333337,0.6666666666666667,Chris Soules,Willow Shields,
+B_exciting_first,20,7,1,1.0,1.0,0.01657095949855883,1.0,0.8333333333333334,0.0,Willow Shields,Willow Shields,
+C_compromise,20,7,1,0.0,0.0,0.0034910178486340926,0.0,0.08333333333333337,0.6666666666666667,Chris Soules,Willow Shields,0.5077385847360933
+A_fair_first,20,8,2,0.0,0.5,0.001468834514841838,0.0,0.09999999999999998,0.3,Robert Herjavec | Noah Galloway,Chris Soules | Robert Herjavec,
+B_exciting_first,20,8,2,1.0,1.0,0.005289563324589686,0.0,0.2,0.09999999999999998,Robert Herjavec | Chris Soules,Chris Soules | Robert Herjavec,
+C_compromise,20,8,2,0.0,0.5,0.001016767129922408,0.0,0.09999999999999998,0.3,Robert Herjavec | Noah Galloway,Chris Soules | Robert Herjavec,0.65
+A_fair_first,20,9,1,0.0,0.0,0.0003264643558522906,0.0,0.0,1.0,Noah Galloway,Nastia Liukin,
+B_exciting_first,20,9,1,1.0,1.0,0.006679495229445442,1.0,0.8333333333333334,0.0,Nastia Liukin,Nastia Liukin,
+C_compromise,20,9,1,0.0,0.0,0.005772754608665109,0.0,0.33333333333333337,0.33333333333333337,Rumer Willis,Nastia Liukin,0.35
+A_fair_first,20,10,3,1.0,1.0,,1.0,0.5,0.5,Noah Galloway | Rumer Willis | Riker Lynch,Noah Galloway | Riker Lynch | Rumer Willis,
+B_exciting_first,20,10,3,1.0,1.0,,1.0,0.5,0.5,Noah Galloway | Riker Lynch | Rumer Willis,Noah Galloway | Riker Lynch | Rumer Willis,
+C_compromise,20,10,3,1.0,1.0,,1.0,0.5,0.5,Noah Galloway | Rumer Willis | Riker Lynch,Noah Galloway | Riker Lynch | Rumer Willis,0.65
+A_fair_first,21,2,3,0.0,0.6666666666666666,0.000174094943161604,0.0,0.11111111111111112,0.13888888888888892,Chaka Khan | Victor Espinoza | Gary Busey,Chaka Khan | Kim Zolciak-Biermann | Victor Espinoza,
+B_exciting_first,21,2,3,1.0,1.0,0.003165079381623026,0.0,0.16666666666666666,0.08333333333333333,Chaka Khan | Victor Espinoza | Kim Zolciak-Biermann,Chaka Khan | Kim Zolciak-Biermann | Victor Espinoza,
+C_compromise,21,2,3,0.0,0.6666666666666666,8.372247617405293e-10,0.0,0.11111111111111112,0.13888888888888892,Chaka Khan | Gary Busey | Victor Espinoza,Chaka Khan | Kim Zolciak-Biermann | Victor Espinoza,0.6252844067232758
+A_fair_first,21,4,1,1.0,1.0,0.006659569278807467,0.0,0.0,0.0,Gary Busey,Gary Busey,
+B_exciting_first,21,4,1,1.0,1.0,0.0059892420088215464,0.0,0.0,0.0,Gary Busey,Gary Busey,
+C_compromise,21,4,1,1.0,1.0,0.006886883401416924,0.0,0.0,0.0,Gary Busey,Gary Busey,0.65
+A_fair_first,21,6,1,1.0,1.0,0.016847245659611,0.0,0.0,0.0,Paula Deen,Paula Deen,
+B_exciting_first,21,6,1,1.0,1.0,0.015115193327819604,0.0,0.0,0.0,Paula Deen,Paula Deen,
+C_compromise,21,6,1,1.0,1.0,0.017135609378718317,0.0,0.0,0.0,Paula Deen,Paula Deen,0.65
+A_fair_first,21,7,1,0.0,0.0,0.0008871521003805533,0.0,0.0,0.5714285714285714,Alek Skarlatos,Hayes Grier,
+B_exciting_first,21,7,1,1.0,1.0,0.0038362702368194834,1.0,0.7142857142857143,0.0,Hayes Grier,Hayes Grier,
+C_compromise,21,7,1,0.0,0.0,0.004369304793854306,0.0,0.2142857142857143,0.1428571428571429,Nick Carter,Hayes Grier,0.3906710311221782
+A_fair_first,21,8,1,1.0,1.0,0.004374833330758471,0.0,0.0,0.0,Andy Grammer,Andy Grammer,
+B_exciting_first,21,8,1,1.0,1.0,0.004294686971002354,0.0,0.0,0.0,Andy Grammer,Andy Grammer,
+C_compromise,21,8,1,1.0,1.0,0.004468952598459142,0.0,0.0,0.0,Andy Grammer,Andy Grammer,0.65
+A_fair_first,21,9,2,0.0,0.5,0.0025872962533046717,0.0,0.09999999999999998,0.5,Tamar Braxton | Alek Skarlatos,Alexa PenaVega | Tamar Braxton,
+B_exciting_first,21,9,2,1.0,1.0,0.010716218396443461,1.0,0.45,0.09999999999999998,Tamar Braxton | Alexa PenaVega,Alexa PenaVega | Tamar Braxton,
+C_compromise,21,9,2,0.0,0.5,0.004162514082429736,0.0,0.09999999999999998,0.5,Tamar Braxton | Alek Skarlatos,Alexa PenaVega | Tamar Braxton,0.48139962215170173
+A_fair_first,22,2,1,1.0,1.0,0.007655691367971264,0.0,0.0,0.0,Geraldo Rivera,Geraldo Rivera,
+B_exciting_first,22,2,1,1.0,1.0,0.007009034687160895,0.0,0.0,0.0,Geraldo Rivera,Geraldo Rivera,
+C_compromise,22,2,1,1.0,1.0,0.007760750926606642,0.0,0.0,0.0,Geraldo Rivera,Geraldo Rivera,0.65
+A_fair_first,22,3,1,1.0,1.0,0.007805247247416158,0.0,0.0,0.0,Mischa Barton,Mischa Barton,
+B_exciting_first,22,3,1,1.0,1.0,0.006526744233911683,0.0,0.0,0.0,Mischa Barton,Mischa Barton,
+C_compromise,22,3,1,1.0,1.0,0.00788439996885934,0.0,0.0,0.0,Mischa Barton,Mischa Barton,0.65
+A_fair_first,22,4,1,0.0,0.0,0.0010570495687191872,0.0,0.0,0.2222222222222222,Doug Flutie,Marla Maples,
+B_exciting_first,22,4,1,1.0,1.0,0.006622253419694163,0.0,0.2222222222222222,0.0,Marla Maples,Marla Maples,
+C_compromise,22,4,1,0.0,0.0,0.0024746776126090136,0.0,0.0,0.2222222222222222,Doug Flutie,Marla Maples,0.65
+A_fair_first,22,6,1,1.0,1.0,0.011433120368540356,0.0,0.0,0.0,Doug Flutie,Doug Flutie,
+B_exciting_first,22,6,1,1.0,1.0,0.0102239119739254,0.0,0.0,0.0,Doug Flutie,Doug Flutie,
+C_compromise,22,6,1,1.0,1.0,0.011653591869973556,0.0,0.0,0.0,Doug Flutie,Doug Flutie,0.65
+A_fair_first,22,7,2,0.0,0.5,0.0015897062225706249,0.0,0.14285714285714285,0.2142857142857143,Von Miller | Jodie Sweetin,Kim Fields | Von Miller,
+B_exciting_first,22,7,2,1.0,1.0,0.003211539326029869,0.0,0.2857142857142857,0.07142857142857145,Kim Fields | Von Miller,Kim Fields | Von Miller,
+C_compromise,22,7,2,0.0,0.5,0.0019363246551501734,0.0,0.14285714285714285,0.2142857142857143,Von Miller | Jodie Sweetin,Kim Fields | Von Miller,0.5663592543577852
+A_fair_first,22,8,1,0.0,0.0,0.00528905300643584,0.0,0.0,1.0,Wanya Morris,Jodie Sweetin,
+B_exciting_first,22,8,1,1.0,1.0,0.012593344653834215,1.0,0.9,0.0,Jodie Sweetin,Jodie Sweetin,
+C_compromise,22,8,1,0.0,0.0,0.0012432699743254172,0.0,0.0,1.0,Wanya Morris,Jodie Sweetin,0.5259467876797058
+A_fair_first,22,9,2,0.0,0.5,0.0004513569912844573,0.0,0.125,0.625,Antonio Brown | Ginger Zee,Antonio Brown | Wanya Morris,
+B_exciting_first,22,9,2,1.0,1.0,0.00969866979169054,1.0,0.5,0.125,Antonio Brown | Wanya Morris,Antonio Brown | Wanya Morris,
+C_compromise,22,9,2,0.0,0.5,0.006279707180612604,1.0,0.25,0.5,Antonio Brown | Nyle DiMarco,Antonio Brown | Wanya Morris,0.3710960678114683
+A_fair_first,22,10,3,1.0,1.0,,1.0,0.5,0.5,Ginger Zee | Nyle DiMarco | Paige VanZant,Ginger Zee | Nyle DiMarco | Paige VanZant,
+B_exciting_first,22,10,3,1.0,1.0,,1.0,0.5,0.5,Ginger Zee | Nyle DiMarco | Paige VanZant,Ginger Zee | Nyle DiMarco | Paige VanZant,
+C_compromise,22,10,3,1.0,1.0,,1.0,0.5,0.5,Ginger Zee | Nyle DiMarco | Paige VanZant,Ginger Zee | Nyle DiMarco | Paige VanZant,0.65
+A_fair_first,23,2,1,0.0,0.0,0.0007655895981247968,0.0,0.0,0.25,Rick Perry,Jake T. Austin,
+B_exciting_first,23,2,1,1.0,1.0,0.005200520448390408,0.0,0.16666666666666663,0.0,Jake T. Austin,Jake T. Austin,
+C_compromise,23,2,1,0.0,0.0,4.1503556393401864e-05,0.0,0.0,0.25,Rick Perry,Jake T. Austin,0.65
+A_fair_first,23,3,1,1.0,1.0,0.002037060490300391,0.0,0.045454545454545414,0.0,Rick Perry,Rick Perry,
+B_exciting_first,23,3,1,1.0,1.0,0.0039452365691060864,0.0,0.045454545454545414,0.0,Rick Perry,Rick Perry,
+C_compromise,23,3,1,1.0,1.0,0.0017826885008551119,0.0,0.045454545454545414,0.0,Rick Perry,Rick Perry,0.65
+A_fair_first,23,4,2,0.0,0.5,0.0005503284687776444,0.0,0.04999999999999999,0.3,Babyface | Marilu Henner,Babyface | Vanilla Ice,
+B_exciting_first,23,4,2,1.0,1.0,0.005800267694653291,0.0,0.2,0.04999999999999999,Babyface | Vanilla Ice,Babyface | Vanilla Ice,
+C_compromise,23,4,2,0.0,0.5,0.00047419768469375567,0.0,0.04999999999999999,0.3,Babyface | Marilu Henner,Babyface | Vanilla Ice,0.65
+A_fair_first,23,6,1,1.0,1.0,0.005798228729887958,0.0,0.0,0.0,Amber Rose,Amber Rose,
+B_exciting_first,23,6,1,1.0,1.0,0.005262011164225575,0.0,0.0,0.0,Amber Rose,Amber Rose,
+C_compromise,23,6,1,1.0,1.0,0.005891944648034178,0.0,0.0,0.0,Amber Rose,Amber Rose,0.65
+A_fair_first,23,7,1,0.0,0.0,0.00133504309565656,0.0,0.0,0.2857142857142857,Marilu Henner,Maureen McCormick,
+B_exciting_first,23,7,1,1.0,1.0,0.004456791359391185,0.0,0.2142857142857143,0.0,Maureen McCormick,Maureen McCormick,
+C_compromise,23,7,1,0.0,0.0,0.0013343422058093996,0.0,0.0,0.2857142857142857,Marilu Henner,Maureen McCormick,0.6009432835363362
+A_fair_first,23,8,1,0.0,0.0,0.0013778448164626644,0.0,0.0,0.33333333333333337,Marilu Henner,Ryan Lochte,
+B_exciting_first,23,8,1,1.0,1.0,0.00768981638677349,0.0,0.33333333333333337,0.0,Ryan Lochte,Ryan Lochte,
+C_compromise,23,8,1,0.0,0.0,0.0018609784053559425,0.0,0.0,0.33333333333333337,Marilu Henner,Ryan Lochte,0.65
+A_fair_first,23,9,1,1.0,1.0,0.002065970372663345,0.0,0.09999999999999998,0.0,Marilu Henner,Marilu Henner,
+B_exciting_first,23,9,1,1.0,1.0,0.0004946769009088192,0.0,0.09999999999999998,0.0,Marilu Henner,Marilu Henner,
+C_compromise,23,9,1,1.0,1.0,0.0018154650445402765,0.0,0.09999999999999998,0.0,Marilu Henner,Marilu Henner,0.65
+A_fair_first,23,10,1,0.0,0.0,0.0005277203498783856,0.0,0.0,1.0,Calvin Johnson Jr.,Terra Jole,
+B_exciting_first,23,10,1,1.0,1.0,0.006226242595136433,1.0,0.875,0.0,Terra Jole,Terra Jole,
+C_compromise,23,10,1,0.0,0.0,0.005702594761026913,0.0,0.25,0.25,Jana Kramer,Terra Jole,0.35183171950092507
+A_fair_first,24,2,1,1.0,1.0,0.0020327921134657145,0.0,0.045454545454545414,0.0,Chris Kattan,Chris Kattan,
+B_exciting_first,24,2,1,1.0,1.0,0.0033481805810155474,0.0,0.045454545454545414,0.0,Chris Kattan,Chris Kattan,
+C_compromise,24,2,1,1.0,1.0,0.001778397477559382,0.0,0.045454545454545414,0.0,Chris Kattan,Chris Kattan,0.65
+A_fair_first,24,3,1,1.0,1.0,0.002042558980915904,0.0,0.09999999999999998,0.0,Charo,Charo,
+B_exciting_first,24,3,1,1.0,1.0,0.0034421030499134503,0.0,0.09999999999999998,0.0,Charo,Charo,
+C_compromise,24,3,1,1.0,1.0,0.0017881601783733825,0.0,0.09999999999999998,0.0,Charo,Charo,0.65
+A_fair_first,24,4,1,1.0,1.0,0.005299680147445071,0.0,0.0,0.0,Mr. T,Mr. T,
+B_exciting_first,24,4,1,1.0,1.0,0.005013740551322476,0.0,0.0,0.0,Mr. T,Mr. T,
+C_compromise,24,4,1,1.0,1.0,0.005403546714911972,0.0,0.0,0.0,Mr. T,Mr. T,0.65
+A_fair_first,24,5,1,0.0,0.0,2.845117463409763e-05,0.0,0.0,0.25,David Ross,Erika Jayne,
+B_exciting_first,24,5,1,1.0,1.0,0.006498314108447048,0.0,0.3125,0.0,Erika Jayne,Erika Jayne,
+C_compromise,24,5,1,0.0,0.0,0.0011581937400036574,0.0,0.0,0.25,David Ross,Erika Jayne,0.65
+A_fair_first,24,6,1,0.0,0.0,0.0011867475339083777,0.0,0.0,0.8571428571428572,Nick Viall,Heather Morris,
+B_exciting_first,24,6,1,1.0,1.0,0.01217549061159015,1.0,1.0,0.0,Heather Morris,Heather Morris,
+C_compromise,24,6,1,0.0,0.0,0.005901721375836624,0.0,0.0,0.8571428571428572,Nick Viall,Heather Morris,0.4442455191213159
+A_fair_first,24,7,2,0.0,0.0,0.00018995427829154865,0.0,0.08333333333333331,0.4166666666666667,Bonner Bolton | David Ross,Nancy Kerrigan | Nick Viall,
+B_exciting_first,24,7,2,1.0,1.0,0.007805024197761634,1.0,0.4166666666666667,0.08333333333333331,Nancy Kerrigan | Nick Viall,Nancy Kerrigan | Nick Viall,
+C_compromise,24,7,2,0.0,0.0,0.0003859742234660901,0.0,0.08333333333333331,0.4166666666666667,Bonner Bolton | David Ross,Nancy Kerrigan | Nick Viall,0.6310993279019705
+A_fair_first,24,8,1,1.0,1.0,0.016832470955364193,0.0,0.0,0.0,Bonner Bolton,Bonner Bolton,
+B_exciting_first,24,8,1,1.0,1.0,0.01684390140965844,0.0,0.0,0.0,Bonner Bolton,Bonner Bolton,
+C_compromise,24,8,1,1.0,1.0,0.01720163192315055,0.0,0.0,0.0,Bonner Bolton,Bonner Bolton,0.65
+A_fair_first,24,9,1,0.0,0.0,0.004422100007019897,0.0,0.0,1.0,David Ross,Simone Biles,
+B_exciting_first,24,9,1,1.0,1.0,0.01259474783151876,1.0,1.0,0.0,Simone Biles,Simone Biles,
+C_compromise,24,9,1,0.0,0.0,0.00767628862306044,0.0,0.0,1.0,David Ross,Simone Biles,0.429689770511803
+A_fair_first,24,10,3,1.0,1.0,,1.0,0.5,0.5,David Ross | Normani | Rashad Jennings,David Ross | Normani | Rashad Jennings,
+B_exciting_first,24,10,3,1.0,1.0,,1.0,0.5,0.5,David Ross | Normani | Rashad Jennings,David Ross | Normani | Rashad Jennings,
+C_compromise,24,10,3,1.0,1.0,,1.0,0.5,0.5,David Ross | Normani | Rashad Jennings,David Ross | Normani | Rashad Jennings,0.65
+A_fair_first,25,2,2,0.0,0.5,0.001157335940263557,0.0,0.0625,0.08333333333333331,Barbara Corcoran | Nick Lachey,Barbara Corcoran | Debbie Gibson,
+B_exciting_first,25,2,2,1.0,1.0,0.005095831770293532,0.0,0.22916666666666669,0.041666666666666685,Barbara Corcoran | Debbie Gibson,Barbara Corcoran | Debbie Gibson,
+C_compromise,25,2,2,0.0,0.5,0.0009220613951342327,0.0,0.0625,0.08333333333333331,Barbara Corcoran | Nick Lachey,Barbara Corcoran | Debbie Gibson,0.6138073839464552
+A_fair_first,25,4,1,0.0,0.0,0.0013097077291606835,0.0,0.0,0.09999999999999998,Nick Lachey,Derek Fisher,
+B_exciting_first,25,4,1,1.0,1.0,0.004846827628021175,0.0,0.09999999999999998,0.0,Derek Fisher,Derek Fisher,
+C_compromise,25,4,1,0.0,0.0,0.0008566130266089711,0.0,0.0,0.09999999999999998,Nick Lachey,Derek Fisher,0.6365260668625417
+A_fair_first,25,5,1,0.0,0.0,0.0003597178540251378,0.0,0.0,0.4444444444444444,Nick Lachey,Sasha Pieterse,
+B_exciting_first,25,5,1,1.0,1.0,0.0070278124155773725,0.0,0.16666666666666663,0.0,Sasha Pieterse,Sasha Pieterse,
+C_compromise,25,5,1,0.0,0.0,0.0006135612169248517,0.0,0.0,0.4444444444444444,Nick Lachey,Sasha Pieterse,0.6489438382649453
+A_fair_first,25,6,1,1.0,1.0,0.011121404429154935,0.0,0.0,0.0,Nick Lachey,Nick Lachey,
+B_exciting_first,25,6,1,1.0,1.0,0.010406553071045571,0.0,0.0,0.0,Nick Lachey,Nick Lachey,
+C_compromise,25,6,1,1.0,1.0,0.011362038359302079,0.0,0.0,0.0,Nick Lachey,Nick Lachey,0.65
+A_fair_first,25,7,2,0.0,0.5,0.00028702424726302633,0.0,0.07142857142857145,0.5,Nikki Bella | Terrell Owens,Nikki Bella | Vanessa Lachey,
+B_exciting_first,25,7,2,1.0,1.0,0.005742156575760202,1.0,0.25,0.07142857142857145,Nikki Bella | Vanessa Lachey,Nikki Bella | Vanessa Lachey,
+C_compromise,25,7,2,0.0,0.5,5.533286634236412e-05,0.0,0.07142857142857145,0.5,Nikki Bella | Terrell Owens,Nikki Bella | Vanessa Lachey,0.5924243916008072
+A_fair_first,25,8,1,0.0,0.0,0.0005357117595298777,0.0,0.0,0.4,Drew Scott,Terrell Owens,
+B_exciting_first,25,8,1,1.0,1.0,0.00855252057810163,0.0,0.4,0.0,Terrell Owens,Terrell Owens,
+C_compromise,25,8,1,0.0,0.0,0.001105009670579582,0.0,0.0,0.4,Drew Scott,Terrell Owens,0.65
+A_fair_first,25,9,1,0.0,0.0,0.003290154922558658,0.0,0.0,0.75,Drew Scott,Victoria Arlen,
+B_exciting_first,25,9,1,1.0,1.0,0.011851589082510328,1.0,0.5,0.0,Victoria Arlen,Victoria Arlen,
+C_compromise,25,9,1,0.0,0.0,0.0020105357038762983,0.0,0.0,0.75,Drew Scott,Victoria Arlen,0.5119287137642642
+A_fair_first,25,10,4,1.0,1.0,,1.0,0.5,0.5,Drew Scott | Frankie Muniz | Lindsey Stirling | Jordan Fisher,Drew Scott | Frankie Muniz | Jordan Fisher | Lindsey Stirling,
+B_exciting_first,25,10,4,1.0,1.0,,1.0,0.5,0.5,Drew Scott | Frankie Muniz | Jordan Fisher | Lindsey Stirling,Drew Scott | Frankie Muniz | Jordan Fisher | Lindsey Stirling,
+C_compromise,25,10,4,1.0,1.0,,1.0,0.5,0.5,Drew Scott | Frankie Muniz | Lindsey Stirling | Jordan Fisher,Drew Scott | Frankie Muniz | Jordan Fisher | Lindsey Stirling,0.65
+A_fair_first,26,1,2,0.0,0.5,0.00023720054069810426,0.0,0.05555555555555558,0.22222222222222227,Kareem Abdul-Jabbar | Johnny Damon,Jamie Anderson | Johnny Damon,
+B_exciting_first,26,1,2,1.0,1.0,0.004877695101741297,0.0,0.16666666666666669,0.05555555555555558,Jamie Anderson | Johnny Damon,Jamie Anderson | Johnny Damon,
+C_compromise,26,1,2,0.0,0.5,0.0013830172018254455,0.0,0.05555555555555558,0.22222222222222227,Kareem Abdul-Jabbar | Johnny Damon,Jamie Anderson | Johnny Damon,0.65
+A_fair_first,26,2,2,0.0,0.5,1.435223703771804e-09,0.0,0.10714285714285715,0.35714285714285715,Kareem Abdul-Jabbar | Jennie Finch Daigle,Arike Ogunbowale | Kareem Abdul-Jabbar,
+B_exciting_first,26,2,2,1.0,1.0,0.008678657209529025,1.0,0.35714285714285715,0.07142857142857145,Kareem Abdul-Jabbar | Arike Ogunbowale,Arike Ogunbowale | Kareem Abdul-Jabbar,
+C_compromise,26,2,2,0.0,0.5,0.002425769069679562,0.0,0.10714285714285715,0.35714285714285715,Kareem Abdul-Jabbar | Jennie Finch Daigle,Arike Ogunbowale | Kareem Abdul-Jabbar,0.5191247818737433
+A_fair_first,26,3,3,1.0,1.0,0.002110135439302191,1.0,0.2333333333333333,0.19999999999999998,Jennie Finch Daigle | Chris Mazdzer | Mirai Nagasu,Chris Mazdzer | Jennie Finch Daigle | Mirai Nagasu,
+B_exciting_first,26,3,3,1.0,1.0,0.005033388461546023,1.0,0.2333333333333333,0.19999999999999998,Jennie Finch Daigle | Chris Mazdzer | Mirai Nagasu,Chris Mazdzer | Jennie Finch Daigle | Mirai Nagasu,
+C_compromise,26,3,3,1.0,1.0,0.0018474180764221915,1.0,0.2333333333333333,0.19999999999999998,Jennie Finch Daigle | Chris Mazdzer | Mirai Nagasu,Chris Mazdzer | Jennie Finch Daigle | Mirai Nagasu,0.65
+A_fair_first,26,4,3,1.0,1.0,,1.0,0.5,0.5,Tonya Harding | Josh Norman | Adam Rippon,Adam Rippon | Josh Norman | Tonya Harding,
+B_exciting_first,26,4,3,1.0,1.0,,1.0,0.5,0.5,Tonya Harding | Josh Norman | Adam Rippon,Adam Rippon | Josh Norman | Tonya Harding,
+C_compromise,26,4,3,1.0,1.0,,1.0,0.5,0.5,Tonya Harding | Josh Norman | Adam Rippon,Adam Rippon | Josh Norman | Tonya Harding,0.6168393693082681
+A_fair_first,27,1,1,0.0,0.0,0.0010683562806571914,0.0,0.0,0.16666666666666663,Joe Amabile,Nikki Glaser,
+B_exciting_first,27,1,1,1.0,1.0,0.007567526849531658,0.0,0.08333333333333337,0.0,Nikki Glaser,Nikki Glaser,
+C_compromise,27,1,1,0.0,0.0,0.002278328383201862,0.0,0.0,0.16666666666666663,Joe Amabile,Nikki Glaser,0.6383836111292278
+A_fair_first,27,2,1,0.0,0.0,0.0010901542637521688,0.0,0.0,0.18181818181818177,Joe Amabile,Danelle Umstead,
+B_exciting_first,27,2,1,1.0,1.0,0.004858354520045752,0.0,0.09090909090909094,0.0,Danelle Umstead,Danelle Umstead,
+C_compromise,27,2,1,0.0,0.0,0.0004909899009917645,0.0,0.0,0.18181818181818177,Joe Amabile,Danelle Umstead,0.65
+A_fair_first,27,3,1,0.0,0.0,0.0013828258437598578,0.0,0.0,0.19999999999999996,Joe Amabile,Nancy McKeon,
+B_exciting_first,27,3,1,1.0,1.0,0.007950439067853005,0.0,0.19999999999999996,0.0,Nancy McKeon,Nancy McKeon,
+C_compromise,27,3,1,0.0,0.0,0.002532743436439805,0.0,0.0,0.19999999999999996,Joe Amabile,Nancy McKeon,0.6349453457493328
+A_fair_first,27,4,1,0.0,0.0,0.014812900136488269,0.0,0.0,0.2222222222222222,Joe Amabile,Tinashe,
+B_exciting_first,27,4,1,1.0,1.0,0.0055576402293967125,1.0,0.8333333333333334,0.0,Tinashe,Tinashe,
+C_compromise,27,4,1,0.0,0.0,0.01562644117605899,0.0,0.0,0.2222222222222222,Joe Amabile,Tinashe,0.65
+A_fair_first,27,6,1,0.0,0.0,0.0031066613292653616,0.0,0.0,0.5,John Schneider,Mary Lou Retton,
+B_exciting_first,27,6,1,1.0,1.0,0.006221631822815293,0.0,0.375,0.0,Mary Lou Retton,Mary Lou Retton,
+C_compromise,27,6,1,0.0,0.0,0.004755892653649896,0.0,0.0,0.5,John Schneider,Mary Lou Retton,0.6371860696165844
+A_fair_first,27,7,2,0.0,0.5,0.00032580849183524996,0.0,0.10714285714285715,0.5,Joe Amabile | DeMarcus Ware,DeMarcus Ware | John Schneider,
+B_exciting_first,27,7,2,1.0,1.0,0.006091306863443294,0.0,0.32142857142857145,0.07142857142857145,John Schneider | DeMarcus Ware,DeMarcus Ware | John Schneider,
+C_compromise,27,7,2,0.0,0.5,0.003090701454837086,0.0,0.2142857142857143,0.2142857142857143,DeMarcus Ware | Bobby Bones,DeMarcus Ware | John Schneider,0.4379421675997949
+A_fair_first,27,8,2,0.0,0.5,0.018951274261581774,0.0,0.09999999999999998,0.6,Bobby Bones | Joe Amabile,Joe Amabile | Juan Pablo Di Pace,
+B_exciting_first,27,8,2,1.0,1.0,0.0037349637627226706,1.0,0.6,0.09999999999999998,Joe Amabile | Juan Pablo Di Pace,Joe Amabile | Juan Pablo Di Pace,
+C_compromise,27,8,2,0.0,0.5,0.020649722382690167,0.0,0.09999999999999998,0.6,Bobby Bones | Joe Amabile,Joe Amabile | Juan Pablo Di Pace,0.65
+A_fair_first,27,9,4,1.0,1.0,,1.0,0.5,0.5,Bobby Bones | Alexis Ren | Milo Manheim | Evanna Lynch,Alexis Ren | Bobby Bones | Evanna Lynch | Milo Manheim,
+B_exciting_first,27,9,4,1.0,1.0,,1.0,0.5,0.5,Bobby Bones | Alexis Ren | Evanna Lynch | Milo Manheim,Alexis Ren | Bobby Bones | Evanna Lynch | Milo Manheim,
+C_compromise,27,9,4,1.0,1.0,,1.0,0.5,0.5,Bobby Bones | Alexis Ren | Milo Manheim | Evanna Lynch,Alexis Ren | Bobby Bones | Evanna Lynch | Milo Manheim,0.65
+A_fair_first,28,4,1,1.0,1.0,0.0035578594638797714,0.0,0.0,0.11111111111111116,Lamar Odom,Lamar Odom,
+B_exciting_first,28,4,1,1.0,1.0,0.003491275535881709,0.0,0.0,0.11111111111111116,Lamar Odom,Lamar Odom,
+C_compromise,28,4,1,1.0,1.0,0.0012177885559547796,0.0,0.0,0.11111111111111116,Lamar Odom,Lamar Odom,0.35
+A_fair_first,28,7,1,0.0,0.0,0.013157424331085882,0.0,0.0,0.2857142857142857,Sean Spicer,Karamo Brown,
+B_exciting_first,28,7,1,1.0,1.0,0.012851026916303049,0.0,0.2857142857142857,0.0,Karamo Brown,Karamo Brown,
+C_compromise,28,7,1,0.0,0.0,0.017683456226428737,0.0,0.1428571428571429,0.1428571428571429,Kate Flannery,Karamo Brown,0.35
+A_fair_first,28,8,1,0.0,0.0,0.014708248789419398,0.0,0.0,0.16666666666666663,Sean Spicer,Kate Flannery,
+B_exciting_first,28,8,1,1.0,1.0,0.0214124051296313,0.0,0.33333333333333337,0.0,Kate Flannery,Kate Flannery,
+C_compromise,28,8,1,0.0,0.0,0.030424069140988476,0.0,0.0,0.16666666666666663,Sean Spicer,Kate Flannery,0.35
+A_fair_first,28,9,1,1.0,1.0,0.040730405014062665,0.0,0.0,0.0,Sean Spicer,Sean Spicer,
+B_exciting_first,28,9,1,1.0,1.0,0.039216451663655214,0.0,0.0,0.0,Sean Spicer,Sean Spicer,
+C_compromise,28,9,1,1.0,1.0,0.03779930586484087,0.0,0.0,0.0,Sean Spicer,Sean Spicer,0.35
+A_fair_first,28,10,1,1.0,1.0,0.03434680615953642,0.0,0.0,0.0,James Van Der Beek,James Van Der Beek,
+B_exciting_first,28,10,1,1.0,1.0,0.04317629485361554,0.0,0.0,0.0,James Van Der Beek,James Van Der Beek,
+C_compromise,28,10,1,1.0,1.0,0.04281064811486926,0.0,0.0,0.0,James Van Der Beek,James Van Der Beek,0.35
+A_fair_first,29,9,1,0.0,0.0,0.01278571741848425,0.0,0.0,0.16666666666666663,Nelly,AJ McLean,
+B_exciting_first,29,9,1,1.0,1.0,0.01377613138041306,0.0,0.16666666666666663,0.0,AJ McLean,AJ McLean,
+C_compromise,29,9,1,0.0,0.0,0.018692535830813595,0.0,0.0,0.16666666666666663,Nelly,AJ McLean,0.35
+A_fair_first,29,10,2,0.0,0.5,0.023551743465417996,0.0,0.15000000000000002,0.2,Skai Jackson | Nelly,Johnny Weir | Skai Jackson,
+B_exciting_first,29,10,2,1.0,1.0,0.03776687279973352,0.0,0.30000000000000004,0.09999999999999998,Skai Jackson | Johnny Weir,Johnny Weir | Skai Jackson,
+C_compromise,29,10,2,0.0,0.5,0.03403227720659892,0.0,0.15000000000000002,0.2,Skai Jackson | Nelly,Johnny Weir | Skai Jackson,0.35
+A_fair_first,30,7,1,0.0,0.0,0.0005272538648420921,0.0,0.25,0.0,Iman Shumpert,"Mike ""The Miz"" Mizanin",
+B_exciting_first,30,7,1,0.0,0.0,0.00042794144074779356,0.0,0.25,0.0,Iman Shumpert,"Mike ""The Miz"" Mizanin",
+C_compromise,30,7,1,0.0,0.0,0.0006355591679421194,0.0,0.25,0.0,Iman Shumpert,"Mike ""The Miz"" Mizanin",0.35
+A_fair_first,30,8,2,0.0,0.5,0.012434464967264539,0.0,0.07142857142857145,0.2142857142857143,Jimmie Allen | Iman Shumpert,Jimmie Allen | Olivia Jade,
+B_exciting_first,30,8,2,1.0,1.0,0.021212712770419848,0.0,0.14285714285714285,0.07142857142857145,Jimmie Allen | Olivia Jade,Jimmie Allen | Olivia Jade,
+C_compromise,30,8,2,0.0,0.5,0.01745562464280523,0.0,0.07142857142857145,0.2142857142857143,Jimmie Allen | Iman Shumpert,Jimmie Allen | Olivia Jade,0.35
+A_fair_first,30,10,4,1.0,1.0,,1.0,0.5,0.5,Cody Rigsby | Amanda Kloots | JoJo Siwa | Iman Shumpert,Amanda Kloots | Cody Rigsby | Iman Shumpert | JoJo Siwa,
+B_exciting_first,30,10,4,1.0,1.0,,1.0,0.5,0.5,Cody Rigsby | Amanda Kloots | JoJo Siwa | Iman Shumpert,Amanda Kloots | Cody Rigsby | Iman Shumpert | JoJo Siwa,
+C_compromise,30,10,4,1.0,1.0,,1.0,0.5,0.5,Cody Rigsby | Amanda Kloots | JoJo Siwa | Iman Shumpert,Amanda Kloots | Cody Rigsby | Iman Shumpert | JoJo Siwa,0.35
+A_fair_first,31,6,1,0.0,0.0,0.009319986934098724,0.0,0.0,0.11111111111111116,Vinny Guadagnino,Jessie James Decker,
+B_exciting_first,31,6,1,1.0,1.0,0.0035496800373552087,0.0,0.11111111111111116,0.0,Jessie James Decker,Jessie James Decker,
+C_compromise,31,6,1,0.0,0.0,0.012173734452552765,0.0,0.0,0.11111111111111116,Vinny Guadagnino,Jessie James Decker,0.35
+A_fair_first,31,7,1,0.0,0.0,0.0003653691906702339,0.0,0.0,0.125,Vinny Guadagnino,Jordin Sparks,
+B_exciting_first,31,7,1,1.0,1.0,0.0002174958468450991,0.0,0.125,0.0,Jordin Sparks,Jordin Sparks,
+C_compromise,31,7,1,0.0,0.0,0.001848690629698356,0.0,0.0,0.125,Vinny Guadagnino,Jordin Sparks,0.35
+A_fair_first,31,8,2,1.0,1.0,0.027102156215939865,0.0,0.07142857142857145,0.07142857142857145,Vinny Guadagnino | Heidi D'Amelio,Heidi D'Amelio | Vinny Guadagnino,
+B_exciting_first,31,8,2,1.0,1.0,0.028655198572866053,0.0,0.07142857142857145,0.07142857142857145,Vinny Guadagnino | Heidi D'Amelio,Heidi D'Amelio | Vinny Guadagnino,
+C_compromise,31,8,2,1.0,1.0,0.03231990889563649,0.0,0.07142857142857145,0.07142857142857145,Vinny Guadagnino | Heidi D'Amelio,Heidi D'Amelio | Vinny Guadagnino,0.35
+A_fair_first,31,9,2,1.0,1.0,0.042299716501170564,0.0,0.09999999999999998,0.09999999999999998,Trevor Donovan | Daniel Durant,Daniel Durant | Trevor Donovan,
+B_exciting_first,31,9,2,1.0,1.0,0.04945153577703271,0.0,0.09999999999999998,0.09999999999999998,Daniel Durant | Trevor Donovan,Daniel Durant | Trevor Donovan,
+C_compromise,31,9,2,1.0,1.0,0.05312668763155387,0.0,0.09999999999999998,0.09999999999999998,Trevor Donovan | Daniel Durant,Daniel Durant | Trevor Donovan,0.35
+A_fair_first,31,10,4,1.0,1.0,,1.0,0.5,0.5,Shangela | Wayne Brady | Gabby Windey | Charli D'Amelio,Charli D'Amelio | Gabby Windey | Shangela | Wayne Brady,
+B_exciting_first,31,10,4,1.0,1.0,,1.0,0.5,0.5,Shangela | Gabby Windey | Wayne Brady | Charli D'Amelio,Charli D'Amelio | Gabby Windey | Shangela | Wayne Brady,
+C_compromise,31,10,4,1.0,1.0,,1.0,0.5,0.5,Shangela | Wayne Brady | Gabby Windey | Charli D'Amelio,Charli D'Amelio | Gabby Windey | Shangela | Wayne Brady,0.35
+A_fair_first,32,8,1,0.0,0.0,0.016857732059009325,0.0,0.0,0.16666666666666663,Harry Jowsey,Barry Williams,
+B_exciting_first,32,8,1,1.0,1.0,0.020434817858323323,0.0,0.33333333333333337,0.0,Barry Williams,Barry Williams,
+C_compromise,32,8,1,0.0,0.0,0.03192707638228749,0.0,0.0,0.16666666666666663,Harry Jowsey,Barry Williams,0.35
+A_fair_first,32,9,1,1.0,1.0,0.022290538000305504,0.0,0.0,0.0,Harry Jowsey,Harry Jowsey,
+B_exciting_first,32,9,1,1.0,1.0,0.026741354938629128,0.0,0.0,0.0,Harry Jowsey,Harry Jowsey,
+C_compromise,32,9,1,1.0,1.0,0.02745944132377133,0.0,0.0,0.0,Harry Jowsey,Harry Jowsey,0.35
+A_fair_first,33,5,1,1.0,1.0,0.014600379701613292,0.0,0.1428571428571429,0.0,Phaedra Parks,Phaedra Parks,
+B_exciting_first,33,5,1,1.0,1.0,0.012421870842023106,0.0,0.1428571428571429,0.0,Phaedra Parks,Phaedra Parks,
+C_compromise,33,5,1,1.0,1.0,0.017867364700379272,0.0,0.1428571428571429,0.0,Phaedra Parks,Phaedra Parks,0.35
+A_fair_first,33,7,1,1.0,1.0,0.024686256940219295,0.0,0.0,0.0,Dwight Howard ,Dwight Howard ,
+B_exciting_first,33,7,1,1.0,1.0,0.024746207420366567,0.0,0.0,0.0,Dwight Howard ,Dwight Howard ,
+C_compromise,33,7,1,1.0,1.0,0.030120561130440635,0.0,0.0,0.0,Dwight Howard ,Dwight Howard ,0.35
+A_fair_first,33,9,5,1.0,1.0,,1.0,0.5,0.5,Danny Amendola | Ilona Maher | Joey Graziadei | Stephen Nedoroscik | Chandler Kinney,Chandler Kinney | Danny Amendola | Ilona Maher | Joey Graziadei | Stephen Nedoroscik,
+B_exciting_first,33,9,5,1.0,1.0,,1.0,0.5,0.5,Danny Amendola | Ilona Maher | Joey Graziadei | Stephen Nedoroscik | Chandler Kinney,Chandler Kinney | Danny Amendola | Ilona Maher | Joey Graziadei | Stephen Nedoroscik,
+C_compromise,33,9,5,1.0,1.0,,1.0,0.5,0.5,Danny Amendola | Ilona Maher | Joey Graziadei | Stephen Nedoroscik | Chandler Kinney,Chandler Kinney | Danny Amendola | Ilona Maher | Joey Graziadei | Stephen Nedoroscik,0.35
+A_fair_first,34,8,1,1.0,1.0,0.005583221620252876,0.0,0.1428571428571429,0.0,Danielle Fishel,Danielle Fishel,
+B_exciting_first,34,8,1,1.0,1.0,0.004804312916482034,0.0,0.1428571428571429,0.0,Danielle Fishel,Danielle Fishel,
+C_compromise,34,8,1,1.0,1.0,0.00637702363892631,0.0,0.1428571428571429,0.0,Danielle Fishel,Danielle Fishel,0.35
+A_fair_first,34,9,1,1.0,1.0,0.021532265308953913,0.0,0.0,0.0,Andy Richter,Andy Richter,
+B_exciting_first,34,9,1,1.0,1.0,0.023777613245122828,0.0,0.0,0.0,Andy Richter,Andy Richter,
+C_compromise,34,9,1,1.0,1.0,0.019667835110593807,0.0,0.0,0.0,Andy Richter,Andy Richter,0.35

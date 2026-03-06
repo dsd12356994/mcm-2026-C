@@ -1,0 +1,843 @@
+﻿season,method,celebrity_name,final_rank_baseline,final_rank_judgesave,delta_final_rank,judge_leaning_index
+1,percent_merge,John O'Hurley,1,1,0,1.4
+1,percent_merge,Kelly Monaco,2,2,0,-1.6
+1,percent_merge,Joey McIntyre,3,4,1,-1.4
+1,percent_merge,Rachel Hunter,4,3,-1,1.75
+1,percent_merge,Evander Holyfield,5,6,1,-1.0
+1,percent_merge,Trista Sutter,6,5,-1,2.0
+1,rank_merge,John O'Hurley,1,1,0,1.4
+1,rank_merge,Kelly Monaco,2,2,0,-1.8
+1,rank_merge,Rachel Hunter,3,3,0,1.4
+1,rank_merge,Joey McIntyre,4,4,0,-1.75
+1,rank_merge,Trista Sutter,5,5,0,1.6666666666666667
+1,rank_merge,Evander Holyfield,6,6,0,-1.5
+2,percent_merge,Drew Lachey,1,1,0,-0.2857142857142857
+2,percent_merge,Jerry Rice,2,2,0,-1.7142857142857142
+2,percent_merge,Stacy Keibler,3,3,0,1.4285714285714286
+2,percent_merge,Lisa Rinna,4,4,0,-0.42857142857142855
+2,percent_merge,Giselle Fernandez,5,6,1,1.5
+2,percent_merge,George Hamilton,6,7,1,0.4
+2,percent_merge,Master P,7,8,1,-5.25
+2,percent_merge,Tia Carrere,8,5,-3,3.6666666666666665
+2,percent_merge,Tatum O'Neal,9,9,0,2.5
+2,percent_merge,Kenny Mayne,10,10,0,1.0
+2,rank_merge,Drew Lachey,1,4,3,-0.2857142857142857
+2,rank_merge,Jerry Rice,2,5,3,-1.7142857142857142
+2,rank_merge,Stacy Keibler,3,2,-1,1.4285714285714286
+2,rank_merge,Lisa Rinna,4,1,-3,-0.42857142857142855
+2,rank_merge,Giselle Fernandez,5,7,2,1.3333333333333333
+2,rank_merge,Tia Carrere,6,6,0,3.2
+2,rank_merge,Master P,7,8,1,-5.25
+2,rank_merge,George Hamilton,8,9,1,-0.6666666666666666
+2,rank_merge,Tatum O'Neal,9,3,-6,2.5
+2,rank_merge,Kenny Mayne,10,10,0,1.0
+3,percent_merge,Mario Lopez,1,1,0,0.2222222222222222
+3,percent_merge,Shanna Moakler,2,2,0,0.7777777777777778
+3,percent_merge,Emmitt Smith,3,3,0,-0.8888888888888888
+3,percent_merge,Joey Lawrence,4,4,0,-0.375
+3,percent_merge,Monique Coleman,5,5,0,-0.7142857142857143
+3,percent_merge,Willa Ford,6,6,0,1.4
+3,percent_merge,Vivica A. Fox,7,7,0,1.6
+3,percent_merge,Harry Hamlin,8,8,0,0.0
+3,percent_merge,Jerry Springer,9,9,0,-1.3333333333333333
+3,percent_merge,Sara Evans,10,10,0,-2.0
+3,percent_merge,Tucker Carlson,11,11,0,0.0
+3,rank_merge,Mario Lopez,1,1,0,0.1111111111111111
+3,rank_merge,Sara Evans,2,10,8,-0.4444444444444444
+3,rank_merge,Emmitt Smith,3,4,1,-1.1111111111111112
+3,rank_merge,Willa Ford,4,3,-1,1.5
+3,rank_merge,Joey Lawrence,5,5,0,-0.8571428571428571
+3,rank_merge,Monique Coleman,6,6,0,-1.0
+3,rank_merge,Vivica A. Fox,7,7,0,1.6
+3,rank_merge,Jerry Springer,8,8,0,-1.0
+3,rank_merge,Shanna Moakler,9,2,-7,2.6666666666666665
+3,rank_merge,Harry Hamlin,10,9,-1,0.0
+3,rank_merge,Tucker Carlson,11,11,0,0.0
+4,percent_merge,Apolo Anton Ohno,1,1,0,0.3333333333333333
+4,percent_merge,Joey Fatone,2,2,0,0.2222222222222222
+4,percent_merge,Laila Ali,3,3,0,0.2222222222222222
+4,percent_merge,Paulina Porizkova,4,5,1,-0.1111111111111111
+4,percent_merge,Shandi Finnessey,5,6,1,0.875
+4,percent_merge,Ian Ziering,6,4,-2,0.5714285714285714
+4,percent_merge,Heather Mills,7,7,0,-0.3333333333333333
+4,percent_merge,Leeza Gibbons,8,8,0,0.6
+4,percent_merge,John Ratzenberger,9,9,0,-2.25
+4,percent_merge,Billy Ray Cyrus,10,10,0,-0.3333333333333333
+4,percent_merge,Clyde Drexler,11,11,0,-4.0
+4,rank_merge,Apolo Anton Ohno,1,1,0,0.3333333333333333
+4,rank_merge,Joey Fatone,2,2,0,0.2222222222222222
+4,rank_merge,Paulina Porizkova,3,3,0,-0.1111111111111111
+4,rank_merge,Laila Ali,4,4,0,0.2222222222222222
+4,rank_merge,Shandi Finnessey,5,6,1,0.875
+4,rank_merge,Ian Ziering,6,5,-1,0.5714285714285714
+4,rank_merge,Heather Mills,7,7,0,-0.5
+4,rank_merge,Clyde Drexler,8,11,3,-2.0
+4,rank_merge,John Ratzenberger,9,9,0,-1.75
+4,rank_merge,Billy Ray Cyrus,10,10,0,0.3333333333333333
+4,rank_merge,Leeza Gibbons,11,8,-3,1.0
+5,percent_merge,Albert Reed,1,1,0,0.5555555555555556
+5,percent_merge,Helio Castroneves,2,4,2,-0.1111111111111111
+5,percent_merge,Mel B,3,3,0,0.0
+5,percent_merge,Jennie Garth,4,2,-2,0.3333333333333333
+5,percent_merge,Cameron Mathison,5,5,0,0.375
+5,percent_merge,Jane Seymour,6,7,1,-0.8571428571428571
+5,percent_merge,Sabrina Bryan,7,6,-1,1.1666666666666667
+5,percent_merge,Marie Osmond,8,8,0,-0.2
+5,percent_merge,Mark Cuban,9,10,1,-1.25
+5,percent_merge,Floyd Mayweather Jr. ,10,9,-1,0.0
+5,percent_merge,Wayne Newton,11,12,1,-2.5
+5,percent_merge,Josie Maran,12,11,-1,0.0
+5,rank_merge,Helio Castroneves,1,4,3,-0.2222222222222222
+5,rank_merge,Jennie Garth,2,2,0,0.6666666666666666
+5,rank_merge,Mel B,3,3,0,-0.2222222222222222
+5,rank_merge,Marie Osmond,4,8,4,-1.2222222222222223
+5,rank_merge,Cameron Mathison,5,5,0,0.75
+5,rank_merge,Jane Seymour,6,7,1,-0.5714285714285714
+5,rank_merge,Sabrina Bryan,7,6,-1,1.1666666666666667
+5,rank_merge,Mark Cuban,8,9,1,-0.8
+5,rank_merge,Albert Reed,9,1,-8,2.5
+5,rank_merge,Wayne Newton,10,12,2,-2.0
+5,rank_merge,Floyd Mayweather Jr. ,11,10,-1,0.0
+5,rank_merge,Josie Maran,12,11,-1,0.0
+6,percent_merge,Cristian de la Fuente,1,4,3,-0.6666666666666666
+6,percent_merge,Kristi Yamaguchi,2,2,0,0.0
+6,percent_merge,Marissa Jaret Winokur,3,3,0,-0.4444444444444444
+6,percent_merge,Jason Taylor,4,1,-3,0.6666666666666666
+6,percent_merge,Mario,5,5,0,0.125
+6,percent_merge,Shannon Elizabeth,6,6,0,-0.14285714285714285
+6,percent_merge,Priscilla Presley,7,7,0,0.5
+6,percent_merge,Marlee Matlin,8,8,0,0.2
+6,percent_merge,Steve Guttenberg,9,9,0,0.0
+6,percent_merge,Adam Carolla,10,10,0,-0.6666666666666666
+6,percent_merge,Penn Jillette,11,11,0,2.0
+6,percent_merge,Monica Seles,12,12,0,-1.0
+6,rank_merge,Cristian de la Fuente,1,4,3,-0.6666666666666666
+6,rank_merge,Kristi Yamaguchi,2,2,0,0.0
+6,rank_merge,Marissa Jaret Winokur,3,3,0,-0.4444444444444444
+6,rank_merge,Jason Taylor,4,1,-3,0.6666666666666666
+6,rank_merge,Mario,5,5,0,0.125
+6,rank_merge,Shannon Elizabeth,6,6,0,-0.14285714285714285
+6,rank_merge,Priscilla Presley,7,7,0,0.5
+6,rank_merge,Marlee Matlin,8,8,0,0.2
+6,rank_merge,Steve Guttenberg,9,9,0,0.0
+6,rank_merge,Adam Carolla,10,10,0,-0.6666666666666666
+6,rank_merge,Penn Jillette,11,11,0,2.0
+6,rank_merge,Monica Seles,12,12,0,-1.0
+7,percent_merge,Brooke Burke,1,1,0,0.4444444444444444
+7,percent_merge,Lance Bass,2,2,0,0.7777777777777778
+7,percent_merge,Misty May-Treanor,3,3,0,0.4444444444444444
+7,percent_merge,Warren Sapp,4,5,1,0.2222222222222222
+7,percent_merge,Maurice Greene,5,6,1,0.0
+7,percent_merge,Cody Linley,6,7,1,-0.42857142857142855
+7,percent_merge,Susan Lucci,7,4,-3,-0.6666666666666666
+7,percent_merge,Toni Braxton,8,8,0,-0.2
+7,percent_merge,Rocco DiSpirito,9,9,0,-1.5
+7,percent_merge,Cloris Leachman,10,10,0,-3.5
+7,percent_merge,Kim Kardashian,11,11,0,0.5
+7,percent_merge,Ted McGinley,12,12,0,3.0
+7,percent_merge,Jeffrey Ross,13,13,0,0.0
+7,rank_merge,Brooke Burke,1,1,0,0.4444444444444444
+7,rank_merge,Lance Bass,2,2,0,0.7777777777777778
+7,rank_merge,Misty May-Treanor,3,3,0,0.2222222222222222
+7,rank_merge,Warren Sapp,4,5,1,0.1111111111111111
+7,rank_merge,Susan Lucci,5,4,-1,0.0
+7,rank_merge,Maurice Greene,6,6,0,-0.5714285714285714
+7,rank_merge,Cody Linley,7,7,0,-0.3333333333333333
+7,rank_merge,Toni Braxton,8,8,0,-0.2
+7,rank_merge,Cloris Leachman,9,9,0,-2.0
+7,rank_merge,Rocco DiSpirito,10,10,0,-1.5
+7,rank_merge,Kim Kardashian,11,11,0,0.5
+7,rank_merge,Ted McGinley,12,12,0,3.0
+7,rank_merge,Jeffrey Ross,13,13,0,0.0
+8,percent_merge,Belinda Carlisle,1,1,0,0.5
+8,percent_merge,Denise Richards,2,2,0,0.8
+8,percent_merge,Shawn Johnson,3,5,2,0.2
+8,percent_merge,Gilles Marini,4,4,0,0.1
+8,percent_merge,Melissa Rycroft,5,6,1,-0.6666666666666666
+8,percent_merge,Lil' Kim,6,3,-3,0.5
+8,percent_merge,David Alan Grier,7,7,0,0.2857142857142857
+8,percent_merge,Chuck Wicks,8,8,0,-0.16666666666666666
+8,percent_merge,Ty Murray,9,9,0,-0.2
+8,percent_merge,Lawrence Taylor,10,10,0,-0.75
+8,percent_merge,Holly Madison,11,11,0,-0.5
+8,percent_merge,Steve-O,12,12,0,-3.0
+8,percent_merge,Steve Wozniak,13,13,0,0.0
+8,rank_merge,David Alan Grier,1,2,1,1.3
+8,rank_merge,Gilles Marini,2,5,3,-0.4
+8,rank_merge,Shawn Johnson,3,6,3,-0.4
+8,rank_merge,Lil' Kim,4,4,0,0.7
+8,rank_merge,Melissa Rycroft,5,7,2,-0.8888888888888888
+8,rank_merge,Lawrence Taylor,6,10,4,-1.0
+8,rank_merge,Chuck Wicks,7,8,1,0.14285714285714285
+8,rank_merge,Ty Murray,8,9,1,-0.3333333333333333
+8,rank_merge,Denise Richards,9,3,-6,2.0
+8,rank_merge,Steve-O,10,11,1,-2.5
+8,rank_merge,Holly Madison,11,12,1,-0.25
+8,rank_merge,Belinda Carlisle,12,1,-11,2.0
+8,rank_merge,Steve Wozniak,13,13,0,0.0
+9,percent_merge,Debi Mazar,1,1,0,0.0
+9,percent_merge,Kathy Ireland,2,2,0,0.5555555555555556
+9,percent_merge,Melissa Joan Hart,3,3,0,2.0
+9,percent_merge,Mya,4,4,0,-0.7777777777777778
+9,percent_merge,Joanna Krupa,5,5,0,0.375
+9,percent_merge,Donny Osmond,6,6,0,-0.42857142857142855
+9,percent_merge,Mark Dacascos,7,7,0,0.2857142857142857
+9,percent_merge,Aaron Carter,8,8,0,-0.8333333333333334
+9,percent_merge,Natalie Coughlin,9,9,0,-0.5
+9,percent_merge,Kelly Osbourne,10,10,0,0.2
+9,percent_merge,Louie Vito,11,11,0,-0.5
+9,percent_merge,Chuck Liddell,12,12,0,-0.6666666666666666
+9,percent_merge,Michael Irvin,13,13,0,-3.6666666666666665
+9,percent_merge,Tom DeLay,14,14,0,-2.0
+9,percent_merge,Macy Gray,15,15,0,3.5
+9,percent_merge,Ashley Hamiliton,16,16,0,4.5
+9,rank_merge,Debi Mazar,1,1,0,0.0
+9,rank_merge,Joanna Krupa,2,4,2,0.2222222222222222
+9,rank_merge,Mya,3,3,0,-0.8888888888888888
+9,rank_merge,Mark Dacascos,4,5,1,0.6666666666666666
+9,rank_merge,Melissa Joan Hart,5,2,-3,2.5
+9,rank_merge,Donny Osmond,6,6,0,-0.5714285714285714
+9,rank_merge,Aaron Carter,7,7,0,-0.7142857142857143
+9,rank_merge,Kelly Osbourne,8,8,0,-0.5
+9,rank_merge,Natalie Coughlin,9,9,0,-0.3333333333333333
+9,rank_merge,Michael Irvin,10,11,1,-2.6
+9,rank_merge,Louie Vito,11,10,-1,-0.25
+9,rank_merge,Chuck Liddell,12,14,2,-1.0
+9,rank_merge,Macy Gray,13,12,-1,2.3333333333333335
+9,rank_merge,Ashley Hamiliton,14,13,-1,3.5
+9,rank_merge,Kathy Ireland,15,15,0,0.0
+9,rank_merge,Tom DeLay,16,16,0,-3.0
+10,percent_merge,Erin Andrews,1,5,4,-0.1111111111111111
+10,percent_merge,Nicole Scherzinger,2,1,-1,0.3333333333333333
+10,percent_merge,Shannen Doherty,3,3,0,1.0
+10,percent_merge,Evan Lysacek,4,4,0,-0.2222222222222222
+10,percent_merge,Pamela Anderson,5,2,-3,1.0
+10,percent_merge,Jake Pavelka,6,6,0,-0.42857142857142855
+10,percent_merge,Chad Ochocinco,7,7,0,-0.8333333333333334
+10,percent_merge,Niecy Nash,8,8,0,0.0
+10,percent_merge,Aiden Turner,9,9,0,-0.75
+10,percent_merge,Kate Gosselin,10,10,0,-1.3333333333333333
+10,percent_merge,Buzz Aldrin,11,11,0,-1.0
+10,rank_merge,Evan Lysacek,1,4,3,-0.2222222222222222
+10,rank_merge,Nicole Scherzinger,2,1,-1,0.3333333333333333
+10,rank_merge,Shannen Doherty,3,3,0,1.0
+10,rank_merge,Pamela Anderson,4,2,-2,1.0
+10,rank_merge,Erin Andrews,5,5,0,-0.25
+10,rank_merge,Jake Pavelka,6,6,0,-0.42857142857142855
+10,rank_merge,Chad Ochocinco,7,7,0,-0.8333333333333334
+10,rank_merge,Niecy Nash,8,8,0,0.0
+10,rank_merge,Aiden Turner,9,9,0,-0.75
+10,rank_merge,Kate Gosselin,10,10,0,-1.3333333333333333
+10,rank_merge,Buzz Aldrin,11,11,0,-1.0
+11,percent_merge,Brandy,1,1,0,0.2222222222222222
+11,percent_merge,Jennifer Grey,2,4,2,-1.0
+11,percent_merge,Margaret Cho,3,10,7,0.0
+11,percent_merge,Rick Fox,4,3,-1,1.1111111111111112
+11,percent_merge,Kyle Massey,5,6,1,-0.5
+11,percent_merge,Audrina Patridge,6,5,-1,0.7142857142857143
+11,percent_merge,Kurt Warner,7,7,0,-0.8333333333333334
+11,percent_merge,Bristol Palin,8,9,1,-0.2
+11,percent_merge,Florence Henderson,9,8,-1,0.25
+11,percent_merge,The Situation,10,11,1,-1.0
+11,percent_merge,David Hasselhoff,11,2,-9,2.5
+11,percent_merge,Michael Bolton,12,12,0,-1.0
+11,rank_merge,Brandy,1,1,0,0.2222222222222222
+11,rank_merge,Jennifer Grey,2,5,3,-0.8888888888888888
+11,rank_merge,Margaret Cho,3,10,7,-0.1111111111111111
+11,rank_merge,Rick Fox,4,3,-1,1.2222222222222223
+11,rank_merge,Kyle Massey,5,6,1,-0.375
+11,rank_merge,Kurt Warner,6,7,1,-0.8571428571428571
+11,rank_merge,Audrina Patridge,7,4,-3,0.5
+11,rank_merge,Bristol Palin,8,8,0,-0.2
+11,rank_merge,Florence Henderson,9,9,0,0.25
+11,rank_merge,David Hasselhoff,10,2,-8,2.0
+11,rank_merge,The Situation,11,11,0,-1.5
+11,rank_merge,Michael Bolton,12,12,0,-1.0
+12,percent_merge,Chelsea Kane,1,1,0,0.2222222222222222
+12,percent_merge,Hines Ward,2,4,2,-0.2222222222222222
+12,percent_merge,Petra Nemcova,3,3,0,0.6666666666666666
+12,percent_merge,Romeo,4,5,1,0.5555555555555556
+12,percent_merge,Kirstie Alley,5,6,1,-0.375
+12,percent_merge,Chris Jericho,6,8,2,-0.2857142857142857
+12,percent_merge,Ralph Macchio,7,7,0,-0.8333333333333334
+12,percent_merge,Kendra Wilkinson,8,2,-6,-0.2
+12,percent_merge,Sugar Ray Leonard,9,9,0,0.0
+12,percent_merge,Wendy Williams,10,11,1,-0.6666666666666666
+12,percent_merge,Mike Catherwood,11,10,-1,1.0
+12,rank_merge,Chelsea Kane,1,1,0,0.2222222222222222
+12,rank_merge,Hines Ward,2,4,2,-0.1111111111111111
+12,rank_merge,Petra Nemcova,3,3,0,0.6666666666666666
+12,rank_merge,Kirstie Alley,4,6,2,-0.3333333333333333
+12,rank_merge,Romeo,5,5,0,0.5
+12,rank_merge,Chris Jericho,6,8,2,-0.2857142857142857
+12,rank_merge,Ralph Macchio,7,7,0,-0.8333333333333334
+12,rank_merge,Kendra Wilkinson,8,2,-6,-0.2
+12,rank_merge,Sugar Ray Leonard,9,9,0,0.0
+12,rank_merge,Wendy Williams,10,11,1,-0.6666666666666666
+12,rank_merge,Mike Catherwood,11,10,-1,1.0
+13,percent_merge,J.R. Martinez,1,4,3,-0.1111111111111111
+13,percent_merge,Ricki Lake,2,2,0,0.0
+13,percent_merge,Rob Kardashian,3,3,0,0.5555555555555556
+13,percent_merge,Kristin Cavallari,4,5,1,2.111111111111111
+13,percent_merge,David Arquette,5,8,3,-0.5
+13,percent_merge,Hope Solo,6,6,0,-1.2857142857142858
+13,percent_merge,Chynna Phillips,7,7,0,1.0
+13,percent_merge,Nancy Grace,8,9,1,0.0
+13,percent_merge,Carson Kressley,9,10,1,-1.0
+13,percent_merge,Chaz Bono,10,11,1,-4.333333333333333
+13,percent_merge,Elisabetta Canalis,11,1,-10,1.0
+13,percent_merge,Metta World Peace (Ron),12,12,0,-1.0
+13,rank_merge,J.R. Martinez,1,1,0,-0.1111111111111111
+13,rank_merge,Ricki Lake,2,2,0,0.0
+13,rank_merge,Rob Kardashian,3,3,0,0.5555555555555556
+13,rank_merge,Kristin Cavallari,4,5,1,2.0
+13,rank_merge,David Arquette,5,4,-1,-0.5
+13,rank_merge,Hope Solo,6,6,0,-1.2857142857142858
+13,rank_merge,Chynna Phillips,7,7,0,1.0
+13,rank_merge,Nancy Grace,8,8,0,-0.2
+13,rank_merge,Chaz Bono,9,10,1,-3.0
+13,rank_merge,Carson Kressley,10,9,-1,-0.6666666666666666
+13,rank_merge,Metta World Peace (Ron),11,12,1,-0.5
+13,rank_merge,Elisabetta Canalis,12,11,-1,1.0
+14,percent_merge,Donald Driver,1,1,0,0.1111111111111111
+14,percent_merge,Katherine Jenkins,2,4,2,0.1111111111111111
+14,percent_merge,William Levy,3,3,0,0.7777777777777778
+14,percent_merge,Jack Wagner,4,2,-2,0.1111111111111111
+14,percent_merge,Maria Menounos,5,5,0,0.5
+14,percent_merge,Jaleel White,6,6,0,-0.125
+14,percent_merge,Sherri Sheperd,7,8,1,-0.5714285714285714
+14,percent_merge,Roshon Fegan,8,7,-1,-0.3333333333333333
+14,percent_merge,Gladys Knight,9,9,0,-1.0
+14,percent_merge,Melissa Gilbert,10,10,0,-0.5
+14,percent_merge,Gavin DeGraw,11,11,0,0.0
+14,percent_merge,Martina Navratilova,12,12,0,0.0
+14,rank_merge,Donald Driver,1,1,0,0.1111111111111111
+14,rank_merge,Katherine Jenkins,2,4,2,0.1111111111111111
+14,rank_merge,William Levy,3,3,0,0.7777777777777778
+14,rank_merge,Maria Menounos,4,2,-2,0.5555555555555556
+14,rank_merge,Jack Wagner,5,5,0,0.0
+14,rank_merge,Jaleel White,6,6,0,-0.125
+14,rank_merge,Sherri Sheperd,7,8,1,-0.5714285714285714
+14,rank_merge,Roshon Fegan,8,7,-1,-0.3333333333333333
+14,rank_merge,Gladys Knight,9,9,0,-1.0
+14,rank_merge,Melissa Gilbert,10,10,0,-0.5
+14,rank_merge,Gavin DeGraw,11,11,0,0.0
+14,rank_merge,Martina Navratilova,12,12,0,0.0
+15,percent_merge,Kelly Monaco,1,1,0,-0.8888888888888888
+15,percent_merge,Melissa Rycroft,2,2,0,1.4444444444444444
+15,percent_merge,Shawn Johnson,3,3,0,0.5555555555555556
+15,percent_merge,Helio Castroneves,4,4,0,0.4444444444444444
+15,percent_merge,Apolo Anton Ohno,5,5,0,0.0
+15,percent_merge,Sabrina Bryan,6,6,0,0.625
+15,percent_merge,Emmitt Smith,7,8,1,-2.375
+15,percent_merge,Gilles Marini,8,7,-1,2.0
+15,percent_merge,Drew Lachey,9,9,0,-0.25
+15,percent_merge,Kirstie Alley,10,10,0,-4.666666666666667
+15,percent_merge,Joey Fatone,11,11,0,1.6666666666666667
+15,percent_merge,Bristol Palin,12,13,1,-1.5
+15,percent_merge,Pamela Anderson,13,12,-1,1.0
+15,rank_merge,Kelly Monaco,1,1,0,-0.8888888888888888
+15,rank_merge,Melissa Rycroft,2,2,0,1.4444444444444444
+15,rank_merge,Shawn Johnson,3,3,0,0.5555555555555556
+15,rank_merge,Helio Castroneves,4,4,0,0.4444444444444444
+15,rank_merge,Sabrina Bryan,5,8,3,0.5555555555555556
+15,rank_merge,Apolo Anton Ohno,6,5,-1,0.0
+15,rank_merge,Emmitt Smith,7,6,-1,-2.375
+15,rank_merge,Gilles Marini,8,7,-1,2.0
+15,rank_merge,Kirstie Alley,9,9,0,-3.5
+15,rank_merge,Drew Lachey,10,10,0,-0.3333333333333333
+15,rank_merge,Joey Fatone,11,11,0,1.6666666666666667
+15,rank_merge,Bristol Palin,12,13,1,-1.5
+15,rank_merge,Pamela Anderson,13,12,-1,1.0
+16,percent_merge,Alexandra Raisman,1,1,0,0.2222222222222222
+16,percent_merge,Dorothy Hamill,2,2,0,-0.1111111111111111
+16,percent_merge,Kellie Pickler,3,3,0,-0.2222222222222222
+16,percent_merge,Lisa Vanderpump,4,4,0,0.4444444444444444
+16,percent_merge,Zendaya,5,5,0,-0.1111111111111111
+16,percent_merge,Jacoby Jones,6,6,0,0.125
+16,percent_merge,Ingo Rademacher,7,7,0,0.0
+16,percent_merge,Sean Lowe,8,8,0,0.16666666666666666
+16,percent_merge,Victor Ortiz,9,9,0,-0.6
+16,percent_merge,Andy Dick,10,10,0,-0.25
+16,percent_merge,Wynonna Judd,11,11,0,0.0
+16,percent_merge,D. L. Hughley,12,12,0,0.0
+16,rank_merge,Alexandra Raisman,1,1,0,0.2222222222222222
+16,rank_merge,Dorothy Hamill,2,2,0,-0.1111111111111111
+16,rank_merge,Kellie Pickler,3,3,0,-0.2222222222222222
+16,rank_merge,Lisa Vanderpump,4,4,0,0.4444444444444444
+16,rank_merge,Zendaya,5,5,0,-0.1111111111111111
+16,rank_merge,Jacoby Jones,6,6,0,0.125
+16,rank_merge,Victor Ortiz,7,9,2,-0.5714285714285714
+16,rank_merge,Ingo Rademacher,8,7,-1,0.16666666666666666
+16,rank_merge,Sean Lowe,9,8,-1,0.2
+16,rank_merge,Andy Dick,10,10,0,-0.25
+16,rank_merge,Wynonna Judd,11,11,0,0.0
+16,rank_merge,D. L. Hughley,12,12,0,0.0
+17,percent_merge,Amber Riley,1,1,0,0.0
+17,percent_merge,Corbin Bleu,2,2,0,0.4
+17,percent_merge,Jack Osbourne,3,3,0,-0.5
+17,percent_merge,"Nicole ""Snooki"" Polizzi",4,4,0,1.1
+17,percent_merge,Leah Remini,5,6,1,-2.4
+17,percent_merge,Brant Daugherty,6,5,-1,0.1111111111111111
+17,percent_merge,Christina Milian,7,7,0,1.875
+17,percent_merge,Elizabeth Berkley Lauren,8,8,0,-0.42857142857142855
+17,percent_merge,Bill Engvall,9,9,0,0.2
+17,percent_merge,Valerie Harper,10,11,1,-0.25
+17,percent_merge,Keyshawn Johnson,11,10,-1,0.3333333333333333
+17,percent_merge,Bill Nye,12,12,0,0.0
+17,rank_merge,Amber Riley,1,1,0,0.0
+17,rank_merge,Corbin Bleu,2,3,1,0.4
+17,rank_merge,Jack Osbourne,3,5,2,-0.6
+17,rank_merge,"Nicole ""Snooki"" Polizzi",4,4,0,1.1
+17,rank_merge,Brant Daugherty,5,2,-3,0.2
+17,rank_merge,Leah Remini,6,6,0,-2.6666666666666665
+17,rank_merge,Christina Milian,7,7,0,1.875
+17,rank_merge,Elizabeth Berkley Lauren,8,8,0,-0.42857142857142855
+17,rank_merge,Bill Engvall,9,9,0,0.2
+17,rank_merge,Valerie Harper,10,11,1,-0.25
+17,rank_merge,Keyshawn Johnson,11,10,-1,0.3333333333333333
+17,rank_merge,Bill Nye,12,12,0,0.0
+18,percent_merge,Amy Purdy,1,1,0,0.4444444444444444
+18,percent_merge,Cody Simpson,2,2,0,1.5555555555555556
+18,percent_merge,James Maslow,3,3,0,-1.2222222222222223
+18,percent_merge,Meryl Davis,4,4,0,0.2222222222222222
+18,percent_merge,Charlie White,5,5,0,0.5555555555555556
+18,percent_merge,Candace Cameron Bure,6,8,2,-1.5
+18,percent_merge,Danica McKellar,7,6,-1,0.42857142857142855
+18,percent_merge,NeNe Leakes,8,7,-1,-0.3333333333333333
+18,percent_merge,Drew Carey,9,9,0,-0.6
+18,percent_merge,Sean Avery,10,10,0,0.5
+18,percent_merge,Diana Nyad,11,11,0,0.5
+18,percent_merge,Billy Dee Williams,12,12,0,-2.0
+18,rank_merge,Amy Purdy,1,1,0,0.4444444444444444
+18,rank_merge,Candace Cameron Bure,2,5,3,-1.5555555555555556
+18,rank_merge,James Maslow,3,3,0,-0.7777777777777778
+18,rank_merge,Meryl Davis,4,4,0,0.3333333333333333
+18,rank_merge,Charlie White,5,6,1,1.0
+18,rank_merge,Drew Carey,6,9,3,-0.625
+18,rank_merge,Danica McKellar,7,7,0,0.7142857142857143
+18,rank_merge,Cody Simpson,8,2,-6,1.0
+18,rank_merge,NeNe Leakes,9,8,-1,-0.2
+18,rank_merge,Billy Dee Williams,10,12,2,-1.5
+18,rank_merge,Sean Avery,11,10,-1,1.0
+18,rank_merge,Diana Nyad,12,11,-1,1.0
+19,percent_merge,Alfonso Ribeiro,1,1,0,0.4
+19,percent_merge,Bethany Mota,2,2,0,0.3
+19,percent_merge,Janel Parrish,3,3,0,0.5
+19,percent_merge,Tavis Smiley,4,4,0,0.5
+19,percent_merge,Sadie Robertson,5,5,0,0.3
+19,percent_merge,Randy Couture,6,6,0,-0.2222222222222222
+19,percent_merge,Lea Thompson,7,7,0,0.0
+19,percent_merge,Jonathan Bennett,8,9,1,-0.42857142857142855
+19,percent_merge,Tommy Chong,9,10,1,-0.5
+19,percent_merge,Antonio Sabato Jr.,10,8,-2,-1.0
+19,percent_merge,Michael Waltrip,11,11,0,-2.0
+19,percent_merge,Betsey Johnson,12,13,1,-1.5
+19,percent_merge,Lolo Jones,13,12,-1,1.0
+19,rank_merge,Alfonso Ribeiro,1,1,0,0.4
+19,rank_merge,Bethany Mota,2,2,0,0.3
+19,rank_merge,Janel Parrish,3,3,0,0.5
+19,rank_merge,Tavis Smiley,4,4,0,0.5
+19,rank_merge,Sadie Robertson,5,5,0,0.3
+19,rank_merge,Randy Couture,6,6,0,-0.2222222222222222
+19,rank_merge,Tommy Chong,7,10,3,-0.5
+19,rank_merge,Lea Thompson,8,7,-1,0.14285714285714285
+19,rank_merge,Jonathan Bennett,9,9,0,-0.5
+19,rank_merge,Antonio Sabato Jr.,10,8,-2,-1.0
+19,rank_merge,Michael Waltrip,11,11,0,-2.0
+19,rank_merge,Betsey Johnson,12,13,1,-1.5
+19,rank_merge,Lolo Jones,13,12,-1,1.0
+20,percent_merge,Michael Sam,1,1,0,1.4444444444444444
+20,percent_merge,Riker Lynch,2,3,1,-0.7777777777777778
+20,percent_merge,Rumer Willis,3,4,1,-0.5555555555555556
+20,percent_merge,Nastia Liukin,4,5,1,0.7777777777777778
+20,percent_merge,Patti LaBelle,5,11,6,-1.25
+20,percent_merge,Willow Shields,6,6,0,1.5
+20,percent_merge,Noah Galloway,7,8,1,-0.7142857142857143
+20,percent_merge,Suzanne Somers,8,7,-1,0.3333333333333333
+20,percent_merge,Robert Herjavec,9,9,0,-0.6
+20,percent_merge,Chris Soules,10,10,0,-3.75
+20,percent_merge,Redfoo,11,2,-9,4.333333333333333
+20,percent_merge,Charlotte McKinney,12,12,0,-1.0
+20,rank_merge,Nastia Liukin,1,1,0,0.6666666666666666
+20,rank_merge,Riker Lynch,2,3,1,-0.6666666666666666
+20,rank_merge,Willow Shields,3,5,2,1.5555555555555556
+20,rank_merge,Rumer Willis,4,4,0,-0.4444444444444444
+20,rank_merge,Noah Galloway,5,7,2,-0.75
+20,rank_merge,Patti LaBelle,6,10,4,-1.125
+20,rank_merge,Suzanne Somers,7,6,-1,0.2857142857142857
+20,rank_merge,Robert Herjavec,8,8,0,-0.5
+20,rank_merge,Chris Soules,9,9,0,-3.0
+20,rank_merge,Michael Sam,10,11,1,2.5
+20,rank_merge,Redfoo,11,2,-9,4.333333333333333
+20,rank_merge,Charlotte McKinney,12,12,0,-1.0
+21,percent_merge,Bindi Irwin,1,1,0,0.3
+21,percent_merge,Carlos PenaVega,2,2,0,0.4
+21,percent_merge,Nick Carter,3,3,0,0.2
+21,percent_merge,Victor Espinoza,4,4,0,0.6
+21,percent_merge,Alek Skarlatos,5,5,0,-0.8888888888888888
+21,percent_merge,Andy Grammer,6,7,1,0.1111111111111111
+21,percent_merge,Hayes Grier,7,6,-1,0.25
+21,percent_merge,Tamar Braxton,8,8,0,-0.14285714285714285
+21,percent_merge,Alexa PenaVega,9,9,0,-0.5
+21,percent_merge,Gary Busey,10,10,0,-1.5
+21,percent_merge,Paula Deen,11,11,0,0.0
+21,percent_merge,Kim Zolciak-Biermann,12,12,0,1.0
+21,percent_merge,Chaka Khan,13,13,0,-1.0
+21,rank_merge,Bindi Irwin,1,1,0,0.3
+21,rank_merge,Carlos PenaVega,2,2,0,0.3
+21,rank_merge,Gary Busey,3,3,0,-0.4
+21,rank_merge,Nick Carter,4,4,0,0.2
+21,rank_merge,Alek Skarlatos,5,7,2,-0.7777777777777778
+21,rank_merge,Andy Grammer,6,9,3,0.1111111111111111
+21,rank_merge,Hayes Grier,7,5,-2,0.25
+21,rank_merge,Tamar Braxton,8,8,0,-0.14285714285714285
+21,rank_merge,Alexa PenaVega,9,6,-3,-0.5
+21,rank_merge,Paula Deen,10,10,0,0.0
+21,rank_merge,Victor Espinoza,11,11,0,2.0
+21,rank_merge,Chaka Khan,12,12,0,-1.0
+21,rank_merge,Kim Zolciak-Biermann,13,13,0,1.0
+22,percent_merge,Ginger Zee,1,1,0,0.5555555555555556
+22,percent_merge,Nyle DiMarco,2,2,0,0.4444444444444444
+22,percent_merge,Paige VanZant,3,3,0,0.6666666666666666
+22,percent_merge,Marla Maples,4,4,0,1.0
+22,percent_merge,Jodie Sweetin,5,5,0,-0.4444444444444444
+22,percent_merge,Wanya Morris,6,6,0,-0.125
+22,percent_merge,Antonio Brown,7,7,0,-1.0
+22,percent_merge,Kim Fields,8,8,0,-1.1428571428571428
+22,percent_merge,Von Miller,9,9,0,-0.6666666666666666
+22,percent_merge,Doug Flutie,10,10,0,0.0
+22,percent_merge,Mischa Barton,11,11,0,0.0
+22,percent_merge,Geraldo Rivera,12,12,0,0.0
+22,rank_merge,Marla Maples,1,1,0,1.0
+22,rank_merge,Nyle DiMarco,2,2,0,0.4444444444444444
+22,rank_merge,Paige VanZant,3,3,0,0.6666666666666666
+22,rank_merge,Ginger Zee,4,4,0,0.5555555555555556
+22,rank_merge,Wanya Morris,5,6,1,-0.1111111111111111
+22,rank_merge,Jodie Sweetin,6,5,-1,-0.5
+22,rank_merge,Antonio Brown,7,7,0,-1.0
+22,rank_merge,Kim Fields,8,8,0,-1.1428571428571428
+22,rank_merge,Von Miller,9,9,0,-0.6666666666666666
+22,rank_merge,Doug Flutie,10,10,0,0.0
+22,rank_merge,Mischa Barton,11,11,0,0.0
+22,rank_merge,Geraldo Rivera,12,12,0,0.0
+23,percent_merge,James Hinchcliffe,1,1,0,-0.5
+23,percent_merge,Laurie Hernandez,2,2,0,-0.2
+23,percent_merge,Maureen McCormick,3,3,0,2.3
+23,percent_merge,Vanilla Ice,4,4,0,1.0
+23,percent_merge,Calvin Johnson Jr.,5,6,1,-0.6
+23,percent_merge,Jana Kramer,6,5,-1,-0.1111111111111111
+23,percent_merge,Marilu Henner,7,7,0,-1.125
+23,percent_merge,Terra Jole,8,8,0,-0.2857142857142857
+23,percent_merge,Babyface,9,9,0,0.16666666666666666
+23,percent_merge,Amber Rose,10,10,0,-0.5
+23,percent_merge,Ryan Lochte,11,11,0,-1.75
+23,percent_merge,Jake T. Austin,12,12,0,0.0
+23,percent_merge,Rick Perry,13,13,0,0.0
+23,rank_merge,Amber Rose,1,1,0,-0.3
+23,rank_merge,Calvin Johnson Jr.,2,6,4,-0.6
+23,rank_merge,James Hinchcliffe,3,2,-1,-0.6
+23,rank_merge,Maureen McCormick,4,4,0,2.3
+23,rank_merge,Laurie Hernandez,5,3,-2,-0.3
+23,rank_merge,Jana Kramer,6,5,-1,0.0
+23,rank_merge,Marilu Henner,7,7,0,-1.125
+23,rank_merge,Terra Jole,8,8,0,-0.14285714285714285
+23,rank_merge,Babyface,9,9,0,0.3333333333333333
+23,rank_merge,Vanilla Ice,10,10,0,2.5
+23,rank_merge,Ryan Lochte,11,11,0,-1.75
+23,rank_merge,Jake T. Austin,12,12,0,0.0
+23,rank_merge,Rick Perry,13,13,0,0.0
+24,percent_merge,Erika Jayne,1,2,1,1.4444444444444444
+24,percent_merge,Normani,2,3,1,0.4444444444444444
+24,percent_merge,Rashad Jennings,3,4,1,-0.4444444444444444
+24,percent_merge,Simone Biles,4,5,1,0.5555555555555556
+24,percent_merge,Nick Viall,5,9,4,-0.125
+24,percent_merge,David Ross,6,6,0,-2.142857142857143
+24,percent_merge,Nancy Kerrigan,7,8,1,-0.42857142857142855
+24,percent_merge,Heather Morris,8,7,-1,0.6666666666666666
+24,percent_merge,Bonner Bolton,9,10,1,-0.8
+24,percent_merge,Charo,10,1,-9,1.0
+24,percent_merge,Mr. T,11,11,0,-1.0
+24,percent_merge,Chris Kattan,12,12,0,0.0
+24,rank_merge,David Ross,1,6,5,-1.8888888888888888
+24,rank_merge,Erika Jayne,2,2,0,1.8888888888888888
+24,rank_merge,Normani,3,3,0,0.4444444444444444
+24,rank_merge,Rashad Jennings,4,4,0,-0.2222222222222222
+24,rank_merge,Simone Biles,5,5,0,1.0
+24,rank_merge,Bonner Bolton,6,10,4,-1.2857142857142858
+24,rank_merge,Heather Morris,7,7,0,0.8571428571428571
+24,rank_merge,Nancy Kerrigan,8,8,0,-0.6666666666666666
+24,rank_merge,Nick Viall,9,9,0,-0.6
+24,rank_merge,Mr. T,10,11,1,-0.75
+24,rank_merge,Charo,11,1,-10,1.0
+24,rank_merge,Chris Kattan,12,12,0,0.0
+25,percent_merge,Derek Fisher,1,1,0,1.6666666666666667
+25,percent_merge,Frankie Muniz,2,5,3,-0.4444444444444444
+25,percent_merge,Jordan Fisher,3,2,-1,0.1111111111111111
+25,percent_merge,Lindsey Stirling,4,3,-1,0.0
+25,percent_merge,Terrell Owens,5,10,5,-0.8888888888888888
+25,percent_merge,Drew Scott,6,6,0,-1.25
+25,percent_merge,Nikki Bella,7,7,0,0.5714285714285714
+25,percent_merge,Victoria Arlen,8,9,1,-0.2857142857142857
+25,percent_merge,Vanessa Lachey,9,8,-1,0.8333333333333334
+25,percent_merge,Sasha Pieterse,10,4,-6,1.4
+25,percent_merge,Nick Lachey,11,11,0,-3.5
+25,percent_merge,Debbie Gibson,12,12,0,3.0
+25,percent_merge,Barbara Corcoran,13,13,0,0.0
+25,rank_merge,Debbie Gibson,1,1,0,1.1111111111111112
+25,rank_merge,Derek Fisher,2,2,0,0.6666666666666666
+25,rank_merge,Jordan Fisher,3,3,0,0.2222222222222222
+25,rank_merge,Lindsey Stirling,4,4,0,0.0
+25,rank_merge,Frankie Muniz,5,5,0,-0.2222222222222222
+25,rank_merge,Drew Scott,6,10,4,-0.875
+25,rank_merge,Nikki Bella,7,6,-1,0.14285714285714285
+25,rank_merge,Victoria Arlen,8,7,-1,-0.2857142857142857
+25,rank_merge,Vanessa Lachey,9,8,-1,0.6666666666666666
+25,rank_merge,Sasha Pieterse,10,9,-1,0.8
+25,rank_merge,Nick Lachey,11,11,0,-3.5
+25,rank_merge,Terrell Owens,12,12,0,-1.0
+25,rank_merge,Barbara Corcoran,13,13,0,0.0
+26,percent_merge,Adam Rippon,1,1,0,0.0
+26,percent_merge,Josh Norman,2,2,0,-0.3333333333333333
+26,percent_merge,Tonya Harding,3,3,0,-1.0
+26,percent_merge,Mirai Nagasu,4,4,0,0.6666666666666666
+26,percent_merge,Arike Ogunbowale,5,5,0,2.3333333333333335
+26,percent_merge,Chris Mazdzer,6,6,0,-0.3333333333333333
+26,percent_merge,Jennie Finch Daigle,7,7,0,-1.0
+26,percent_merge,Kareem Abdul-Jabbar,8,8,0,-2.0
+26,percent_merge,Johnny Damon,9,9,0,0.0
+26,percent_merge,Jamie Anderson,10,10,0,2.0
+26,rank_merge,Adam Rippon,1,1,0,0.0
+26,rank_merge,Josh Norman,2,2,0,-0.3333333333333333
+26,rank_merge,Tonya Harding,3,3,0,-0.6666666666666666
+26,rank_merge,Mirai Nagasu,4,4,0,1.0
+26,rank_merge,Chris Mazdzer,5,5,0,0.0
+26,rank_merge,Jennie Finch Daigle,6,6,0,-0.6666666666666666
+26,rank_merge,Arike Ogunbowale,7,7,0,2.0
+26,rank_merge,Kareem Abdul-Jabbar,8,8,0,-2.0
+26,rank_merge,Johnny Damon,9,9,0,0.0
+26,rank_merge,Jamie Anderson,10,10,0,2.0
+27,percent_merge,Alexis Ren,1,1,0,0.0
+27,percent_merge,Evanna Lynch,2,2,0,0.25
+27,percent_merge,Milo Manheim,3,3,0,0.0
+27,percent_merge,Nancy McKeon,4,4,0,0.875
+27,percent_merge,Bobby Bones,5,5,0,-2.0
+27,percent_merge,Juan Pablo Di Pace,6,6,0,1.375
+27,percent_merge,Mary Lou Retton,7,7,0,-0.8571428571428571
+27,percent_merge,DeMarcus Ware,8,8,0,0.0
+27,percent_merge,Tinashe,9,9,0,3.0
+27,percent_merge,John Schneider,10,10,0,-2.25
+27,percent_merge,Danelle Umstead,11,13,2,0.3333333333333333
+27,percent_merge,Joe Amabile,12,12,0,-5.0
+27,percent_merge,Nikki Glaser,13,11,-2,2.0
+27,rank_merge,Alexis Ren,1,1,0,0.125
+27,rank_merge,Bobby Bones,2,11,9,-1.375
+27,rank_merge,Evanna Lynch,3,2,-1,0.25
+27,rank_merge,Milo Manheim,4,3,-1,0.0
+27,rank_merge,Juan Pablo Di Pace,5,5,0,1.0
+27,rank_merge,Mary Lou Retton,6,6,0,-0.25
+27,rank_merge,Joe Amabile,7,7,0,-3.142857142857143
+27,rank_merge,DeMarcus Ware,8,8,0,0.14285714285714285
+27,rank_merge,Tinashe,9,9,0,3.5
+27,rank_merge,John Schneider,10,10,0,-1.75
+27,rank_merge,Nancy McKeon,11,4,-7,2.0
+27,rank_merge,Danelle Umstead,12,13,1,0.5
+27,rank_merge,Nikki Glaser,13,12,-1,2.0
+28,percent_merge,Ally Brooke,1,1,0,0.3
+28,percent_merge,Hannah Brown,2,2,0,0.4
+28,percent_merge,Kel Mitchell,3,4,1,1.0
+28,percent_merge,Lauren Alaina,4,5,1,-1.5
+28,percent_merge,James Van Der Beek,5,3,-2,3.5
+28,percent_merge,Karamo Brown,6,7,1,-3.6666666666666665
+28,percent_merge,Sailor Brinkley-Cook,7,6,-1,2.125
+28,percent_merge,Sean Spicer,8,9,1,-5.714285714285714
+28,percent_merge,Kate Flannery,9,8,-1,2.5
+28,percent_merge,Ray Lewis,10,10,0,0.5
+28,percent_merge,Mary Wilson,11,11,0,3.0
+28,percent_merge,Lamar Odom,12,12,0,-2.0
+28,rank_merge,Ally Brooke,1,1,0,0.3
+28,rank_merge,Hannah Brown,2,2,0,0.4
+28,rank_merge,James Van Der Beek,3,3,0,3.7
+28,rank_merge,Kel Mitchell,4,4,0,1.0
+28,rank_merge,Lauren Alaina,5,6,1,-1.4
+28,rank_merge,Sean Spicer,6,8,2,-4.777777777777778
+28,rank_merge,Karamo Brown,7,9,2,-3.875
+28,rank_merge,Sailor Brinkley-Cook,8,5,-3,2.142857142857143
+28,rank_merge,Kate Flannery,9,7,-2,2.5
+28,rank_merge,Ray Lewis,10,10,0,0.5
+28,rank_merge,Mary Wilson,11,11,0,3.0
+28,rank_merge,Lamar Odom,12,12,0,-2.0
+29,percent_merge,Carole Baskin,1,1,0,0.9
+29,percent_merge,Kaitlyn Bristowe,2,2,0,0.2
+29,percent_merge,Nelly,3,3,0,-6.3
+29,percent_merge,Nev Schulman,4,4,0,2.8
+29,percent_merge,Justina Machado,5,5,0,2.9
+29,percent_merge,AJ McLean,6,7,1,-1.3
+29,percent_merge,Johnny Weir,7,6,-1,2.6666666666666665
+29,percent_merge,Jeannie Mai,8,8,0,-3.5
+29,percent_merge,Skai Jackson,9,9,0,1.2857142857142858
+29,percent_merge,Monica Aldama,10,10,0,-1.5714285714285714
+29,percent_merge,Veron Davis,11,12,1,-1.5
+29,percent_merge,Chrishell Stause,12,13,1,-1.2
+29,percent_merge,Jesse Metcalfe,13,11,-2,5.25
+29,percent_merge,Anne Heche,14,14,0,2.6666666666666665
+29,percent_merge,Charles Oakley,15,15,0,0.0
+29,rank_merge,Carole Baskin,1,13,12,0.9
+29,rank_merge,Johnny Weir,2,2,0,2.8
+29,rank_merge,Kaitlyn Bristowe,3,3,0,0.1
+29,rank_merge,Nev Schulman,4,4,0,2.7
+29,rank_merge,Nelly,5,5,0,-6.3
+29,rank_merge,Justina Machado,6,7,1,2.8
+29,rank_merge,AJ McLean,7,8,1,-1.5555555555555556
+29,rank_merge,Jeannie Mai,8,6,-2,-3.5
+29,rank_merge,Monica Aldama,9,9,0,-1.5714285714285714
+29,rank_merge,Skai Jackson,10,10,0,1.2857142857142858
+29,rank_merge,Veron Davis,11,12,1,-1.6666666666666667
+29,rank_merge,Jesse Metcalfe,12,11,-1,4.8
+29,rank_merge,Chrishell Stause,13,14,1,-2.0
+29,rank_merge,Anne Heche,14,1,-13,2.6666666666666665
+29,rank_merge,Charles Oakley,15,15,0,0.0
+30,percent_merge,Amanda Kloots,1,1,0,-0.6666666666666666
+30,percent_merge,Cody Rigsby,2,2,0,-4.888888888888889
+30,percent_merge,Iman Shumpert,3,3,0,-3.5555555555555554
+30,percent_merge,JoJo Siwa,4,4,0,1.1111111111111112
+30,percent_merge,Christine Chiu,5,5,0,0.6666666666666666
+30,percent_merge,Jimmie Allen,6,6,0,-1.0
+30,percent_merge,Suni Lee,7,9,2,4.625
+30,percent_merge,Olivia Jade,8,7,-1,1.0
+30,percent_merge,Kenya Moore,9,10,1,-2.857142857142857
+30,percent_merge,Melanie C,10,11,1,2.0
+30,percent_merge,Melora Hardin,11,8,-3,4.8
+30,percent_merge,Matt James,12,12,0,-0.25
+30,percent_merge,"Mike ""The Miz"" Mizanin",13,13,0,3.75
+30,percent_merge,Brian Austin Green,14,14,0,0.0
+30,percent_merge,Martin Kove,15,15,0,0.0
+30,rank_merge,Cody Rigsby,1,1,0,-4.888888888888889
+30,rank_merge,Jimmie Allen,2,2,0,-1.2222222222222223
+30,rank_merge,JoJo Siwa,3,3,0,1.1111111111111112
+30,rank_merge,Olivia Jade,4,4,0,1.2222222222222223
+30,rank_merge,Amanda Kloots,5,5,0,-0.7777777777777778
+30,rank_merge,Iman Shumpert,6,6,0,-3.5555555555555554
+30,rank_merge,Suni Lee,7,7,0,4.125
+30,rank_merge,Melora Hardin,8,8,0,5.0
+30,rank_merge,Kenya Moore,9,9,0,-3.2857142857142856
+30,rank_merge,Melanie C,10,10,0,1.8333333333333333
+30,rank_merge,Christine Chiu,11,11,0,-0.4
+30,rank_merge,"Mike ""The Miz"" Mizanin",12,12,0,3.75
+30,rank_merge,Matt James,13,13,0,-0.25
+30,rank_merge,Brian Austin Green,14,14,0,0.0
+30,rank_merge,Martin Kove,15,15,0,0.0
+31,percent_merge,Charli D'Amelio,1,1,0,2.4444444444444446
+31,percent_merge,Gabby Windey,2,2,0,-0.8888888888888888
+31,percent_merge,Shangela,3,3,0,-2.2222222222222223
+31,percent_merge,Teresa Giudice,4,4,0,1.0
+31,percent_merge,Wayne Brady,5,5,0,3.888888888888889
+31,percent_merge,Daniel Durant,6,6,0,1.1111111111111112
+31,percent_merge,Vinny Guadagnino,7,7,0,-7.375
+31,percent_merge,Jessie James Decker,8,8,0,-0.375
+31,percent_merge,Heidi D'Amelio,9,9,0,-1.0
+31,percent_merge,Jordin Sparks,10,10,0,-1.6666666666666667
+31,percent_merge,Sam Champion,11,11,0,-2.6
+31,percent_merge,Trevor Donovan,12,13,1,1.4
+31,percent_merge,Joseph Baena,13,14,1,3.25
+31,percent_merge,Selma Blair,14,12,-2,8.0
+31,percent_merge,Jason Lewis,15,16,1,-0.5
+31,percent_merge,Cheryl Ladd,16,15,-1,1.0
+31,rank_merge,Charli D'Amelio,1,1,0,2.6666666666666665
+31,rank_merge,Gabby Windey,2,2,0,-0.5555555555555556
+31,rank_merge,Jessie James Decker,3,11,8,0.4444444444444444
+31,rank_merge,Shangela,4,5,1,-1.8888888888888888
+31,rank_merge,Selma Blair,5,4,-1,3.4444444444444446
+31,rank_merge,Wayne Brady,6,6,0,4.111111111111111
+31,rank_merge,Daniel Durant,7,9,2,0.875
+31,rank_merge,Vinny Guadagnino,8,7,-1,-7.375
+31,rank_merge,Heidi D'Amelio,9,8,-1,-1.2857142857142858
+31,rank_merge,Jordin Sparks,10,10,0,-2.0
+31,rank_merge,Sam Champion,11,13,2,-2.8
+31,rank_merge,Trevor Donovan,12,12,0,1.0
+31,rank_merge,Joseph Baena,13,3,-10,2.75
+31,rank_merge,Teresa Giudice,14,14,0,-1.0
+31,rank_merge,Jason Lewis,15,16,1,-0.5
+31,rank_merge,Cheryl Ladd,16,15,-1,1.0
+32,percent_merge,Ariana Madix,1,2,1,-2.2
+32,percent_merge,Charity Lawson,2,3,1,-1.1
+32,percent_merge,Jason Mraz,3,4,1,0.8
+32,percent_merge,Tyson Beckford,4,11,7,1.1
+32,percent_merge,Xochitl Gomez,5,5,0,4.9
+32,percent_merge,Adrian Peterson,6,1,-5,1.3333333333333333
+32,percent_merge,Harry Jowsey,7,8,1,-4.25
+32,percent_merge,Lele Pons,8,7,-1,-1.2857142857142858
+32,percent_merge,Alyson Hannigan,9,9,0,-1.0
+32,percent_merge,Mauricio Umansky,10,10,0,-5.8
+32,percent_merge,Barry Williams,11,12,1,1.25
+32,percent_merge,Mira Sorvino,12,6,-6,6.0
+32,percent_merge,Jamie Lynn Spears,13,13,0,3.5
+32,percent_merge,Matt Walsh,14,14,0,1.0
+32,rank_merge,Ariana Madix,1,2,1,-2.0
+32,rank_merge,Charity Lawson,2,3,1,-0.9
+32,rank_merge,Jason Mraz,3,6,3,1.0
+32,rank_merge,Tyson Beckford,4,13,9,1.0
+32,rank_merge,Xochitl Gomez,5,5,0,5.0
+32,rank_merge,Harry Jowsey,6,8,2,-3.888888888888889
+32,rank_merge,Lele Pons,7,4,-3,-1.125
+32,rank_merge,Alyson Hannigan,8,9,1,-1.1428571428571428
+32,rank_merge,Mauricio Umansky,9,10,1,-4.333333333333333
+32,rank_merge,Adrian Peterson,10,1,-9,0.8
+32,rank_merge,Mira Sorvino,11,7,-4,5.75
+32,rank_merge,Barry Williams,12,12,0,0.6666666666666666
+32,rank_merge,Jamie Lynn Spears,13,11,-2,3.5
+32,rank_merge,Matt Walsh,14,14,0,1.0
+33,percent_merge,Chandler Kinney,1,2,1,6.125
+33,percent_merge,Danny Amendola,2,6,4,-0.375
+33,percent_merge,Ilona Maher,3,3,0,-3.0
+33,percent_merge,Joey Graziadei,4,4,0,-0.875
+33,percent_merge,Stephen Nedoroscik,5,5,0,-0.125
+33,percent_merge,Jenn Tran,6,7,1,-2.0
+33,percent_merge,Brooks Nader,7,1,-6,1.1666666666666667
+33,percent_merge,Phaedra Parks,8,8,0,-2.4
+33,percent_merge,Dwight Howard ,9,9,0,3.25
+33,percent_merge,Tori Spelling,10,10,0,0.6666666666666666
+33,percent_merge,Eric Roberts,11,11,0,-3.3333333333333335
+33,percent_merge,Reginald VelJohnson,12,12,0,-2.0
+33,percent_merge,Anna Delvey,13,13,0,2.0
+33,rank_merge,Brooks Nader,1,1,0,1.875
+33,rank_merge,Chandler Kinney,2,2,0,5.75
+33,rank_merge,Ilona Maher,3,6,3,-3.375
+33,rank_merge,Jenn Tran,4,3,-1,-1.625
+33,rank_merge,Joey Graziadei,5,4,-1,-1.25
+33,rank_merge,Stephen Nedoroscik,6,7,1,-0.2857142857142857
+33,rank_merge,Danny Amendola,7,8,1,-0.3333333333333333
+33,rank_merge,Phaedra Parks,8,5,-3,-2.4
+33,rank_merge,Dwight Howard ,9,9,0,3.25
+33,rank_merge,Eric Roberts,10,10,0,-3.3333333333333335
+33,rank_merge,Tori Spelling,11,11,0,0.6666666666666666
+33,rank_merge,Reginald VelJohnson,12,12,0,-2.0
+33,rank_merge,Anna Delvey,13,13,0,2.0
+34,percent_merge,Alix Earle,1,1,0,0.0
+34,percent_merge,Dylan Efron,2,2,0,-3.8
+34,percent_merge,Jordan Chiles,3,3,0,3.2
+34,percent_merge,Robert Irwin,4,4,0,2.6
+34,percent_merge,Whitney Leavitt,5,6,1,1.2
+34,percent_merge,Elaine Hendrix,6,11,5,1.7
+34,percent_merge,Hilaria Baldwin,7,8,1,1.3333333333333333
+34,percent_merge,Jen Affleck,8,9,1,-3.125
+34,percent_merge,Scott Hoying,9,5,-4,-3.5714285714285716
+34,percent_merge,Andy Richter,10,10,0,-5.666666666666667
+34,percent_merge,Lauren Jauregui,11,7,-4,5.75
+34,percent_merge,Danielle Fishel,12,12,0,-1.0
+34,percent_merge,Corey Feldman,13,13,0,-1.0
+34,percent_merge,Baron Davis,14,14,0,2.5
+34,rank_merge,Alix Earle,1,1,0,0.0
+34,rank_merge,Dylan Efron,2,2,0,-3.8
+34,rank_merge,Jordan Chiles,3,3,0,3.2
+34,rank_merge,Robert Irwin,4,4,0,2.6
+34,rank_merge,Whitney Leavitt,5,6,1,1.2
+34,rank_merge,Hilaria Baldwin,6,9,3,1.2
+34,rank_merge,Elaine Hendrix,7,8,1,1.7777777777777777
+34,rank_merge,Scott Hoying,8,5,-3,-2.875
+34,rank_merge,Jen Affleck,9,10,1,-3.7142857142857144
+34,rank_merge,Andy Richter,10,11,1,-5.666666666666667
+34,rank_merge,Lauren Jauregui,11,7,-4,5.75
+34,rank_merge,Danielle Fishel,12,12,0,-1.0
+34,rank_merge,Baron Davis,13,13,0,2.5
+34,rank_merge,Corey Feldman,14,14,0,-1.0

@@ -1,0 +1,603 @@
+﻿season,week,method,k_eliminate,n_active,bottom2_baseline,eliminated_baseline,bottom2_judgesave,eliminated_judgesave,jaccard_elimset_ab
+1,1,percent_merge,0,6,"Kelly Monaco,Trista Sutter",,"Kelly Monaco,Trista Sutter",,1.0
+1,2,percent_merge,1,6,"Evander Holyfield,Trista Sutter",Trista Sutter,"Evander Holyfield,Trista Sutter",Evander Holyfield,0.0
+1,3,percent_merge,1,5,"Evander Holyfield,John O'Hurley",Evander Holyfield,"John O'Hurley,Trista Sutter",Trista Sutter,0.0
+1,4,percent_merge,1,4,"Joey McIntyre,Rachel Hunter",Rachel Hunter,"Joey McIntyre,Rachel Hunter",Joey McIntyre,0.0
+1,5,percent_merge,1,3,"Joey McIntyre,John O'Hurley",Joey McIntyre,"John O'Hurley,Rachel Hunter",Rachel Hunter,0.0
+1,1,rank_merge,0,6,"Kelly Monaco,Trista Sutter",,"Kelly Monaco,Trista Sutter",,1.0
+1,2,rank_merge,1,6,"Evander Holyfield,Trista Sutter",Evander Holyfield,"Evander Holyfield,Trista Sutter",Evander Holyfield,1.0
+1,3,rank_merge,1,5,"John O'Hurley,Trista Sutter",Trista Sutter,"John O'Hurley,Trista Sutter",Trista Sutter,1.0
+1,4,rank_merge,1,4,"Joey McIntyre,Rachel Hunter",Joey McIntyre,"Joey McIntyre,Rachel Hunter",Joey McIntyre,1.0
+1,5,rank_merge,1,3,"John O'Hurley,Rachel Hunter",Rachel Hunter,"John O'Hurley,Rachel Hunter",Rachel Hunter,1.0
+2,1,percent_merge,1,10,"Kenny Mayne,Tatum O'Neal",Kenny Mayne,"Kenny Mayne,Tatum O'Neal",Kenny Mayne,1.0
+2,2,percent_merge,1,9,"Tatum O'Neal,Tia Carrere",Tatum O'Neal,"Tatum O'Neal,Tia Carrere",Tatum O'Neal,1.0
+2,3,percent_merge,1,8,"Master P,Tia Carrere",Tia Carrere,"Master P,Tia Carrere",Master P,0.0
+2,4,percent_merge,1,7,"George Hamilton,Master P",Master P,"George Hamilton,Tia Carrere",George Hamilton,0.0
+2,5,percent_merge,1,6,"George Hamilton,Giselle Fernandez",George Hamilton,"Giselle Fernandez,Tia Carrere",Giselle Fernandez,0.0
+2,6,percent_merge,1,5,"Giselle Fernandez,Lisa Rinna",Giselle Fernandez,"Lisa Rinna,Tia Carrere",Tia Carrere,0.0
+2,7,percent_merge,1,4,"Lisa Rinna,Stacy Keibler",Lisa Rinna,"Lisa Rinna,Stacy Keibler",Lisa Rinna,1.0
+2,1,rank_merge,1,10,"Kenny Mayne,Tatum O'Neal",Kenny Mayne,"Kenny Mayne,Tatum O'Neal",Kenny Mayne,1.0
+2,2,rank_merge,1,9,"George Hamilton,Tatum O'Neal",Tatum O'Neal,"George Hamilton,Tatum O'Neal",George Hamilton,0.0
+2,3,rank_merge,1,8,"George Hamilton,Tia Carrere",George Hamilton,"Master P,Tatum O'Neal",Master P,0.0
+2,4,rank_merge,1,7,"Master P,Tia Carrere",Master P,"Giselle Fernandez,Tia Carrere",Giselle Fernandez,0.0
+2,5,rank_merge,1,6,"Giselle Fernandez,Tia Carrere",Tia Carrere,"Lisa Rinna,Tia Carrere",Tia Carrere,1.0
+2,6,rank_merge,1,5,"Giselle Fernandez,Lisa Rinna",Giselle Fernandez,"Jerry Rice,Lisa Rinna",Jerry Rice,0.0
+2,7,rank_merge,1,4,"Jerry Rice,Lisa Rinna",Lisa Rinna,"Drew Lachey,Lisa Rinna",Drew Lachey,0.0
+3,1,percent_merge,1,11,"Sara Evans,Tucker Carlson",Tucker Carlson,"Sara Evans,Tucker Carlson",Tucker Carlson,1.0
+3,2,percent_merge,1,10,"Harry Hamlin,Sara Evans",Sara Evans,"Harry Hamlin,Sara Evans",Sara Evans,1.0
+3,3,percent_merge,1,9,"Harry Hamlin,Jerry Springer",Jerry Springer,"Harry Hamlin,Jerry Springer",Jerry Springer,1.0
+3,4,percent_merge,1,8,"Harry Hamlin,Shanna Moakler",Harry Hamlin,"Harry Hamlin,Shanna Moakler",Harry Hamlin,1.0
+3,5,percent_merge,2,7,"Vivica A. Fox,Willa Ford","Vivica A. Fox,Willa Ford","Vivica A. Fox,Willa Ford","Vivica A. Fox,Willa Ford",1.0
+3,6,percent_merge,0,5,"Joey Lawrence,Monique Coleman",,"Joey Lawrence,Monique Coleman",,1.0
+3,7,percent_merge,1,5,"Joey Lawrence,Monique Coleman",Monique Coleman,"Joey Lawrence,Monique Coleman",Monique Coleman,1.0
+3,8,percent_merge,1,4,"Emmitt Smith,Joey Lawrence",Joey Lawrence,"Emmitt Smith,Joey Lawrence",Joey Lawrence,1.0
+3,9,percent_merge,1,3,"Emmitt Smith,Mario Lopez",Emmitt Smith,"Emmitt Smith,Mario Lopez",Emmitt Smith,1.0
+3,1,rank_merge,1,11,"Harry Hamlin,Tucker Carlson",Tucker Carlson,"Harry Hamlin,Tucker Carlson",Tucker Carlson,1.0
+3,2,rank_merge,1,10,"Harry Hamlin,Sara Evans",Harry Hamlin,"Harry Hamlin,Sara Evans",Sara Evans,0.0
+3,3,rank_merge,1,9,"Sara Evans,Shanna Moakler",Shanna Moakler,"Harry Hamlin,Shanna Moakler",Harry Hamlin,0.0
+3,4,rank_merge,1,8,"Jerry Springer,Sara Evans",Jerry Springer,"Jerry Springer,Shanna Moakler",Jerry Springer,1.0
+3,5,rank_merge,2,7,"Monique Coleman,Vivica A. Fox","Monique Coleman,Vivica A. Fox","Monique Coleman,Vivica A. Fox","Monique Coleman,Vivica A. Fox",1.0
+3,6,rank_merge,0,5,"Joey Lawrence,Willa Ford",,"Joey Lawrence,Willa Ford",,1.0
+3,7,rank_merge,1,5,"Joey Lawrence,Willa Ford",Joey Lawrence,"Joey Lawrence,Willa Ford",Joey Lawrence,1.0
+3,8,rank_merge,1,4,"Emmitt Smith,Willa Ford",Willa Ford,"Emmitt Smith,Willa Ford",Emmitt Smith,0.0
+3,9,rank_merge,1,3,"Emmitt Smith,Mario Lopez",Emmitt Smith,"Mario Lopez,Willa Ford",Willa Ford,0.0
+4,1,percent_merge,0,11,"Clyde Drexler,Leeza Gibbons",,"Clyde Drexler,Leeza Gibbons",,1.0
+4,2,percent_merge,1,11,"Clyde Drexler,Leeza Gibbons",Clyde Drexler,"Clyde Drexler,Leeza Gibbons",Clyde Drexler,1.0
+4,3,percent_merge,1,10,"Billy Ray Cyrus,Leeza Gibbons",Billy Ray Cyrus,"Billy Ray Cyrus,Leeza Gibbons",Billy Ray Cyrus,1.0
+4,4,percent_merge,1,9,"John Ratzenberger,Leeza Gibbons",John Ratzenberger,"John Ratzenberger,Leeza Gibbons",John Ratzenberger,1.0
+4,5,percent_merge,1,8,"Heather Mills,Leeza Gibbons",Leeza Gibbons,"Heather Mills,Leeza Gibbons",Leeza Gibbons,1.0
+4,6,percent_merge,1,7,"Heather Mills,Shandi Finnessey",Heather Mills,"Heather Mills,Shandi Finnessey",Heather Mills,1.0
+4,7,percent_merge,1,6,"Ian Ziering,Shandi Finnessey",Ian Ziering,"Ian Ziering,Shandi Finnessey",Shandi Finnessey,0.0
+4,8,percent_merge,1,5,"Paulina Porizkova,Shandi Finnessey",Shandi Finnessey,"Ian Ziering,Paulina Porizkova",Paulina Porizkova,0.0
+4,9,percent_merge,1,4,"Laila Ali,Paulina Porizkova",Paulina Porizkova,"Ian Ziering,Laila Ali",Ian Ziering,0.0
+4,1,rank_merge,0,11,"Clyde Drexler,Leeza Gibbons",,"Clyde Drexler,Leeza Gibbons",,1.0
+4,2,rank_merge,1,11,"Clyde Drexler,Leeza Gibbons",Leeza Gibbons,"Clyde Drexler,Leeza Gibbons",Clyde Drexler,0.0
+4,3,rank_merge,1,10,"Billy Ray Cyrus,Clyde Drexler",Billy Ray Cyrus,"Billy Ray Cyrus,Leeza Gibbons",Billy Ray Cyrus,1.0
+4,4,rank_merge,1,9,"Clyde Drexler,John Ratzenberger",John Ratzenberger,"John Ratzenberger,Leeza Gibbons",John Ratzenberger,1.0
+4,5,rank_merge,1,8,"Clyde Drexler,Heather Mills",Clyde Drexler,"Heather Mills,Leeza Gibbons",Leeza Gibbons,0.0
+4,6,rank_merge,1,7,"Heather Mills,Shandi Finnessey",Heather Mills,"Heather Mills,Shandi Finnessey",Heather Mills,1.0
+4,7,rank_merge,1,6,"Ian Ziering,Shandi Finnessey",Ian Ziering,"Ian Ziering,Shandi Finnessey",Shandi Finnessey,0.0
+4,8,rank_merge,1,5,"Laila Ali,Shandi Finnessey",Shandi Finnessey,"Ian Ziering,Laila Ali",Ian Ziering,0.0
+4,9,rank_merge,1,4,"Joey Fatone,Laila Ali",Laila Ali,"Joey Fatone,Laila Ali",Laila Ali,1.0
+5,1,percent_merge,1,12,"Josie Maran,Wayne Newton",Josie Maran,"Josie Maran,Wayne Newton",Wayne Newton,0.0
+5,2,percent_merge,1,11,"Floyd Mayweather Jr. ,Wayne Newton",Wayne Newton,"Floyd Mayweather Jr. ,Josie Maran",Josie Maran,0.0
+5,3,percent_merge,1,10,"Floyd Mayweather Jr. ,Mark Cuban",Floyd Mayweather Jr. ,"Floyd Mayweather Jr. ,Mark Cuban",Mark Cuban,0.0
+5,4,percent_merge,1,9,"Albert Reed,Mark Cuban",Mark Cuban,"Albert Reed,Floyd Mayweather Jr. ",Floyd Mayweather Jr. ,0.0
+5,5,percent_merge,1,8,"Cameron Mathison,Marie Osmond",Marie Osmond,"Cameron Mathison,Marie Osmond",Marie Osmond,1.0
+5,6,percent_merge,1,7,"Jane Seymour,Sabrina Bryan",Sabrina Bryan,"Jane Seymour,Sabrina Bryan",Jane Seymour,0.0
+5,7,percent_merge,1,6,"Cameron Mathison,Jane Seymour",Jane Seymour,"Cameron Mathison,Sabrina Bryan",Sabrina Bryan,0.0
+5,8,percent_merge,1,5,"Cameron Mathison,Jennie Garth",Cameron Mathison,"Cameron Mathison,Jennie Garth",Cameron Mathison,1.0
+5,9,percent_merge,1,4,"Helio Castroneves,Jennie Garth",Jennie Garth,"Helio Castroneves,Jennie Garth",Helio Castroneves,0.0
+5,1,rank_merge,1,12,"Josie Maran,Wayne Newton",Josie Maran,"Josie Maran,Wayne Newton",Wayne Newton,0.0
+5,2,rank_merge,1,11,"Floyd Mayweather Jr. ,Wayne Newton",Floyd Mayweather Jr. ,"Albert Reed,Josie Maran",Josie Maran,0.0
+5,3,rank_merge,1,10,"Albert Reed,Wayne Newton",Wayne Newton,"Albert Reed,Floyd Mayweather Jr. ",Floyd Mayweather Jr. ,0.0
+5,4,rank_merge,1,9,"Albert Reed,Mark Cuban",Albert Reed,"Albert Reed,Mark Cuban",Mark Cuban,0.0
+5,5,rank_merge,1,8,"Cameron Mathison,Mark Cuban",Mark Cuban,"Cameron Mathison,Marie Osmond",Marie Osmond,0.0
+5,6,rank_merge,1,7,"Jane Seymour,Sabrina Bryan",Sabrina Bryan,"Jane Seymour,Sabrina Bryan",Jane Seymour,0.0
+5,7,rank_merge,1,6,"Cameron Mathison,Jane Seymour",Jane Seymour,"Cameron Mathison,Sabrina Bryan",Sabrina Bryan,0.0
+5,8,rank_merge,1,5,"Cameron Mathison,Marie Osmond",Cameron Mathison,"Cameron Mathison,Jennie Garth",Cameron Mathison,1.0
+5,9,rank_merge,1,4,"Jennie Garth,Marie Osmond",Marie Osmond,"Helio Castroneves,Jennie Garth",Helio Castroneves,0.0
+6,1,percent_merge,0,12,"Monica Seles,Penn Jillette",,"Monica Seles,Penn Jillette",,1.0
+6,2,percent_merge,2,12,"Monica Seles,Penn Jillette","Monica Seles,Penn Jillette","Monica Seles,Penn Jillette","Monica Seles,Penn Jillette",1.0
+6,3,percent_merge,1,10,"Adam Carolla,Steve Guttenberg",Adam Carolla,"Adam Carolla,Steve Guttenberg",Adam Carolla,1.0
+6,4,percent_merge,1,9,"Marissa Jaret Winokur,Steve Guttenberg",Steve Guttenberg,"Marissa Jaret Winokur,Steve Guttenberg",Steve Guttenberg,1.0
+6,5,percent_merge,1,8,"Marlee Matlin,Priscilla Presley",Marlee Matlin,"Marlee Matlin,Priscilla Presley",Marlee Matlin,1.0
+6,6,percent_merge,1,7,"Priscilla Presley,Shannon Elizabeth",Priscilla Presley,"Priscilla Presley,Shannon Elizabeth",Priscilla Presley,1.0
+6,7,percent_merge,1,6,"Mario,Shannon Elizabeth",Shannon Elizabeth,"Mario,Shannon Elizabeth",Shannon Elizabeth,1.0
+6,8,percent_merge,1,5,"Cristian de la Fuente,Mario",Mario,"Cristian de la Fuente,Mario",Mario,1.0
+6,9,percent_merge,1,4,"Cristian de la Fuente,Jason Taylor",Jason Taylor,"Cristian de la Fuente,Jason Taylor",Cristian de la Fuente,0.0
+6,1,rank_merge,0,12,"Monica Seles,Penn Jillette",,"Monica Seles,Penn Jillette",,1.0
+6,2,rank_merge,2,12,"Monica Seles,Penn Jillette","Monica Seles,Penn Jillette","Monica Seles,Penn Jillette","Monica Seles,Penn Jillette",1.0
+6,3,rank_merge,1,10,"Adam Carolla,Steve Guttenberg",Adam Carolla,"Adam Carolla,Steve Guttenberg",Adam Carolla,1.0
+6,4,rank_merge,1,9,"Marissa Jaret Winokur,Steve Guttenberg",Steve Guttenberg,"Marissa Jaret Winokur,Steve Guttenberg",Steve Guttenberg,1.0
+6,5,rank_merge,1,8,"Marlee Matlin,Priscilla Presley",Marlee Matlin,"Marlee Matlin,Priscilla Presley",Marlee Matlin,1.0
+6,6,rank_merge,1,7,"Priscilla Presley,Shannon Elizabeth",Priscilla Presley,"Priscilla Presley,Shannon Elizabeth",Priscilla Presley,1.0
+6,7,rank_merge,1,6,"Mario,Shannon Elizabeth",Shannon Elizabeth,"Mario,Shannon Elizabeth",Shannon Elizabeth,1.0
+6,8,rank_merge,1,5,"Jason Taylor,Mario",Mario,"Jason Taylor,Mario",Mario,1.0
+6,9,rank_merge,1,4,"Cristian de la Fuente,Jason Taylor",Jason Taylor,"Cristian de la Fuente,Jason Taylor",Cristian de la Fuente,0.0
+7,1,percent_merge,2,13,"Jeffrey Ross,Ted McGinley","Jeffrey Ross,Ted McGinley","Jeffrey Ross,Ted McGinley","Jeffrey Ross,Ted McGinley",1.0
+7,2,percent_merge,2,11,"Cloris Leachman,Kim Kardashian","Cloris Leachman,Kim Kardashian","Cloris Leachman,Kim Kardashian","Cloris Leachman,Kim Kardashian",1.0
+7,3,percent_merge,0,9,"Misty May-Treanor,Rocco DiSpirito",,"Misty May-Treanor,Rocco DiSpirito",,1.0
+7,4,percent_merge,1,9,"Misty May-Treanor,Rocco DiSpirito",Rocco DiSpirito,"Misty May-Treanor,Rocco DiSpirito",Rocco DiSpirito,1.0
+7,5,percent_merge,1,8,"Susan Lucci,Toni Braxton",Toni Braxton,"Susan Lucci,Toni Braxton",Toni Braxton,1.0
+7,6,percent_merge,1,7,"Cody Linley,Susan Lucci",Susan Lucci,"Cody Linley,Susan Lucci",Cody Linley,0.0
+7,7,percent_merge,1,6,"Cody Linley,Maurice Greene",Cody Linley,"Maurice Greene,Susan Lucci",Maurice Greene,0.0
+7,8,percent_merge,1,5,"Maurice Greene,Warren Sapp",Maurice Greene,"Susan Lucci,Warren Sapp",Warren Sapp,0.0
+7,9,percent_merge,1,4,"Lance Bass,Warren Sapp",Warren Sapp,"Lance Bass,Susan Lucci",Susan Lucci,0.0
+7,1,rank_merge,2,13,"Jeffrey Ross,Ted McGinley","Jeffrey Ross,Ted McGinley","Jeffrey Ross,Ted McGinley","Jeffrey Ross,Ted McGinley",1.0
+7,2,rank_merge,2,11,"Kim Kardashian,Rocco DiSpirito","Kim Kardashian,Rocco DiSpirito","Kim Kardashian,Rocco DiSpirito","Kim Kardashian,Rocco DiSpirito",1.0
+7,3,rank_merge,0,9,"Cloris Leachman,Misty May-Treanor",,"Cloris Leachman,Misty May-Treanor",,1.0
+7,4,rank_merge,1,9,"Cloris Leachman,Susan Lucci",Cloris Leachman,"Cloris Leachman,Susan Lucci",Cloris Leachman,1.0
+7,5,rank_merge,1,8,"Susan Lucci,Toni Braxton",Toni Braxton,"Susan Lucci,Toni Braxton",Toni Braxton,1.0
+7,6,rank_merge,1,7,"Cody Linley,Susan Lucci",Cody Linley,"Cody Linley,Susan Lucci",Cody Linley,1.0
+7,7,rank_merge,1,6,"Maurice Greene,Susan Lucci",Maurice Greene,"Maurice Greene,Susan Lucci",Maurice Greene,1.0
+7,8,rank_merge,1,5,"Susan Lucci,Warren Sapp",Susan Lucci,"Susan Lucci,Warren Sapp",Warren Sapp,0.0
+7,9,rank_merge,1,4,"Lance Bass,Warren Sapp",Warren Sapp,"Lance Bass,Susan Lucci",Susan Lucci,0.0
+8,1,percent_merge,0,13,"Steve Wozniak,Steve-O",,"Steve Wozniak,Steve-O",,1.0
+8,2,percent_merge,1,13,"Steve Wozniak,Steve-O",Steve Wozniak,"Steve Wozniak,Steve-O",Steve Wozniak,1.0
+8,3,percent_merge,1,12,"Holly Madison,Steve-O",Steve-O,"Holly Madison,Steve-O",Steve-O,1.0
+8,4,percent_merge,2,11,"Holly Madison,Lawrence Taylor","Holly Madison,Lawrence Taylor","Holly Madison,Lawrence Taylor","Holly Madison,Lawrence Taylor",1.0
+8,5,percent_merge,1,9,"Denise Richards,Ty Murray",Ty Murray,"Denise Richards,Ty Murray",Ty Murray,1.0
+8,6,percent_merge,1,8,"Chuck Wicks,David Alan Grier",Chuck Wicks,"Chuck Wicks,David Alan Grier",Chuck Wicks,1.0
+8,7,percent_merge,1,7,"David Alan Grier,Lil' Kim",David Alan Grier,"David Alan Grier,Lil' Kim",David Alan Grier,1.0
+8,8,percent_merge,1,6,"Lil' Kim,Melissa Rycroft",Lil' Kim,"Lil' Kim,Melissa Rycroft",Melissa Rycroft,0.0
+8,9,percent_merge,1,5,"Melissa Rycroft,Shawn Johnson",Melissa Rycroft,"Lil' Kim,Shawn Johnson",Shawn Johnson,0.0
+8,10,percent_merge,1,4,"Gilles Marini,Shawn Johnson",Gilles Marini,"Gilles Marini,Lil' Kim",Gilles Marini,1.0
+8,1,rank_merge,0,13,"Belinda Carlisle,Steve Wozniak",,"Belinda Carlisle,Steve Wozniak",,1.0
+8,2,rank_merge,1,13,"Belinda Carlisle,Steve Wozniak",Steve Wozniak,"Belinda Carlisle,Steve Wozniak",Steve Wozniak,1.0
+8,3,rank_merge,1,12,"Belinda Carlisle,Holly Madison",Belinda Carlisle,"Belinda Carlisle,Holly Madison",Holly Madison,0.0
+8,4,rank_merge,2,11,"Holly Madison,Steve-O","Holly Madison,Steve-O","Lawrence Taylor,Steve-O","Lawrence Taylor,Steve-O",0.3333333333333333
+8,5,rank_merge,1,9,"Denise Richards,Lawrence Taylor",Denise Richards,"Denise Richards,Ty Murray",Ty Murray,0.0
+8,6,rank_merge,1,8,"David Alan Grier,Ty Murray",Ty Murray,"Chuck Wicks,David Alan Grier",Chuck Wicks,0.0
+8,7,rank_merge,1,7,"Chuck Wicks,Lawrence Taylor",Chuck Wicks,"David Alan Grier,Melissa Rycroft",Melissa Rycroft,0.0
+8,8,rank_merge,1,6,"Lawrence Taylor,Lil' Kim",Lawrence Taylor,"Lil' Kim,Shawn Johnson",Shawn Johnson,0.0
+8,9,rank_merge,1,5,"Lil' Kim,Melissa Rycroft",Melissa Rycroft,"Gilles Marini,Lil' Kim",Gilles Marini,0.0
+8,10,rank_merge,1,4,"Gilles Marini,Lil' Kim",Lil' Kim,"David Alan Grier,Lil' Kim",Lil' Kim,1.0
+9,1,percent_merge,2,16,"Ashley Hamiliton,Macy Gray","Ashley Hamiliton,Macy Gray","Ashley Hamiliton,Macy Gray","Ashley Hamiliton,Macy Gray",1.0
+9,2,percent_merge,1,14,"Kathy Ireland,Tom DeLay",Tom DeLay,"Kathy Ireland,Tom DeLay",Tom DeLay,1.0
+9,3,percent_merge,2,13,"Chuck Liddell,Michael Irvin","Chuck Liddell,Michael Irvin","Chuck Liddell,Michael Irvin","Chuck Liddell,Michael Irvin",1.0
+9,4,percent_merge,1,11,"Debi Mazar,Louie Vito",Louie Vito,"Debi Mazar,Louie Vito",Louie Vito,1.0
+9,5,percent_merge,1,10,"Kelly Osbourne,Melissa Joan Hart",Kelly Osbourne,"Kelly Osbourne,Melissa Joan Hart",Kelly Osbourne,1.0
+9,6,percent_merge,2,9,"Aaron Carter,Natalie Coughlin","Aaron Carter,Natalie Coughlin","Aaron Carter,Natalie Coughlin","Aaron Carter,Natalie Coughlin",1.0
+9,7,percent_merge,2,7,"Donny Osmond,Mark Dacascos","Donny Osmond,Mark Dacascos","Donny Osmond,Mark Dacascos","Donny Osmond,Mark Dacascos",1.0
+9,8,percent_merge,1,5,"Joanna Krupa,Melissa Joan Hart",Joanna Krupa,"Joanna Krupa,Melissa Joan Hart",Joanna Krupa,1.0
+9,9,percent_merge,1,4,"Melissa Joan Hart,Mya",Mya,"Melissa Joan Hart,Mya",Mya,1.0
+9,1,rank_merge,2,16,"Kathy Ireland,Tom DeLay","Kathy Ireland,Tom DeLay","Kathy Ireland,Tom DeLay","Kathy Ireland,Tom DeLay",1.0
+9,2,rank_merge,1,14,"Ashley Hamiliton,Chuck Liddell",Ashley Hamiliton,"Ashley Hamiliton,Chuck Liddell",Chuck Liddell,0.0
+9,3,rank_merge,2,13,"Chuck Liddell,Macy Gray","Chuck Liddell,Macy Gray","Ashley Hamiliton,Macy Gray","Ashley Hamiliton,Macy Gray",0.3333333333333333
+9,4,rank_merge,1,11,"Louie Vito,Michael Irvin",Louie Vito,"Louie Vito,Michael Irvin",Michael Irvin,0.0
+9,5,rank_merge,1,10,"Michael Irvin,Natalie Coughlin",Michael Irvin,"Louie Vito,Natalie Coughlin",Louie Vito,0.0
+9,6,rank_merge,2,9,"Kelly Osbourne,Natalie Coughlin","Kelly Osbourne,Natalie Coughlin","Kelly Osbourne,Natalie Coughlin","Kelly Osbourne,Natalie Coughlin",1.0
+9,7,rank_merge,2,7,"Aaron Carter,Donny Osmond","Aaron Carter,Donny Osmond","Aaron Carter,Donny Osmond","Aaron Carter,Donny Osmond",1.0
+9,8,rank_merge,1,5,"Mark Dacascos,Melissa Joan Hart",Melissa Joan Hart,"Mark Dacascos,Melissa Joan Hart",Mark Dacascos,0.0
+9,9,rank_merge,1,4,"Joanna Krupa,Mark Dacascos",Mark Dacascos,"Joanna Krupa,Melissa Joan Hart",Joanna Krupa,0.0
+10,1,percent_merge,0,11,"Buzz Aldrin,Kate Gosselin",,"Buzz Aldrin,Kate Gosselin",,1.0
+10,2,percent_merge,1,11,"Buzz Aldrin,Kate Gosselin",Buzz Aldrin,"Buzz Aldrin,Kate Gosselin",Buzz Aldrin,1.0
+10,3,percent_merge,1,10,"Aiden Turner,Kate Gosselin",Kate Gosselin,"Aiden Turner,Kate Gosselin",Kate Gosselin,1.0
+10,4,percent_merge,1,9,"Aiden Turner,Shannen Doherty",Aiden Turner,"Aiden Turner,Shannen Doherty",Aiden Turner,1.0
+10,5,percent_merge,1,8,"Chad Ochocinco,Niecy Nash",Niecy Nash,"Chad Ochocinco,Niecy Nash",Niecy Nash,1.0
+10,6,percent_merge,1,7,"Chad Ochocinco,Jake Pavelka",Chad Ochocinco,"Chad Ochocinco,Jake Pavelka",Chad Ochocinco,1.0
+10,7,percent_merge,1,6,"Jake Pavelka,Pamela Anderson",Jake Pavelka,"Jake Pavelka,Pamela Anderson",Jake Pavelka,1.0
+10,8,percent_merge,1,5,"Erin Andrews,Pamela Anderson",Pamela Anderson,"Erin Andrews,Pamela Anderson",Erin Andrews,0.0
+10,9,percent_merge,1,4,"Erin Andrews,Evan Lysacek",Evan Lysacek,"Evan Lysacek,Pamela Anderson",Evan Lysacek,1.0
+10,1,rank_merge,0,11,"Buzz Aldrin,Shannen Doherty",,"Buzz Aldrin,Shannen Doherty",,1.0
+10,2,rank_merge,1,11,"Buzz Aldrin,Kate Gosselin",Buzz Aldrin,"Buzz Aldrin,Kate Gosselin",Buzz Aldrin,1.0
+10,3,rank_merge,1,10,"Aiden Turner,Kate Gosselin",Kate Gosselin,"Aiden Turner,Kate Gosselin",Kate Gosselin,1.0
+10,4,rank_merge,1,9,"Aiden Turner,Shannen Doherty",Aiden Turner,"Aiden Turner,Shannen Doherty",Aiden Turner,1.0
+10,5,rank_merge,1,8,"Chad Ochocinco,Niecy Nash",Niecy Nash,"Chad Ochocinco,Niecy Nash",Niecy Nash,1.0
+10,6,rank_merge,1,7,"Chad Ochocinco,Jake Pavelka",Chad Ochocinco,"Chad Ochocinco,Jake Pavelka",Chad Ochocinco,1.0
+10,7,rank_merge,1,6,"Jake Pavelka,Pamela Anderson",Jake Pavelka,"Jake Pavelka,Pamela Anderson",Jake Pavelka,1.0
+10,8,rank_merge,1,5,"Erin Andrews,Pamela Anderson",Erin Andrews,"Erin Andrews,Pamela Anderson",Erin Andrews,1.0
+10,9,rank_merge,1,4,"Evan Lysacek,Pamela Anderson",Pamela Anderson,"Evan Lysacek,Pamela Anderson",Evan Lysacek,0.0
+11,1,percent_merge,1,12,"David Hasselhoff,Michael Bolton",Michael Bolton,"David Hasselhoff,Michael Bolton",Michael Bolton,1.0
+11,2,percent_merge,1,11,"David Hasselhoff,The Situation",David Hasselhoff,"David Hasselhoff,The Situation",The Situation,0.0
+11,3,percent_merge,1,10,"Margaret Cho,The Situation",The Situation,"David Hasselhoff,Margaret Cho",Margaret Cho,0.0
+11,4,percent_merge,1,9,"Bristol Palin,Florence Henderson",Florence Henderson,"Bristol Palin,Florence Henderson",Bristol Palin,0.0
+11,5,percent_merge,1,8,"Bristol Palin,Kurt Warner",Bristol Palin,"Florence Henderson,Kurt Warner",Florence Henderson,0.0
+11,6,percent_merge,1,7,"Audrina Patridge,Kurt Warner",Kurt Warner,"Audrina Patridge,Kurt Warner",Kurt Warner,1.0
+11,7,percent_merge,1,6,"Audrina Patridge,Kyle Massey",Audrina Patridge,"Audrina Patridge,Kyle Massey",Kyle Massey,0.0
+11,8,percent_merge,1,5,"Kyle Massey,Rick Fox",Kyle Massey,"Audrina Patridge,Rick Fox",Audrina Patridge,0.0
+11,9,percent_merge,1,4,"Jennifer Grey,Rick Fox",Rick Fox,"Jennifer Grey,Rick Fox",Jennifer Grey,0.0
+11,1,rank_merge,1,12,"David Hasselhoff,Michael Bolton",Michael Bolton,"David Hasselhoff,Michael Bolton",Michael Bolton,1.0
+11,2,rank_merge,1,11,"David Hasselhoff,The Situation",The Situation,"David Hasselhoff,The Situation",The Situation,1.0
+11,3,rank_merge,1,10,"David Hasselhoff,Margaret Cho",David Hasselhoff,"David Hasselhoff,Margaret Cho",Margaret Cho,0.0
+11,4,rank_merge,1,9,"Bristol Palin,Florence Henderson",Florence Henderson,"David Hasselhoff,Florence Henderson",Florence Henderson,1.0
+11,5,rank_merge,1,8,"Audrina Patridge,Bristol Palin",Bristol Palin,"Audrina Patridge,Bristol Palin",Bristol Palin,1.0
+11,6,rank_merge,1,7,"Audrina Patridge,Kurt Warner",Audrina Patridge,"Audrina Patridge,Kurt Warner",Kurt Warner,0.0
+11,7,rank_merge,1,6,"Kurt Warner,Kyle Massey",Kurt Warner,"Audrina Patridge,Kyle Massey",Kyle Massey,0.0
+11,8,rank_merge,1,5,"Kyle Massey,Rick Fox",Kyle Massey,"Audrina Patridge,Jennifer Grey",Jennifer Grey,0.0
+11,9,rank_merge,1,4,"Brandy,Rick Fox",Rick Fox,"Audrina Patridge,Rick Fox",Audrina Patridge,0.0
+12,1,percent_merge,0,11,"Mike Catherwood,Wendy Williams",,"Mike Catherwood,Wendy Williams",,1.0
+12,2,percent_merge,1,11,"Mike Catherwood,Wendy Williams",Mike Catherwood,"Mike Catherwood,Wendy Williams",Wendy Williams,0.0
+12,3,percent_merge,1,10,"Sugar Ray Leonard,Wendy Williams",Wendy Williams,"Mike Catherwood,Sugar Ray Leonard",Mike Catherwood,0.0
+12,4,percent_merge,1,9,"Kendra Wilkinson,Sugar Ray Leonard",Sugar Ray Leonard,"Kendra Wilkinson,Sugar Ray Leonard",Sugar Ray Leonard,1.0
+12,5,percent_merge,1,8,"Chris Jericho,Kendra Wilkinson",Kendra Wilkinson,"Chris Jericho,Kendra Wilkinson",Chris Jericho,0.0
+12,6,percent_merge,1,7,"Chris Jericho,Ralph Macchio",Ralph Macchio,"Kirstie Alley,Ralph Macchio",Ralph Macchio,1.0
+12,7,percent_merge,1,6,"Chris Jericho,Kirstie Alley",Chris Jericho,"Kirstie Alley,Romeo",Kirstie Alley,0.0
+12,8,percent_merge,1,5,"Kirstie Alley,Romeo",Kirstie Alley,"Kendra Wilkinson,Romeo",Romeo,0.0
+12,9,percent_merge,1,4,"Hines Ward,Romeo",Romeo,"Hines Ward,Kendra Wilkinson",Hines Ward,0.0
+12,1,rank_merge,0,11,"Mike Catherwood,Wendy Williams",,"Mike Catherwood,Wendy Williams",,1.0
+12,2,rank_merge,1,11,"Mike Catherwood,Wendy Williams",Mike Catherwood,"Mike Catherwood,Wendy Williams",Wendy Williams,0.0
+12,3,rank_merge,1,10,"Sugar Ray Leonard,Wendy Williams",Wendy Williams,"Mike Catherwood,Sugar Ray Leonard",Mike Catherwood,0.0
+12,4,rank_merge,1,9,"Kendra Wilkinson,Sugar Ray Leonard",Sugar Ray Leonard,"Kendra Wilkinson,Sugar Ray Leonard",Sugar Ray Leonard,1.0
+12,5,rank_merge,1,8,"Chris Jericho,Kendra Wilkinson",Kendra Wilkinson,"Chris Jericho,Kendra Wilkinson",Chris Jericho,0.0
+12,6,rank_merge,1,7,"Chris Jericho,Ralph Macchio",Ralph Macchio,"Kendra Wilkinson,Ralph Macchio",Ralph Macchio,1.0
+12,7,rank_merge,1,6,"Chris Jericho,Romeo",Chris Jericho,"Kirstie Alley,Romeo",Kirstie Alley,0.0
+12,8,rank_merge,1,5,"Kirstie Alley,Romeo",Romeo,"Kendra Wilkinson,Romeo",Romeo,1.0
+12,9,rank_merge,1,4,"Hines Ward,Kirstie Alley",Kirstie Alley,"Hines Ward,Kendra Wilkinson",Hines Ward,0.0
+13,1,percent_merge,1,12,"Elisabetta Canalis,Metta World Peace (Ron)",Metta World Peace (Ron),"Elisabetta Canalis,Metta World Peace (Ron)",Metta World Peace (Ron),1.0
+13,2,percent_merge,1,11,"Chaz Bono,Elisabetta Canalis",Elisabetta Canalis,"Chaz Bono,Elisabetta Canalis",Chaz Bono,0.0
+13,3,percent_merge,1,10,"Carson Kressley,Chaz Bono",Chaz Bono,"Carson Kressley,Elisabetta Canalis",Carson Kressley,0.0
+13,4,percent_merge,1,9,"Carson Kressley,Nancy Grace",Carson Kressley,"Elisabetta Canalis,Nancy Grace",Nancy Grace,0.0
+13,5,percent_merge,1,8,"Chynna Phillips,Nancy Grace",Nancy Grace,"Chynna Phillips,David Arquette",David Arquette,0.0
+13,6,percent_merge,1,7,"Chynna Phillips,Hope Solo",Chynna Phillips,"Chynna Phillips,Hope Solo",Chynna Phillips,1.0
+13,7,percent_merge,1,6,"David Arquette,Hope Solo",Hope Solo,"Hope Solo,Kristin Cavallari",Hope Solo,1.0
+13,8,percent_merge,1,5,"David Arquette,Kristin Cavallari",David Arquette,"J.R. Martinez,Kristin Cavallari",Kristin Cavallari,0.0
+13,9,percent_merge,1,4,"J.R. Martinez,Kristin Cavallari",Kristin Cavallari,"J.R. Martinez,Rob Kardashian",J.R. Martinez,0.0
+13,1,rank_merge,1,12,"Elisabetta Canalis,Metta World Peace (Ron)",Elisabetta Canalis,"Elisabetta Canalis,Metta World Peace (Ron)",Metta World Peace (Ron),0.0
+13,2,rank_merge,1,11,"Metta World Peace (Ron),Rob Kardashian",Metta World Peace (Ron),"Elisabetta Canalis,Rob Kardashian",Elisabetta Canalis,0.0
+13,3,rank_merge,1,10,"Carson Kressley,Chaz Bono",Carson Kressley,"Carson Kressley,Chaz Bono",Chaz Bono,0.0
+13,4,rank_merge,1,9,"Chaz Bono,Nancy Grace",Chaz Bono,"Carson Kressley,Nancy Grace",Carson Kressley,0.0
+13,5,rank_merge,1,8,"Chynna Phillips,Nancy Grace",Nancy Grace,"Chynna Phillips,Nancy Grace",Nancy Grace,1.0
+13,6,rank_merge,1,7,"Chynna Phillips,David Arquette",Chynna Phillips,"Chynna Phillips,David Arquette",Chynna Phillips,1.0
+13,7,rank_merge,1,6,"David Arquette,Hope Solo",Hope Solo,"David Arquette,Hope Solo",Hope Solo,1.0
+13,8,rank_merge,1,5,"David Arquette,Kristin Cavallari",David Arquette,"David Arquette,Kristin Cavallari",Kristin Cavallari,0.0
+13,9,rank_merge,1,4,"J.R. Martinez,Kristin Cavallari",Kristin Cavallari,"David Arquette,J.R. Martinez",David Arquette,0.0
+14,1,percent_merge,0,12,"Gavin DeGraw,Martina Navratilova",,"Gavin DeGraw,Martina Navratilova",,1.0
+14,2,percent_merge,1,12,"Gavin DeGraw,Martina Navratilova",Martina Navratilova,"Gavin DeGraw,Martina Navratilova",Martina Navratilova,1.0
+14,3,percent_merge,1,11,"Gavin DeGraw,Melissa Gilbert",Gavin DeGraw,"Gavin DeGraw,Melissa Gilbert",Gavin DeGraw,1.0
+14,4,percent_merge,1,10,"Gladys Knight,Melissa Gilbert",Melissa Gilbert,"Gladys Knight,Melissa Gilbert",Melissa Gilbert,1.0
+14,5,percent_merge,1,9,"Gladys Knight,Sherri Sheperd",Gladys Knight,"Gladys Knight,Sherri Sheperd",Gladys Knight,1.0
+14,6,percent_merge,1,8,"Roshon Fegan,Sherri Sheperd",Roshon Fegan,"Roshon Fegan,Sherri Sheperd",Sherri Sheperd,0.0
+14,7,percent_merge,1,7,"Jaleel White,Sherri Sheperd",Sherri Sheperd,"Jaleel White,Roshon Fegan",Roshon Fegan,0.0
+14,8,percent_merge,2,6,"Jaleel White,Maria Menounos","Jaleel White,Maria Menounos","Jaleel White,Maria Menounos","Jaleel White,Maria Menounos",1.0
+14,9,percent_merge,1,4,"Jack Wagner,Katherine Jenkins",Jack Wagner,"Jack Wagner,Katherine Jenkins",Katherine Jenkins,0.0
+14,1,rank_merge,0,12,"Gavin DeGraw,Martina Navratilova",,"Gavin DeGraw,Martina Navratilova",,1.0
+14,2,rank_merge,1,12,"Gavin DeGraw,Martina Navratilova",Martina Navratilova,"Gavin DeGraw,Martina Navratilova",Martina Navratilova,1.0
+14,3,rank_merge,1,11,"Gavin DeGraw,Melissa Gilbert",Gavin DeGraw,"Gavin DeGraw,Melissa Gilbert",Gavin DeGraw,1.0
+14,4,rank_merge,1,10,"Gladys Knight,Melissa Gilbert",Melissa Gilbert,"Gladys Knight,Melissa Gilbert",Melissa Gilbert,1.0
+14,5,rank_merge,1,9,"Gladys Knight,Sherri Sheperd",Gladys Knight,"Gladys Knight,Sherri Sheperd",Gladys Knight,1.0
+14,6,rank_merge,1,8,"Roshon Fegan,Sherri Sheperd",Roshon Fegan,"Roshon Fegan,Sherri Sheperd",Sherri Sheperd,0.0
+14,7,rank_merge,1,7,"Jaleel White,Sherri Sheperd",Sherri Sheperd,"Jaleel White,Roshon Fegan",Roshon Fegan,0.0
+14,8,rank_merge,2,6,"Jack Wagner,Jaleel White","Jack Wagner,Jaleel White","Jack Wagner,Jaleel White","Jack Wagner,Jaleel White",1.0
+14,9,rank_merge,1,4,"Katherine Jenkins,Maria Menounos",Maria Menounos,"Katherine Jenkins,Maria Menounos",Katherine Jenkins,0.0
+15,1,percent_merge,1,13,"Bristol Palin,Pamela Anderson",Pamela Anderson,"Bristol Palin,Pamela Anderson",Bristol Palin,0.0
+15,2,percent_merge,1,12,"Bristol Palin,Joey Fatone",Bristol Palin,"Joey Fatone,Pamela Anderson",Pamela Anderson,0.0
+15,3,percent_merge,2,11,"Joey Fatone,Kirstie Alley","Joey Fatone,Kirstie Alley","Joey Fatone,Kirstie Alley","Joey Fatone,Kirstie Alley",1.0
+15,4,percent_merge,1,9,"Drew Lachey,Helio Castroneves",Drew Lachey,"Drew Lachey,Helio Castroneves",Drew Lachey,1.0
+15,5,percent_merge,0,8,"Apolo Anton Ohno,Helio Castroneves",,"Apolo Anton Ohno,Helio Castroneves",,1.0
+15,6,percent_merge,1,8,"Emmitt Smith,Gilles Marini",Gilles Marini,"Emmitt Smith,Gilles Marini",Emmitt Smith,0.0
+15,7,percent_merge,0,7,"Emmitt Smith,Sabrina Bryan",,"Gilles Marini,Sabrina Bryan",,1.0
+15,8,percent_merge,2,7,"Emmitt Smith,Sabrina Bryan","Emmitt Smith,Sabrina Bryan","Gilles Marini,Sabrina Bryan","Gilles Marini,Sabrina Bryan",0.3333333333333333
+15,9,percent_merge,2,5,"Apolo Anton Ohno,Helio Castroneves","Apolo Anton Ohno,Helio Castroneves","Apolo Anton Ohno,Helio Castroneves","Apolo Anton Ohno,Helio Castroneves",1.0
+15,1,rank_merge,1,13,"Bristol Palin,Pamela Anderson",Pamela Anderson,"Bristol Palin,Pamela Anderson",Bristol Palin,0.0
+15,2,rank_merge,1,12,"Bristol Palin,Joey Fatone",Bristol Palin,"Joey Fatone,Pamela Anderson",Pamela Anderson,0.0
+15,3,rank_merge,2,11,"Drew Lachey,Joey Fatone","Drew Lachey,Joey Fatone","Drew Lachey,Joey Fatone","Drew Lachey,Joey Fatone",1.0
+15,4,rank_merge,1,9,"Helio Castroneves,Kirstie Alley",Kirstie Alley,"Helio Castroneves,Kirstie Alley",Kirstie Alley,1.0
+15,5,rank_merge,0,8,"Emmitt Smith,Helio Castroneves",,"Emmitt Smith,Helio Castroneves",,1.0
+15,6,rank_merge,1,8,"Gilles Marini,Sabrina Bryan",Gilles Marini,"Gilles Marini,Sabrina Bryan",Sabrina Bryan,0.0
+15,7,rank_merge,0,7,"Apolo Anton Ohno,Emmitt Smith",,"Emmitt Smith,Gilles Marini",,1.0
+15,8,rank_merge,2,7,"Apolo Anton Ohno,Emmitt Smith","Apolo Anton Ohno,Emmitt Smith","Emmitt Smith,Gilles Marini","Emmitt Smith,Gilles Marini",0.3333333333333333
+15,9,rank_merge,2,5,"Helio Castroneves,Sabrina Bryan","Helio Castroneves,Sabrina Bryan","Apolo Anton Ohno,Helio Castroneves","Apolo Anton Ohno,Helio Castroneves",0.3333333333333333
+16,1,percent_merge,0,12,"D. L. Hughley,Wynonna Judd",,"D. L. Hughley,Wynonna Judd",,1.0
+16,2,percent_merge,1,12,"D. L. Hughley,Wynonna Judd",D. L. Hughley,"D. L. Hughley,Wynonna Judd",D. L. Hughley,1.0
+16,3,percent_merge,1,11,"Lisa Vanderpump,Wynonna Judd",Wynonna Judd,"Lisa Vanderpump,Wynonna Judd",Wynonna Judd,1.0
+16,4,percent_merge,1,10,"Andy Dick,Victor Ortiz",Andy Dick,"Andy Dick,Victor Ortiz",Andy Dick,1.0
+16,5,percent_merge,1,9,"Sean Lowe,Victor Ortiz",Victor Ortiz,"Sean Lowe,Victor Ortiz",Victor Ortiz,1.0
+16,6,percent_merge,1,8,"Ingo Rademacher,Sean Lowe",Sean Lowe,"Ingo Rademacher,Sean Lowe",Sean Lowe,1.0
+16,7,percent_merge,1,7,"Ingo Rademacher,Jacoby Jones",Ingo Rademacher,"Ingo Rademacher,Jacoby Jones",Ingo Rademacher,1.0
+16,8,percent_merge,1,6,"Jacoby Jones,Zendaya",Jacoby Jones,"Jacoby Jones,Zendaya",Jacoby Jones,1.0
+16,9,percent_merge,1,5,"Kellie Pickler,Zendaya",Zendaya,"Kellie Pickler,Zendaya",Zendaya,1.0
+16,1,rank_merge,0,12,"D. L. Hughley,Wynonna Judd",,"D. L. Hughley,Wynonna Judd",,1.0
+16,2,rank_merge,1,12,"D. L. Hughley,Wynonna Judd",D. L. Hughley,"D. L. Hughley,Wynonna Judd",D. L. Hughley,1.0
+16,3,rank_merge,1,11,"Lisa Vanderpump,Wynonna Judd",Wynonna Judd,"Lisa Vanderpump,Wynonna Judd",Wynonna Judd,1.0
+16,4,rank_merge,1,10,"Andy Dick,Lisa Vanderpump",Andy Dick,"Andy Dick,Lisa Vanderpump",Andy Dick,1.0
+16,5,rank_merge,1,9,"Sean Lowe,Victor Ortiz",Sean Lowe,"Sean Lowe,Victor Ortiz",Victor Ortiz,0.0
+16,6,rank_merge,1,8,"Ingo Rademacher,Victor Ortiz",Ingo Rademacher,"Ingo Rademacher,Sean Lowe",Sean Lowe,0.0
+16,7,rank_merge,1,7,"Jacoby Jones,Victor Ortiz",Victor Ortiz,"Ingo Rademacher,Jacoby Jones",Ingo Rademacher,0.0
+16,8,rank_merge,1,6,"Jacoby Jones,Zendaya",Jacoby Jones,"Jacoby Jones,Zendaya",Jacoby Jones,1.0
+16,9,rank_merge,1,5,"Kellie Pickler,Zendaya",Zendaya,"Kellie Pickler,Zendaya",Zendaya,1.0
+17,1,percent_merge,0,12,"Bill Nye,Keyshawn Johnson",,"Bill Nye,Keyshawn Johnson",,1.0
+17,2,percent_merge,1,12,"Bill Nye,Keyshawn Johnson",Bill Nye,"Bill Nye,Keyshawn Johnson",Bill Nye,1.0
+17,3,percent_merge,1,11,"Keyshawn Johnson,Valerie Harper",Keyshawn Johnson,"Keyshawn Johnson,Valerie Harper",Valerie Harper,0.0
+17,4,percent_merge,1,10,"Bill Engvall,Valerie Harper",Valerie Harper,"Bill Engvall,Keyshawn Johnson",Keyshawn Johnson,0.0
+17,5,percent_merge,1,9,"Bill Engvall,Leah Remini",Bill Engvall,"Bill Engvall,Leah Remini",Bill Engvall,1.0
+17,6,percent_merge,0,8,"Christina Milian,Leah Remini",,"Christina Milian,Leah Remini",,1.0
+17,7,percent_merge,1,8,"Christina Milian,Elizabeth Berkley Lauren",Elizabeth Berkley Lauren,"Christina Milian,Elizabeth Berkley Lauren",Elizabeth Berkley Lauren,1.0
+17,8,percent_merge,1,7,"Christina Milian,Leah Remini",Christina Milian,"Christina Milian,Leah Remini",Christina Milian,1.0
+17,9,percent_merge,1,6,"Brant Daugherty,Leah Remini",Brant Daugherty,"Brant Daugherty,Leah Remini",Leah Remini,0.0
+17,10,percent_merge,1,5,"Leah Remini,Nicole ""Snooki"" Polizzi",Leah Remini,"Brant Daugherty,Nicole ""Snooki"" Polizzi",Brant Daugherty,0.0
+17,1,rank_merge,0,12,"Bill Nye,Keyshawn Johnson",,"Bill Nye,Keyshawn Johnson",,1.0
+17,2,rank_merge,1,12,"Bill Nye,Keyshawn Johnson",Bill Nye,"Bill Nye,Keyshawn Johnson",Bill Nye,1.0
+17,3,rank_merge,1,11,"Keyshawn Johnson,Valerie Harper",Keyshawn Johnson,"Keyshawn Johnson,Valerie Harper",Valerie Harper,0.0
+17,4,rank_merge,1,10,"Bill Engvall,Valerie Harper",Valerie Harper,"Bill Engvall,Keyshawn Johnson",Keyshawn Johnson,0.0
+17,5,rank_merge,1,9,"Bill Engvall,Nicole ""Snooki"" Polizzi",Bill Engvall,"Bill Engvall,Nicole ""Snooki"" Polizzi",Bill Engvall,1.0
+17,6,rank_merge,0,8,"Christina Milian,Elizabeth Berkley Lauren",,"Christina Milian,Elizabeth Berkley Lauren",,1.0
+17,7,rank_merge,1,8,"Christina Milian,Elizabeth Berkley Lauren",Elizabeth Berkley Lauren,"Christina Milian,Elizabeth Berkley Lauren",Elizabeth Berkley Lauren,1.0
+17,8,rank_merge,1,7,"Brant Daugherty,Christina Milian",Christina Milian,"Brant Daugherty,Christina Milian",Christina Milian,1.0
+17,9,rank_merge,1,6,"Brant Daugherty,Leah Remini",Leah Remini,"Brant Daugherty,Leah Remini",Leah Remini,1.0
+17,10,rank_merge,1,5,"Brant Daugherty,Jack Osbourne",Brant Daugherty,"Brant Daugherty,Jack Osbourne",Jack Osbourne,0.0
+18,1,percent_merge,1,12,"Billy Dee Williams,Diana Nyad",Billy Dee Williams,"Billy Dee Williams,Diana Nyad",Billy Dee Williams,1.0
+18,2,percent_merge,2,11,"Diana Nyad,Sean Avery","Diana Nyad,Sean Avery","Diana Nyad,Sean Avery","Diana Nyad,Sean Avery",1.0
+18,3,percent_merge,0,9,"Drew Carey,NeNe Leakes",,"Drew Carey,NeNe Leakes",,1.0
+18,4,percent_merge,0,9,"Drew Carey,NeNe Leakes",,"Drew Carey,NeNe Leakes",,1.0
+18,5,percent_merge,1,9,"Drew Carey,NeNe Leakes",Drew Carey,"Drew Carey,NeNe Leakes",Drew Carey,1.0
+18,6,percent_merge,1,8,"Candace Cameron Bure,NeNe Leakes",NeNe Leakes,"Candace Cameron Bure,NeNe Leakes",Candace Cameron Bure,0.0
+18,7,percent_merge,1,7,"Candace Cameron Bure,Danica McKellar",Danica McKellar,"Danica McKellar,NeNe Leakes",NeNe Leakes,0.0
+18,8,percent_merge,1,6,"Candace Cameron Bure,Charlie White",Candace Cameron Bure,"Charlie White,Danica McKellar",Danica McKellar,0.0
+18,9,percent_merge,1,5,"Charlie White,Cody Simpson",Charlie White,"Charlie White,Cody Simpson",Charlie White,1.0
+18,1,rank_merge,1,12,"Billy Dee Williams,Diana Nyad",Diana Nyad,"Billy Dee Williams,Diana Nyad",Billy Dee Williams,0.0
+18,2,rank_merge,2,11,"Billy Dee Williams,Sean Avery","Billy Dee Williams,Sean Avery","Diana Nyad,Sean Avery","Diana Nyad,Sean Avery",0.3333333333333333
+18,3,rank_merge,0,9,"Drew Carey,NeNe Leakes",,"Drew Carey,NeNe Leakes",,1.0
+18,4,rank_merge,0,9,"Cody Simpson,Drew Carey",,"Cody Simpson,Drew Carey",,1.0
+18,5,rank_merge,1,9,"Drew Carey,NeNe Leakes",NeNe Leakes,"Drew Carey,NeNe Leakes",Drew Carey,0.0
+18,6,rank_merge,1,8,"Cody Simpson,Drew Carey",Cody Simpson,"Cody Simpson,NeNe Leakes",NeNe Leakes,0.0
+18,7,rank_merge,1,7,"Danica McKellar,Drew Carey",Danica McKellar,"Cody Simpson,Danica McKellar",Danica McKellar,1.0
+18,8,rank_merge,1,6,"Charlie White,Drew Carey",Drew Carey,"Charlie White,Cody Simpson",Charlie White,0.0
+18,9,rank_merge,1,5,"Charlie White,James Maslow",Charlie White,"Candace Cameron Bure,James Maslow",Candace Cameron Bure,0.0
+19,1,percent_merge,1,13,"Betsey Johnson,Lolo Jones",Lolo Jones,"Betsey Johnson,Lolo Jones",Betsey Johnson,0.0
+19,2,percent_merge,1,12,"Betsey Johnson,Tavis Smiley",Betsey Johnson,"Lolo Jones,Tavis Smiley",Lolo Jones,0.0
+19,3,percent_merge,1,11,"Michael Waltrip,Tavis Smiley",Michael Waltrip,"Michael Waltrip,Tavis Smiley",Michael Waltrip,1.0
+19,4,percent_merge,1,10,"Antonio Sabato Jr.,Tommy Chong",Antonio Sabato Jr.,"Antonio Sabato Jr.,Tommy Chong",Tommy Chong,0.0
+19,5,percent_merge,0,9,"Jonathan Bennett,Tommy Chong",,"Antonio Sabato Jr.,Jonathan Bennett",,1.0
+19,6,percent_merge,1,9,"Jonathan Bennett,Tommy Chong",Tommy Chong,"Antonio Sabato Jr.,Jonathan Bennett",Jonathan Bennett,0.0
+19,7,percent_merge,1,8,"Jonathan Bennett,Lea Thompson",Jonathan Bennett,"Antonio Sabato Jr.,Lea Thompson",Antonio Sabato Jr.,0.0
+19,8,percent_merge,1,7,"Lea Thompson,Randy Couture",Lea Thompson,"Lea Thompson,Randy Couture",Lea Thompson,1.0
+19,9,percent_merge,1,6,"Randy Couture,Sadie Robertson",Randy Couture,"Randy Couture,Sadie Robertson",Randy Couture,1.0
+19,10,percent_merge,1,5,"Bethany Mota,Sadie Robertson",Sadie Robertson,"Bethany Mota,Sadie Robertson",Sadie Robertson,1.0
+19,1,rank_merge,1,13,"Betsey Johnson,Lolo Jones",Lolo Jones,"Betsey Johnson,Lolo Jones",Betsey Johnson,0.0
+19,2,rank_merge,1,12,"Betsey Johnson,Tavis Smiley",Betsey Johnson,"Lolo Jones,Michael Waltrip",Lolo Jones,0.0
+19,3,rank_merge,1,11,"Antonio Sabato Jr.,Michael Waltrip",Michael Waltrip,"Antonio Sabato Jr.,Michael Waltrip",Michael Waltrip,1.0
+19,4,rank_merge,1,10,"Antonio Sabato Jr.,Tommy Chong",Antonio Sabato Jr.,"Antonio Sabato Jr.,Tommy Chong",Tommy Chong,0.0
+19,5,rank_merge,0,9,"Jonathan Bennett,Tommy Chong",,"Antonio Sabato Jr.,Jonathan Bennett",,1.0
+19,6,rank_merge,1,9,"Jonathan Bennett,Tommy Chong",Jonathan Bennett,"Antonio Sabato Jr.,Jonathan Bennett",Jonathan Bennett,1.0
+19,7,rank_merge,1,8,"Lea Thompson,Tommy Chong",Lea Thompson,"Antonio Sabato Jr.,Lea Thompson",Antonio Sabato Jr.,0.0
+19,8,rank_merge,1,7,"Randy Couture,Tommy Chong",Tommy Chong,"Lea Thompson,Randy Couture",Lea Thompson,0.0
+19,9,rank_merge,1,6,"Randy Couture,Sadie Robertson",Randy Couture,"Randy Couture,Sadie Robertson",Randy Couture,1.0
+19,10,rank_merge,1,5,"Bethany Mota,Sadie Robertson",Sadie Robertson,"Bethany Mota,Sadie Robertson",Sadie Robertson,1.0
+20,1,percent_merge,0,12,"Charlotte McKinney,Redfoo",,"Charlotte McKinney,Redfoo",,1.0
+20,2,percent_merge,1,12,"Charlotte McKinney,Redfoo",Charlotte McKinney,"Charlotte McKinney,Redfoo",Charlotte McKinney,1.0
+20,3,percent_merge,1,11,"Patti LaBelle,Redfoo",Redfoo,"Patti LaBelle,Redfoo",Patti LaBelle,0.0
+20,4,percent_merge,1,10,"Chris Soules,Patti LaBelle",Chris Soules,"Chris Soules,Suzanne Somers",Chris Soules,1.0
+20,5,percent_merge,1,9,"Robert Herjavec,Suzanne Somers",Robert Herjavec,"Robert Herjavec,Suzanne Somers",Robert Herjavec,1.0
+20,6,percent_merge,1,8,"Patti LaBelle,Suzanne Somers",Suzanne Somers,"Noah Galloway,Suzanne Somers",Noah Galloway,0.0
+20,7,percent_merge,1,7,"Noah Galloway,Patti LaBelle",Noah Galloway,"Suzanne Somers,Willow Shields",Suzanne Somers,0.0
+20,8,percent_merge,2,6,"Patti LaBelle,Willow Shields","Patti LaBelle,Willow Shields","Nastia Liukin,Willow Shields","Nastia Liukin,Willow Shields",0.3333333333333333
+20,9,percent_merge,1,4,"Nastia Liukin,Rumer Willis",Nastia Liukin,"Riker Lynch,Rumer Willis",Rumer Willis,0.0
+20,1,rank_merge,0,12,"Charlotte McKinney,Redfoo",,"Charlotte McKinney,Redfoo",,1.0
+20,2,rank_merge,1,12,"Charlotte McKinney,Redfoo",Charlotte McKinney,"Charlotte McKinney,Redfoo",Charlotte McKinney,1.0
+20,3,rank_merge,1,11,"Michael Sam,Redfoo",Redfoo,"Michael Sam,Redfoo",Michael Sam,0.0
+20,4,rank_merge,1,10,"Michael Sam,Suzanne Somers",Michael Sam,"Patti LaBelle,Suzanne Somers",Patti LaBelle,0.0
+20,5,rank_merge,1,9,"Chris Soules,Suzanne Somers",Chris Soules,"Chris Soules,Suzanne Somers",Chris Soules,1.0
+20,6,rank_merge,1,8,"Robert Herjavec,Suzanne Somers",Robert Herjavec,"Robert Herjavec,Suzanne Somers",Robert Herjavec,1.0
+20,7,rank_merge,1,7,"Noah Galloway,Suzanne Somers",Suzanne Somers,"Noah Galloway,Suzanne Somers",Noah Galloway,0.0
+20,8,rank_merge,2,6,"Noah Galloway,Patti LaBelle","Noah Galloway,Patti LaBelle","Suzanne Somers,Willow Shields","Suzanne Somers,Willow Shields",0.0
+20,9,rank_merge,1,4,"Rumer Willis,Willow Shields",Rumer Willis,"Nastia Liukin,Rumer Willis",Rumer Willis,1.0
+21,1,percent_merge,0,13,"Chaka Khan,Kim Zolciak-Biermann",,"Chaka Khan,Kim Zolciak-Biermann",,1.0
+21,2,percent_merge,3,13,"Chaka Khan,Kim Zolciak-Biermann","Chaka Khan,Kim Zolciak-Biermann,Paula Deen","Chaka Khan,Kim Zolciak-Biermann","Chaka Khan,Kim Zolciak-Biermann,Paula Deen",1.0
+21,3,percent_merge,0,10,"Gary Busey,Victor Espinoza",,"Gary Busey,Victor Espinoza",,1.0
+21,4,percent_merge,1,10,"Gary Busey,Victor Espinoza",Gary Busey,"Gary Busey,Victor Espinoza",Gary Busey,1.0
+21,5,percent_merge,0,9,"Hayes Grier,Victor Espinoza",,"Hayes Grier,Victor Espinoza",,1.0
+21,6,percent_merge,1,9,"Alexa PenaVega,Hayes Grier",Alexa PenaVega,"Alexa PenaVega,Hayes Grier",Alexa PenaVega,1.0
+21,7,percent_merge,1,8,"Hayes Grier,Tamar Braxton",Tamar Braxton,"Hayes Grier,Tamar Braxton",Tamar Braxton,1.0
+21,8,percent_merge,1,7,"Andy Grammer,Hayes Grier",Hayes Grier,"Andy Grammer,Hayes Grier",Andy Grammer,0.0
+21,9,percent_merge,2,6,"Alek Skarlatos,Andy Grammer","Alek Skarlatos,Andy Grammer","Alek Skarlatos,Hayes Grier","Alek Skarlatos,Hayes Grier",0.3333333333333333
+21,10,percent_merge,0,4,"Carlos PenaVega,Nick Carter",,"Carlos PenaVega,Nick Carter",,1.0
+21,1,rank_merge,0,13,"Chaka Khan,Kim Zolciak-Biermann",,"Chaka Khan,Kim Zolciak-Biermann",,1.0
+21,2,rank_merge,3,13,"Chaka Khan,Kim Zolciak-Biermann","Chaka Khan,Kim Zolciak-Biermann,Victor Espinoza","Chaka Khan,Kim Zolciak-Biermann","Chaka Khan,Kim Zolciak-Biermann,Victor Espinoza",1.0
+21,3,rank_merge,0,10,"Gary Busey,Paula Deen",,"Gary Busey,Paula Deen",,1.0
+21,4,rank_merge,1,10,"Gary Busey,Paula Deen",Paula Deen,"Gary Busey,Paula Deen",Paula Deen,1.0
+21,5,rank_merge,0,9,"Gary Busey,Hayes Grier",,"Gary Busey,Hayes Grier",,1.0
+21,6,rank_merge,1,9,"Alexa PenaVega,Andy Grammer",Alexa PenaVega,"Alexa PenaVega,Andy Grammer",Andy Grammer,0.0
+21,7,rank_merge,1,8,"Hayes Grier,Tamar Braxton",Tamar Braxton,"Alexa PenaVega,Tamar Braxton",Tamar Braxton,1.0
+21,8,rank_merge,1,7,"Andy Grammer,Hayes Grier",Hayes Grier,"Alek Skarlatos,Alexa PenaVega",Alek Skarlatos,0.0
+21,9,rank_merge,2,6,"Alek Skarlatos,Andy Grammer","Alek Skarlatos,Andy Grammer","Alexa PenaVega,Hayes Grier","Alexa PenaVega,Hayes Grier",0.0
+21,10,rank_merge,0,4,"Carlos PenaVega,Nick Carter",,"Carlos PenaVega,Nick Carter",,1.0
+22,1,percent_merge,0,12,"Geraldo Rivera,Mischa Barton",,"Geraldo Rivera,Mischa Barton",,1.0
+22,2,percent_merge,1,12,"Geraldo Rivera,Mischa Barton",Geraldo Rivera,"Geraldo Rivera,Mischa Barton",Geraldo Rivera,1.0
+22,3,percent_merge,1,11,"Doug Flutie,Mischa Barton",Mischa Barton,"Doug Flutie,Mischa Barton",Mischa Barton,1.0
+22,4,percent_merge,1,10,"Doug Flutie,Kim Fields",Doug Flutie,"Doug Flutie,Kim Fields",Doug Flutie,1.0
+22,5,percent_merge,0,9,"Kim Fields,Von Miller",,"Kim Fields,Von Miller",,1.0
+22,6,percent_merge,1,9,"Kim Fields,Von Miller",Von Miller,"Kim Fields,Von Miller",Von Miller,1.0
+22,7,percent_merge,2,8,"Antonio Brown,Kim Fields","Antonio Brown,Kim Fields","Antonio Brown,Kim Fields","Antonio Brown,Kim Fields",1.0
+22,8,percent_merge,1,6,"Jodie Sweetin,Wanya Morris",Wanya Morris,"Jodie Sweetin,Wanya Morris",Wanya Morris,1.0
+22,9,percent_merge,2,5,"Jodie Sweetin,Marla Maples","Jodie Sweetin,Marla Maples","Jodie Sweetin,Marla Maples","Jodie Sweetin,Marla Maples",1.0
+22,1,rank_merge,0,12,"Geraldo Rivera,Mischa Barton",,"Geraldo Rivera,Mischa Barton",,1.0
+22,2,rank_merge,1,12,"Geraldo Rivera,Mischa Barton",Geraldo Rivera,"Geraldo Rivera,Mischa Barton",Geraldo Rivera,1.0
+22,3,rank_merge,1,11,"Doug Flutie,Mischa Barton",Mischa Barton,"Doug Flutie,Mischa Barton",Mischa Barton,1.0
+22,4,rank_merge,1,10,"Doug Flutie,Kim Fields",Doug Flutie,"Doug Flutie,Kim Fields",Doug Flutie,1.0
+22,5,rank_merge,0,9,"Kim Fields,Von Miller",,"Kim Fields,Von Miller",,1.0
+22,6,rank_merge,1,9,"Kim Fields,Von Miller",Von Miller,"Kim Fields,Von Miller",Von Miller,1.0
+22,7,rank_merge,2,8,"Antonio Brown,Kim Fields","Antonio Brown,Kim Fields","Antonio Brown,Kim Fields","Antonio Brown,Kim Fields",1.0
+22,8,rank_merge,1,6,"Jodie Sweetin,Wanya Morris",Jodie Sweetin,"Jodie Sweetin,Wanya Morris",Wanya Morris,0.0
+22,9,rank_merge,2,5,"Ginger Zee,Wanya Morris","Ginger Zee,Wanya Morris","Ginger Zee,Jodie Sweetin","Ginger Zee,Jodie Sweetin",0.3333333333333333
+23,1,percent_merge,0,13,"Jake T. Austin,Rick Perry",,"Jake T. Austin,Rick Perry",,1.0
+23,2,percent_merge,1,13,"Jake T. Austin,Rick Perry",Rick Perry,"Jake T. Austin,Rick Perry",Rick Perry,1.0
+23,3,percent_merge,1,12,"Amber Rose,Jake T. Austin",Jake T. Austin,"Amber Rose,Jake T. Austin",Jake T. Austin,1.0
+23,4,percent_merge,2,11,"Amber Rose,Ryan Lochte","Amber Rose,Ryan Lochte","Amber Rose,Ryan Lochte","Amber Rose,Ryan Lochte",1.0
+23,5,percent_merge,0,9,"Babyface,Vanilla Ice",,"Babyface,Vanilla Ice",,1.0
+23,6,percent_merge,1,9,"Babyface,Marilu Henner",Babyface,"Babyface,Marilu Henner",Babyface,1.0
+23,7,percent_merge,1,8,"Marilu Henner,Terra Jole",Terra Jole,"Marilu Henner,Terra Jole",Terra Jole,1.0
+23,8,percent_merge,1,7,"Jana Kramer,Marilu Henner",Marilu Henner,"Jana Kramer,Marilu Henner",Marilu Henner,1.0
+23,9,percent_merge,1,6,"Calvin Johnson Jr.,Jana Kramer",Jana Kramer,"Calvin Johnson Jr.,Jana Kramer",Calvin Johnson Jr.,0.0
+23,10,percent_merge,1,5,"Calvin Johnson Jr.,Laurie Hernandez",Calvin Johnson Jr.,"Jana Kramer,Laurie Hernandez",Jana Kramer,0.0
+23,1,rank_merge,0,13,"Jake T. Austin,Rick Perry",,"Jake T. Austin,Rick Perry",,1.0
+23,2,rank_merge,1,13,"Jake T. Austin,Rick Perry",Rick Perry,"Jake T. Austin,Rick Perry",Rick Perry,1.0
+23,3,rank_merge,1,12,"Amber Rose,Jake T. Austin",Jake T. Austin,"Amber Rose,Jake T. Austin",Jake T. Austin,1.0
+23,4,rank_merge,2,11,"Ryan Lochte,Vanilla Ice","Ryan Lochte,Vanilla Ice","Ryan Lochte,Vanilla Ice","Ryan Lochte,Vanilla Ice",1.0
+23,5,rank_merge,0,9,"Babyface,Maureen McCormick",,"Babyface,Maureen McCormick",,1.0
+23,6,rank_merge,1,9,"Babyface,Marilu Henner",Babyface,"Babyface,Marilu Henner",Babyface,1.0
+23,7,rank_merge,1,8,"Marilu Henner,Terra Jole",Terra Jole,"Marilu Henner,Terra Jole",Terra Jole,1.0
+23,8,rank_merge,1,7,"Amber Rose,Marilu Henner",Marilu Henner,"Amber Rose,Marilu Henner",Marilu Henner,1.0
+23,9,rank_merge,1,6,"Calvin Johnson Jr.,Jana Kramer",Jana Kramer,"Calvin Johnson Jr.,Jana Kramer",Calvin Johnson Jr.,0.0
+23,10,rank_merge,1,5,"Calvin Johnson Jr.,Laurie Hernandez",Laurie Hernandez,"Jana Kramer,Laurie Hernandez",Jana Kramer,0.0
+24,1,percent_merge,0,12,"Chris Kattan,Mr. T",,"Chris Kattan,Mr. T",,1.0
+24,2,percent_merge,1,12,"Chris Kattan,Mr. T",Chris Kattan,"Chris Kattan,Mr. T",Chris Kattan,1.0
+24,3,percent_merge,1,11,"Charo,Mr. T",Mr. T,"Charo,Mr. T",Mr. T,1.0
+24,4,percent_merge,1,10,"Bonner Bolton,Charo",Charo,"Bonner Bolton,Charo",Bonner Bolton,0.0
+24,5,percent_merge,1,9,"Bonner Bolton,Nick Viall",Bonner Bolton,"Erika Jayne,Nick Viall",Nick Viall,0.0
+24,6,percent_merge,1,8,"Heather Morris,Nancy Kerrigan",Heather Morris,"Heather Morris,Nancy Kerrigan",Nancy Kerrigan,0.0
+24,7,percent_merge,2,7,"David Ross,Nancy Kerrigan","David Ross,Nancy Kerrigan","David Ross,Heather Morris","David Ross,Heather Morris",0.3333333333333333
+24,8,percent_merge,1,5,"Nick Viall,Simone Biles",Nick Viall,"Erika Jayne,Simone Biles",Simone Biles,0.0
+24,9,percent_merge,1,4,"Rashad Jennings,Simone Biles",Simone Biles,"Erika Jayne,Rashad Jennings",Rashad Jennings,0.0
+24,1,rank_merge,0,12,"Charo,Chris Kattan",,"Charo,Chris Kattan",,1.0
+24,2,rank_merge,1,12,"Charo,Chris Kattan",Chris Kattan,"Charo,Chris Kattan",Chris Kattan,1.0
+24,3,rank_merge,1,11,"Charo,Mr. T",Charo,"Charo,Mr. T",Mr. T,0.0
+24,4,rank_merge,1,10,"Erika Jayne,Mr. T",Mr. T,"Bonner Bolton,Charo",Bonner Bolton,0.0
+24,5,rank_merge,1,9,"Bonner Bolton,Nick Viall",Nick Viall,"Erika Jayne,Nick Viall",Nick Viall,1.0
+24,6,rank_merge,1,8,"Bonner Bolton,Nancy Kerrigan",Nancy Kerrigan,"Heather Morris,Nancy Kerrigan",Nancy Kerrigan,1.0
+24,7,rank_merge,2,7,"Bonner Bolton,Heather Morris","Bonner Bolton,Heather Morris","David Ross,Heather Morris","David Ross,Heather Morris",0.3333333333333333
+24,8,rank_merge,1,5,"David Ross,Simone Biles",Simone Biles,"Erika Jayne,Simone Biles",Simone Biles,1.0
+24,9,rank_merge,1,4,"David Ross,Rashad Jennings",Rashad Jennings,"Erika Jayne,Rashad Jennings",Rashad Jennings,1.0
+25,1,percent_merge,0,13,"Barbara Corcoran,Debbie Gibson",,"Barbara Corcoran,Debbie Gibson",,1.0
+25,2,percent_merge,2,13,"Barbara Corcoran,Debbie Gibson","Barbara Corcoran,Debbie Gibson","Barbara Corcoran,Debbie Gibson","Barbara Corcoran,Debbie Gibson",1.0
+25,3,percent_merge,0,11,"Derek Fisher,Terrell Owens",,"Derek Fisher,Terrell Owens",,1.0
+25,4,percent_merge,1,11,"Nick Lachey,Terrell Owens",Nick Lachey,"Nick Lachey,Terrell Owens",Nick Lachey,1.0
+25,5,percent_merge,1,10,"Sasha Pieterse,Terrell Owens",Sasha Pieterse,"Sasha Pieterse,Terrell Owens",Terrell Owens,0.0
+25,6,percent_merge,1,9,"Vanessa Lachey,Victoria Arlen",Vanessa Lachey,"Vanessa Lachey,Victoria Arlen",Victoria Arlen,0.0
+25,7,percent_merge,2,8,"Nikki Bella,Victoria Arlen","Nikki Bella,Victoria Arlen","Nikki Bella,Vanessa Lachey","Nikki Bella,Vanessa Lachey",0.3333333333333333
+25,8,percent_merge,1,6,"Drew Scott,Terrell Owens",Drew Scott,"Drew Scott,Sasha Pieterse",Drew Scott,1.0
+25,9,percent_merge,1,5,"Frankie Muniz,Terrell Owens",Terrell Owens,"Frankie Muniz,Sasha Pieterse",Frankie Muniz,0.0
+25,1,rank_merge,0,13,"Barbara Corcoran,Debbie Gibson",,"Barbara Corcoran,Debbie Gibson",,1.0
+25,2,rank_merge,2,13,"Barbara Corcoran,Terrell Owens","Barbara Corcoran,Terrell Owens","Barbara Corcoran,Terrell Owens","Barbara Corcoran,Terrell Owens",1.0
+25,3,rank_merge,0,11,"Debbie Gibson,Derek Fisher",,"Debbie Gibson,Derek Fisher",,1.0
+25,4,rank_merge,1,11,"Debbie Gibson,Nick Lachey",Nick Lachey,"Debbie Gibson,Nick Lachey",Nick Lachey,1.0
+25,5,rank_merge,1,10,"Drew Scott,Sasha Pieterse",Sasha Pieterse,"Drew Scott,Sasha Pieterse",Drew Scott,0.0
+25,6,rank_merge,1,9,"Vanessa Lachey,Victoria Arlen",Vanessa Lachey,"Sasha Pieterse,Vanessa Lachey",Sasha Pieterse,0.0
+25,7,rank_merge,2,8,"Nikki Bella,Victoria Arlen","Nikki Bella,Victoria Arlen","Vanessa Lachey,Victoria Arlen","Vanessa Lachey,Victoria Arlen",0.3333333333333333
+25,8,rank_merge,1,6,"Derek Fisher,Drew Scott",Drew Scott,"Frankie Muniz,Nikki Bella",Nikki Bella,0.0
+25,9,rank_merge,1,5,"Derek Fisher,Frankie Muniz",Frankie Muniz,"Derek Fisher,Frankie Muniz",Frankie Muniz,1.0
+26,1,percent_merge,2,10,"Jamie Anderson,Johnny Damon","Jamie Anderson,Johnny Damon","Jamie Anderson,Johnny Damon","Jamie Anderson,Johnny Damon",1.0
+26,2,percent_merge,2,8,"Jennie Finch Daigle,Kareem Abdul-Jabbar","Jennie Finch Daigle,Kareem Abdul-Jabbar","Jennie Finch Daigle,Kareem Abdul-Jabbar","Jennie Finch Daigle,Kareem Abdul-Jabbar",1.0
+26,3,percent_merge,3,6,"Arike Ogunbowale,Chris Mazdzer","Arike Ogunbowale,Chris Mazdzer,Mirai Nagasu","Arike Ogunbowale,Chris Mazdzer","Arike Ogunbowale,Chris Mazdzer,Mirai Nagasu",1.0
+26,1,rank_merge,2,10,"Jamie Anderson,Johnny Damon","Jamie Anderson,Johnny Damon","Jamie Anderson,Johnny Damon","Jamie Anderson,Johnny Damon",1.0
+26,2,rank_merge,2,8,"Arike Ogunbowale,Kareem Abdul-Jabbar","Arike Ogunbowale,Kareem Abdul-Jabbar","Arike Ogunbowale,Kareem Abdul-Jabbar","Arike Ogunbowale,Kareem Abdul-Jabbar",1.0
+26,3,rank_merge,3,6,"Chris Mazdzer,Jennie Finch Daigle","Chris Mazdzer,Jennie Finch Daigle,Mirai Nagasu","Chris Mazdzer,Jennie Finch Daigle","Chris Mazdzer,Jennie Finch Daigle,Mirai Nagasu",1.0
+27,1,percent_merge,1,13,"Danelle Umstead,Nikki Glaser",Nikki Glaser,"Danelle Umstead,Nikki Glaser",Danelle Umstead,0.0
+27,2,percent_merge,1,12,"Danelle Umstead,Joe Amabile",Joe Amabile,"Joe Amabile,Nikki Glaser",Joe Amabile,1.0
+27,3,percent_merge,1,11,"Bobby Bones,Danelle Umstead",Danelle Umstead,"Bobby Bones,Nikki Glaser",Nikki Glaser,0.0
+27,4,percent_merge,1,10,"Bobby Bones,John Schneider",John Schneider,"Bobby Bones,John Schneider",John Schneider,1.0
+27,5,percent_merge,0,9,"Bobby Bones,Tinashe",,"Bobby Bones,Tinashe",,1.0
+27,6,percent_merge,1,9,"DeMarcus Ware,Tinashe",Tinashe,"DeMarcus Ware,Tinashe",Tinashe,1.0
+27,7,percent_merge,2,8,"DeMarcus Ware,Mary Lou Retton","DeMarcus Ware,Mary Lou Retton","DeMarcus Ware,Mary Lou Retton","DeMarcus Ware,Mary Lou Retton",1.0
+27,8,percent_merge,2,6,"Bobby Bones,Juan Pablo Di Pace","Bobby Bones,Juan Pablo Di Pace","Bobby Bones,Juan Pablo Di Pace","Bobby Bones,Juan Pablo Di Pace",1.0
+27,1,rank_merge,1,13,"Danelle Umstead,Nikki Glaser",Nikki Glaser,"Danelle Umstead,Nikki Glaser",Danelle Umstead,0.0
+27,2,rank_merge,1,12,"Danelle Umstead,Nancy McKeon",Danelle Umstead,"Nancy McKeon,Nikki Glaser",Nikki Glaser,0.0
+27,3,rank_merge,1,11,"Bobby Bones,Nancy McKeon",Nancy McKeon,"Bobby Bones,Nancy McKeon",Bobby Bones,0.0
+27,4,rank_merge,1,10,"Joe Amabile,John Schneider",John Schneider,"John Schneider,Nancy McKeon",John Schneider,1.0
+27,5,rank_merge,0,9,"Joe Amabile,Tinashe",,"Mary Lou Retton,Tinashe",,1.0
+27,6,rank_merge,1,9,"Joe Amabile,Tinashe",Tinashe,"DeMarcus Ware,Tinashe",Tinashe,1.0
+27,7,rank_merge,2,8,"DeMarcus Ware,Joe Amabile","DeMarcus Ware,Joe Amabile","DeMarcus Ware,Joe Amabile","DeMarcus Ware,Joe Amabile",1.0
+27,8,rank_merge,2,6,"Juan Pablo Di Pace,Mary Lou Retton","Juan Pablo Di Pace,Mary Lou Retton","Juan Pablo Di Pace,Mary Lou Retton","Juan Pablo Di Pace,Mary Lou Retton",1.0
+28,1,percent_merge,0,12,"Lamar Odom,Mary Wilson",,"Lamar Odom,Mary Wilson",,1.0
+28,2,percent_merge,2,12,"Lamar Odom,Mary Wilson","Lamar Odom,Mary Wilson","Lamar Odom,Mary Wilson","Lamar Odom,Mary Wilson",1.0
+28,3,percent_merge,0,10,"Kate Flannery,Ray Lewis",,"Kate Flannery,Ray Lewis",,1.0
+28,4,percent_merge,1,10,"Kate Flannery,Ray Lewis",Ray Lewis,"Kate Flannery,Ray Lewis",Ray Lewis,1.0
+28,5,percent_merge,0,9,"Kate Flannery,Sean Spicer",,"Kate Flannery,Sean Spicer",,1.0
+28,6,percent_merge,1,9,"Kate Flannery,Sean Spicer",Kate Flannery,"Kate Flannery,Sean Spicer",Sean Spicer,0.0
+28,7,percent_merge,1,8,"Sailor Brinkley-Cook,Sean Spicer",Sean Spicer,"Kate Flannery,Sailor Brinkley-Cook",Kate Flannery,0.0
+28,8,percent_merge,1,7,"Karamo Brown,Sailor Brinkley-Cook",Sailor Brinkley-Cook,"Karamo Brown,Sailor Brinkley-Cook",Karamo Brown,0.0
+28,9,percent_merge,1,6,"James Van Der Beek,Karamo Brown",Karamo Brown,"James Van Der Beek,Sailor Brinkley-Cook",Sailor Brinkley-Cook,0.0
+28,10,percent_merge,1,5,"James Van Der Beek,Lauren Alaina",James Van Der Beek,"James Van Der Beek,Lauren Alaina",Lauren Alaina,0.0
+28,1,rank_merge,0,12,"Lamar Odom,Ray Lewis",,"Lamar Odom,Ray Lewis",,1.0
+28,2,rank_merge,2,12,"Lamar Odom,Mary Wilson","Lamar Odom,Mary Wilson","Lamar Odom,Mary Wilson","Lamar Odom,Mary Wilson",1.0
+28,3,rank_merge,0,10,"Kate Flannery,Ray Lewis",,"Kate Flannery,Ray Lewis",,1.0
+28,4,rank_merge,1,10,"Kate Flannery,Ray Lewis",Ray Lewis,"Kate Flannery,Ray Lewis",Ray Lewis,1.0
+28,5,rank_merge,0,9,"Kate Flannery,Sean Spicer",,"Kate Flannery,Sean Spicer",,1.0
+28,6,rank_merge,1,9,"Karamo Brown,Kate Flannery",Kate Flannery,"Karamo Brown,Kate Flannery",Karamo Brown,0.0
+28,7,rank_merge,1,8,"Karamo Brown,Sailor Brinkley-Cook",Sailor Brinkley-Cook,"Kate Flannery,Sean Spicer",Sean Spicer,0.0
+28,8,rank_merge,1,7,"Karamo Brown,Sean Spicer",Karamo Brown,"Kate Flannery,Sailor Brinkley-Cook",Kate Flannery,0.0
+28,9,rank_merge,1,6,"James Van Der Beek,Sean Spicer",Sean Spicer,"Lauren Alaina,Sailor Brinkley-Cook",Lauren Alaina,0.0
+28,10,rank_merge,1,5,"James Van Der Beek,Lauren Alaina",Lauren Alaina,"James Van Der Beek,Sailor Brinkley-Cook",Sailor Brinkley-Cook,0.0
+29,1,percent_merge,0,15,"Anne Heche,Charles Oakley",,"Anne Heche,Charles Oakley",,1.0
+29,2,percent_merge,1,15,"Anne Heche,Charles Oakley",Charles Oakley,"Anne Heche,Charles Oakley",Charles Oakley,1.0
+29,3,percent_merge,1,14,"Anne Heche,Jesse Metcalfe",Anne Heche,"Anne Heche,Jesse Metcalfe",Anne Heche,1.0
+29,4,percent_merge,1,13,"Chrishell Stause,Jesse Metcalfe",Jesse Metcalfe,"Chrishell Stause,Jesse Metcalfe",Chrishell Stause,0.0
+29,5,percent_merge,1,12,"Chrishell Stause,Veron Davis",Chrishell Stause,"Jesse Metcalfe,Veron Davis",Veron Davis,0.0
+29,6,percent_merge,1,11,"Skai Jackson,Veron Davis",Veron Davis,"Jesse Metcalfe,Skai Jackson",Jesse Metcalfe,0.0
+29,7,percent_merge,2,10,"Monica Aldama,Skai Jackson","Monica Aldama,Skai Jackson","Monica Aldama,Skai Jackson","Monica Aldama,Skai Jackson",1.0
+29,8,percent_merge,1,8,"Jeannie Mai,Johnny Weir",Jeannie Mai,"Jeannie Mai,Johnny Weir",Jeannie Mai,1.0
+29,9,percent_merge,1,7,"AJ McLean,Johnny Weir",Johnny Weir,"AJ McLean,Johnny Weir",AJ McLean,0.0
+29,10,percent_merge,2,6,"AJ McLean,Justina Machado","AJ McLean,Justina Machado","Johnny Weir,Justina Machado","Johnny Weir,Justina Machado",0.3333333333333333
+29,1,rank_merge,0,15,"Anne Heche,Charles Oakley",,"Anne Heche,Charles Oakley",,1.0
+29,2,rank_merge,1,15,"Anne Heche,Charles Oakley",Charles Oakley,"Anne Heche,Charles Oakley",Charles Oakley,1.0
+29,3,rank_merge,1,14,"Anne Heche,Chrishell Stause",Anne Heche,"Anne Heche,Chrishell Stause",Chrishell Stause,0.0
+29,4,rank_merge,1,13,"Carole Baskin,Chrishell Stause",Chrishell Stause,"Anne Heche,Carole Baskin",Carole Baskin,0.0
+29,5,rank_merge,1,12,"Jesse Metcalfe,Veron Davis",Jesse Metcalfe,"Jesse Metcalfe,Veron Davis",Veron Davis,0.0
+29,6,rank_merge,1,11,"Skai Jackson,Veron Davis",Veron Davis,"Jesse Metcalfe,Skai Jackson",Jesse Metcalfe,0.0
+29,7,rank_merge,2,10,"Monica Aldama,Skai Jackson","Monica Aldama,Skai Jackson","Monica Aldama,Skai Jackson","Monica Aldama,Skai Jackson",1.0
+29,8,rank_merge,1,8,"Jeannie Mai,Johnny Weir",Jeannie Mai,"AJ McLean,Jeannie Mai",AJ McLean,0.0
+29,9,rank_merge,1,7,"AJ McLean,Johnny Weir",AJ McLean,"Jeannie Mai,Justina Machado",Justina Machado,0.0
+29,10,rank_merge,2,6,"Justina Machado,Nelly","Justina Machado,Nelly","Jeannie Mai,Nelly","Jeannie Mai,Nelly",0.3333333333333333
+30,1,percent_merge,0,15,"Brian Austin Green,Martin Kove",,"Brian Austin Green,Martin Kove",,1.0
+30,2,percent_merge,1,15,"Brian Austin Green,Martin Kove",Martin Kove,"Brian Austin Green,Martin Kove",Martin Kove,1.0
+30,3,percent_merge,1,14,"Brian Austin Green,Matt James",Brian Austin Green,"Brian Austin Green,Matt James",Brian Austin Green,1.0
+30,4,percent_merge,2,13,"Matt James,Mike ""The Miz"" Mizanin","Matt James,Mike ""The Miz"" Mizanin","Matt James,Mike ""The Miz"" Mizanin","Matt James,Mike ""The Miz"" Mizanin",1.0
+30,5,percent_merge,1,11,"Melanie C,Melora Hardin",Melora Hardin,"Melanie C,Melora Hardin",Melanie C,0.0
+30,6,percent_merge,1,10,"Kenya Moore,Melanie C",Melanie C,"Kenya Moore,Melora Hardin",Kenya Moore,0.0
+30,7,percent_merge,1,9,"Kenya Moore,Suni Lee",Kenya Moore,"Melora Hardin,Suni Lee",Suni Lee,0.0
+30,8,percent_merge,2,8,"Olivia Jade,Suni Lee","Olivia Jade,Suni Lee","Melora Hardin,Olivia Jade","Melora Hardin,Olivia Jade",0.3333333333333333
+30,9,percent_merge,2,6,"Christine Chiu,Jimmie Allen","Christine Chiu,Jimmie Allen","Christine Chiu,Jimmie Allen","Christine Chiu,Jimmie Allen",1.0
+30,1,rank_merge,0,15,"Brian Austin Green,Martin Kove",,"Brian Austin Green,Martin Kove",,1.0
+30,2,rank_merge,1,15,"Brian Austin Green,Martin Kove",Martin Kove,"Brian Austin Green,Martin Kove",Martin Kove,1.0
+30,3,rank_merge,1,14,"Brian Austin Green,Matt James",Brian Austin Green,"Brian Austin Green,Matt James",Brian Austin Green,1.0
+30,4,rank_merge,2,13,"Matt James,Mike ""The Miz"" Mizanin","Matt James,Mike ""The Miz"" Mizanin","Matt James,Mike ""The Miz"" Mizanin","Matt James,Mike ""The Miz"" Mizanin",1.0
+30,5,rank_merge,1,11,"Christine Chiu,Melanie C",Christine Chiu,"Christine Chiu,Melanie C",Christine Chiu,1.0
+30,6,rank_merge,1,10,"Kenya Moore,Melanie C",Melanie C,"Kenya Moore,Melanie C",Melanie C,1.0
+30,7,rank_merge,1,9,"Kenya Moore,Melora Hardin",Kenya Moore,"Kenya Moore,Melora Hardin",Kenya Moore,1.0
+30,8,rank_merge,2,8,"Melora Hardin,Suni Lee","Melora Hardin,Suni Lee","Melora Hardin,Suni Lee","Melora Hardin,Suni Lee",1.0
+30,9,rank_merge,2,6,"Amanda Kloots,Iman Shumpert","Amanda Kloots,Iman Shumpert","Amanda Kloots,Iman Shumpert","Amanda Kloots,Iman Shumpert",1.0
+31,1,percent_merge,1,16,"Cheryl Ladd,Jason Lewis",Cheryl Ladd,"Cheryl Ladd,Jason Lewis",Jason Lewis,0.0
+31,2,percent_merge,1,15,"Jason Lewis,Selma Blair",Jason Lewis,"Cheryl Ladd,Selma Blair",Cheryl Ladd,0.0
+31,3,percent_merge,1,14,"Joseph Baena,Selma Blair",Selma Blair,"Joseph Baena,Selma Blair",Joseph Baena,0.0
+31,4,percent_merge,1,13,"Joseph Baena,Trevor Donovan",Joseph Baena,"Selma Blair,Trevor Donovan",Trevor Donovan,0.0
+31,5,percent_merge,2,12,"Sam Champion,Trevor Donovan","Sam Champion,Trevor Donovan","Sam Champion,Selma Blair","Sam Champion,Selma Blair",0.3333333333333333
+31,6,percent_merge,1,10,"Jessie James Decker,Jordin Sparks",Jordin Sparks,"Jessie James Decker,Jordin Sparks",Jordin Sparks,1.0
+31,7,percent_merge,1,9,"Heidi D'Amelio,Jessie James Decker",Heidi D'Amelio,"Heidi D'Amelio,Jessie James Decker",Heidi D'Amelio,1.0
+31,8,percent_merge,2,8,"Jessie James Decker,Vinny Guadagnino","Jessie James Decker,Vinny Guadagnino","Jessie James Decker,Vinny Guadagnino","Jessie James Decker,Vinny Guadagnino",1.0
+31,9,percent_merge,2,6,"Daniel Durant,Wayne Brady","Daniel Durant,Wayne Brady","Daniel Durant,Wayne Brady","Daniel Durant,Wayne Brady",1.0
+31,1,rank_merge,1,16,"Cheryl Ladd,Jason Lewis",Cheryl Ladd,"Cheryl Ladd,Jason Lewis",Jason Lewis,0.0
+31,2,rank_merge,1,15,"Jason Lewis,Teresa Giudice",Jason Lewis,"Cheryl Ladd,Teresa Giudice",Cheryl Ladd,0.0
+31,3,rank_merge,1,14,"Joseph Baena,Teresa Giudice",Teresa Giudice,"Joseph Baena,Teresa Giudice",Teresa Giudice,1.0
+31,4,rank_merge,1,13,"Joseph Baena,Sam Champion",Joseph Baena,"Joseph Baena,Sam Champion",Sam Champion,0.0
+31,5,rank_merge,2,12,"Sam Champion,Trevor Donovan","Sam Champion,Trevor Donovan","Jessie James Decker,Trevor Donovan","Jessie James Decker,Trevor Donovan",0.3333333333333333
+31,6,rank_merge,1,10,"Heidi D'Amelio,Jordin Sparks",Jordin Sparks,"Heidi D'Amelio,Jordin Sparks",Jordin Sparks,1.0
+31,7,rank_merge,1,9,"Daniel Durant,Heidi D'Amelio",Heidi D'Amelio,"Daniel Durant,Heidi D'Amelio",Daniel Durant,0.0
+31,8,rank_merge,2,8,"Daniel Durant,Vinny Guadagnino","Daniel Durant,Vinny Guadagnino","Heidi D'Amelio,Vinny Guadagnino","Heidi D'Amelio,Vinny Guadagnino",0.3333333333333333
+31,9,rank_merge,2,6,"Selma Blair,Wayne Brady","Selma Blair,Wayne Brady","Shangela,Wayne Brady","Shangela,Wayne Brady",0.3333333333333333
+32,1,percent_merge,1,14,"Jamie Lynn Spears,Matt Walsh",Matt Walsh,"Jamie Lynn Spears,Matt Walsh",Matt Walsh,1.0
+32,2,percent_merge,1,13,"Jamie Lynn Spears,Mira Sorvino",Jamie Lynn Spears,"Jamie Lynn Spears,Mira Sorvino",Jamie Lynn Spears,1.0
+32,3,percent_merge,1,12,"Barry Williams,Mira Sorvino",Mira Sorvino,"Barry Williams,Mira Sorvino",Barry Williams,0.0
+32,4,percent_merge,1,11,"Barry Williams,Tyson Beckford",Barry Williams,"Mira Sorvino,Tyson Beckford",Tyson Beckford,0.0
+32,5,percent_merge,1,10,"Adrian Peterson,Mauricio Umansky",Mauricio Umansky,"Mauricio Umansky,Mira Sorvino",Mauricio Umansky,1.0
+32,6,percent_merge,1,9,"Alyson Hannigan,Harry Jowsey",Alyson Hannigan,"Alyson Hannigan,Mira Sorvino",Alyson Hannigan,1.0
+32,7,percent_merge,1,8,"Harry Jowsey,Lele Pons",Lele Pons,"Harry Jowsey,Lele Pons",Harry Jowsey,0.0
+32,8,percent_merge,1,7,"Adrian Peterson,Harry Jowsey",Harry Jowsey,"Adrian Peterson,Lele Pons",Lele Pons,0.0
+32,9,percent_merge,1,6,"Adrian Peterson,Charity Lawson",Adrian Peterson,"Adrian Peterson,Mira Sorvino",Mira Sorvino,0.0
+32,10,percent_merge,0,5,"Charity Lawson,Jason Mraz",,"Adrian Peterson,Charity Lawson",,1.0
+32,1,rank_merge,1,14,"Jamie Lynn Spears,Matt Walsh",Matt Walsh,"Jamie Lynn Spears,Matt Walsh",Matt Walsh,1.0
+32,2,rank_merge,1,13,"Jamie Lynn Spears,Tyson Beckford",Jamie Lynn Spears,"Jamie Lynn Spears,Tyson Beckford",Tyson Beckford,0.0
+32,3,rank_merge,1,12,"Barry Williams,Tyson Beckford",Barry Williams,"Barry Williams,Jamie Lynn Spears",Barry Williams,1.0
+32,4,rank_merge,1,11,"Mira Sorvino,Tyson Beckford",Mira Sorvino,"Jamie Lynn Spears,Mira Sorvino",Jamie Lynn Spears,0.0
+32,5,rank_merge,1,10,"Adrian Peterson,Mauricio Umansky",Adrian Peterson,"Mauricio Umansky,Mira Sorvino",Mauricio Umansky,0.0
+32,6,rank_merge,1,9,"Lele Pons,Mauricio Umansky",Mauricio Umansky,"Alyson Hannigan,Mira Sorvino",Alyson Hannigan,0.0
+32,7,rank_merge,1,8,"Alyson Hannigan,Lele Pons",Alyson Hannigan,"Harry Jowsey,Lele Pons",Harry Jowsey,0.0
+32,8,rank_merge,1,7,"Harry Jowsey,Lele Pons",Lele Pons,"Lele Pons,Mira Sorvino",Mira Sorvino,0.0
+32,9,rank_merge,1,6,"Charity Lawson,Harry Jowsey",Harry Jowsey,"Jason Mraz,Lele Pons",Jason Mraz,0.0
+32,10,rank_merge,0,5,"Charity Lawson,Jason Mraz",,"Charity Lawson,Lele Pons",,1.0
+33,1,percent_merge,0,13,"Anna Delvey,Reginald VelJohnson",,"Anna Delvey,Reginald VelJohnson",,1.0
+33,2,percent_merge,2,13,"Anna Delvey,Reginald VelJohnson","Anna Delvey,Reginald VelJohnson","Anna Delvey,Reginald VelJohnson","Anna Delvey,Reginald VelJohnson",1.0
+33,3,percent_merge,2,11,"Eric Roberts,Tori Spelling","Eric Roberts,Tori Spelling","Eric Roberts,Tori Spelling","Eric Roberts,Tori Spelling",1.0
+33,4,percent_merge,1,9,"Chandler Kinney,Dwight Howard ",Dwight Howard ,"Chandler Kinney,Dwight Howard ",Dwight Howard ,1.0
+33,5,percent_merge,1,8,"Brooks Nader,Phaedra Parks",Phaedra Parks,"Brooks Nader,Phaedra Parks",Phaedra Parks,1.0
+33,6,percent_merge,1,7,"Brooks Nader,Jenn Tran",Brooks Nader,"Brooks Nader,Jenn Tran",Jenn Tran,0.0
+33,7,percent_merge,1,6,"Danny Amendola,Jenn Tran",Jenn Tran,"Brooks Nader,Danny Amendola",Danny Amendola,0.0
+33,8,percent_merge,0,5,"Danny Amendola,Stephen Nedoroscik",,"Brooks Nader,Stephen Nedoroscik",,1.0
+33,1,rank_merge,0,13,"Anna Delvey,Reginald VelJohnson",,"Anna Delvey,Reginald VelJohnson",,1.0
+33,2,rank_merge,2,13,"Anna Delvey,Reginald VelJohnson","Anna Delvey,Reginald VelJohnson","Anna Delvey,Reginald VelJohnson","Anna Delvey,Reginald VelJohnson",1.0
+33,3,rank_merge,2,11,"Eric Roberts,Tori Spelling","Eric Roberts,Tori Spelling","Eric Roberts,Tori Spelling","Eric Roberts,Tori Spelling",1.0
+33,4,rank_merge,1,9,"Dwight Howard ,Phaedra Parks",Dwight Howard ,"Dwight Howard ,Phaedra Parks",Dwight Howard ,1.0
+33,5,rank_merge,1,8,"Danny Amendola,Phaedra Parks",Phaedra Parks,"Danny Amendola,Phaedra Parks",Danny Amendola,0.0
+33,6,rank_merge,1,7,"Danny Amendola,Jenn Tran",Danny Amendola,"Phaedra Parks,Stephen Nedoroscik",Stephen Nedoroscik,0.0
+33,7,rank_merge,1,6,"Brooks Nader,Stephen Nedoroscik",Stephen Nedoroscik,"Ilona Maher,Phaedra Parks",Ilona Maher,0.0
+33,8,rank_merge,0,5,"Ilona Maher,Jenn Tran",,"Jenn Tran,Phaedra Parks",,1.0
+34,1,percent_merge,0,14,"Baron Davis,Corey Feldman",,"Baron Davis,Corey Feldman",,1.0
+34,2,percent_merge,2,14,"Baron Davis,Corey Feldman","Baron Davis,Corey Feldman","Baron Davis,Corey Feldman","Baron Davis,Corey Feldman",1.0
+34,3,percent_merge,1,12,"Danielle Fishel,Jordan Chiles",Danielle Fishel,"Danielle Fishel,Jordan Chiles",Danielle Fishel,1.0
+34,4,percent_merge,1,11,"Elaine Hendrix,Lauren Jauregui",Lauren Jauregui,"Elaine Hendrix,Lauren Jauregui",Elaine Hendrix,0.0
+34,5,percent_merge,0,10,"Andy Richter,Elaine Hendrix",,"Andy Richter,Scott Hoying",,1.0
+34,6,percent_merge,1,10,"Andy Richter,Scott Hoying",Andy Richter,"Andy Richter,Scott Hoying",Andy Richter,1.0
+34,7,percent_merge,1,9,"Jen Affleck,Scott Hoying",Scott Hoying,"Jen Affleck,Scott Hoying",Jen Affleck,0.0
+34,8,percent_merge,1,8,"Hilaria Baldwin,Jen Affleck",Jen Affleck,"Hilaria Baldwin,Scott Hoying",Hilaria Baldwin,0.0
+34,9,percent_merge,1,7,"Elaine Hendrix,Hilaria Baldwin",Hilaria Baldwin,"Lauren Jauregui,Scott Hoying",Lauren Jauregui,0.0
+34,10,percent_merge,1,6,"Elaine Hendrix,Whitney Leavitt",Elaine Hendrix,"Scott Hoying,Whitney Leavitt",Whitney Leavitt,0.0
+34,1,rank_merge,0,14,"Baron Davis,Corey Feldman",,"Baron Davis,Corey Feldman",,1.0
+34,2,rank_merge,2,14,"Baron Davis,Corey Feldman","Baron Davis,Corey Feldman","Baron Davis,Corey Feldman","Baron Davis,Corey Feldman",1.0
+34,3,rank_merge,1,12,"Danielle Fishel,Jordan Chiles",Danielle Fishel,"Danielle Fishel,Jordan Chiles",Danielle Fishel,1.0
+34,4,rank_merge,1,11,"Andy Richter,Lauren Jauregui",Lauren Jauregui,"Andy Richter,Lauren Jauregui",Andy Richter,0.0
+34,5,rank_merge,0,10,"Elaine Hendrix,Scott Hoying",,"Elaine Hendrix,Scott Hoying",,1.0
+34,6,rank_merge,1,10,"Andy Richter,Scott Hoying",Andy Richter,"Jen Affleck,Scott Hoying",Jen Affleck,0.0
+34,7,rank_merge,1,9,"Jen Affleck,Scott Hoying",Jen Affleck,"Hilaria Baldwin,Scott Hoying",Hilaria Baldwin,0.0
+34,8,rank_merge,1,8,"Elaine Hendrix,Scott Hoying",Scott Hoying,"Elaine Hendrix,Scott Hoying",Elaine Hendrix,0.0
+34,9,rank_merge,1,7,"Elaine Hendrix,Hilaria Baldwin",Elaine Hendrix,"Lauren Jauregui,Scott Hoying",Lauren Jauregui,0.0
+34,10,rank_merge,1,6,"Hilaria Baldwin,Whitney Leavitt",Hilaria Baldwin,"Scott Hoying,Whitney Leavitt",Whitney Leavitt,0.0

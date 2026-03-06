@@ -1,0 +1,4 @@
+﻿season,week,method,judge_save,celebrity_name,n_active,k_eliminate,is_finale_week,judge_share_hat,fan_share_hat,judge_rank_hat,fan_rank_hat,S_pct,S_rank,in_bottom2,eliminated_this_week
+27,1,rank_merge,False,Bobby Bones,13,1,False,0.07580395724243122,0.07281014020824533,7.0,10.0,0.14861409745067655,17.0,False,False
+27,2,rank_merge,False,Bobby Bones,12,1,False,0.08103766401390308,0.07982792088072677,8.0,10.0,0.16086558489462985,18.0,False,False
+27,3,rank_merge,False,Bobby Bones,11,1,False,0.08759039577501583,0.08792700213727178,9.0,10.0,0.1755173979122876,19.0,True,True

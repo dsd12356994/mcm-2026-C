@@ -1,0 +1,422 @@
+season,celebrity_name,simulated_placement,actual_placement,placement_match
+1,Kelly Monaco,1,1,True
+1,John O'Hurley,2,2,True
+1,Joey McIntyre,3,3,True
+1,Rachel Hunter,4,4,True
+1,Evander Holyfield,5,5,True
+1,Trista Sutter,6,6,True
+2,Drew Lachey,1,1,True
+2,Stacy Keibler,2,3,False
+2,Jerry Rice,3,2,False
+2,Lisa Rinna,4,4,True
+2,George Hamilton,5,5,True
+2,Tia Carrere,6,6,True
+2,Master P,7,7,True
+2,Giselle Fernandez,8,8,True
+2,Tatum O'Neal,9,9,True
+2,Kenny Mayne,10,10,True
+3,Emmitt Smith,1,1,True
+3,Mario Lopez,2,2,True
+3,Joey Lawrence,3,3,True
+3,Monique Coleman,4,4,True
+3,Jerry Springer,5,5,True
+3,Sara Evans,6,6,True
+3,Willa Ford,7,7,True
+3,Vivica A. Fox,8,8,True
+3,Harry Hamlin,9,9,True
+3,Shanna Moakler,10,10,True
+3,Tucker Carlson,11,11,True
+4,Apolo Anton Ohno,1,1,True
+4,Joey Fatone,2,2,True
+4,Laila Ali,3,3,True
+4,Ian Ziering,4,4,True
+4,Billy Ray Cyrus,5,5,True
+4,John Ratzenberger,6,6,True
+4,Heather Mills,7,7,True
+4,Clyde Drexler,8,8,True
+4,Leeza Gibbons,9,9,True
+4,Shandi Finnessey,10,10,True
+4,Paulina Porizkova,11,11,True
+5,Helio Castroneves,1,1,True
+5,Mel B,2,2,True
+5,Marie Osmond,3,3,True
+5,Jennie Garth,4,4,True
+5,Cameron Mathison,5,5,True
+5,Jane Seymour,6,6,True
+5,Sabrina Bryan,7,7,True
+5,Mark Cuban,8,8,True
+5,Floyd Mayweather Jr. ,9,9,True
+5,Wayne Newton,10,10,True
+5,Albert Reed,11,11,True
+5,Josie Maran,12,12,True
+6,Kristi Yamaguchi,1,1,True
+6,Jason Taylor,2,2,True
+6,Cristian de la Fuente,3,3,True
+6,Marissa Jaret Winokur,4,4,True
+6,Mario,5,5,True
+6,Shannon Elizabeth,6,6,True
+6,Marlee Matlin,7,7,True
+6,Priscilla Presley,8,8,True
+6,Adam Carolla,9,9,True
+6,Steve Guttenberg,10,10,True
+6,Monica Seles,11,11,True
+6,Penn Jillette,12,12,True
+7,Brooke Burke,1,1,True
+7,Warren Sapp,2,2,True
+7,Lance Bass,3,3,True
+7,Cody Linley,4,4,True
+7,Maurice Greene,5,5,True
+7,Susan Lucci,6,6,True
+7,Cloris Leachman,7,7,True
+7,Toni Braxton,8,8,True
+7,Rocco DiSpirito,9,9,True
+7,Misty May-Treanor,10,10,True
+7,Kim Kardashian,11,11,True
+7,Ted McGinley,12,12,True
+7,Jeffrey Ross,13,13,True
+8,Shawn Johnson,1,1,True
+8,Gilles Marini,2,2,True
+8,Melissa Rycroft,3,3,True
+8,Ty Murray,4,4,True
+8,Lil' Kim,5,5,True
+8,Chuck Wicks,6,6,True
+8,Lawrence Taylor,7,7,True
+8,Steve-O,8,8,True
+8,David Alan Grier,9,9,True
+8,Steve Wozniak,10,10,True
+8,Holly Madison,11,11,True
+8,Denise Richards,12,12,True
+8,Belinda Carlisle,13,13,True
+9,Donny Osmond,1,1,True
+9,Mya,2,2,True
+9,Kelly Osbourne,3,3,True
+9,Joanna Krupa,4,4,True
+9,Aaron Carter,5,5,True
+9,Mark Dacascos,6,6,True
+9,Michael Irvin,7,7,True
+9,Louie Vito,8,8,True
+9,Melissa Joan Hart,9,9,True
+9,Natalie Coughlin,10,10,True
+9,Chuck Liddell,11,11,True
+9,Debi Mazar,12,12,True
+9,Tom DeLay,13,13,True
+9,Kathy Ireland,14,14,True
+9,Macy Gray,15,15,True
+9,Ashley Hamiliton,16,16,True
+10,Nicole Scherzinger,1,1,True
+10,Evan Lysacek,2,2,True
+10,Erin Andrews,3,3,True
+10,Chad Ochocinco,4,4,True
+10,Niecy Nash,5,5,True
+10,Pamela Anderson,6,6,True
+10,Jake Pavelka,7,7,True
+10,Kate Gosselin,8,8,True
+10,Aiden Turner,9,9,True
+10,Buzz Aldrin,10,10,True
+10,Shannen Doherty,11,11,True
+11,Jennifer Grey,1,1,True
+11,Kyle Massey,2,2,True
+11,Bristol Palin,3,3,True
+11,Brandy,4,4,True
+11,Kurt Warner,5,5,True
+11,Rick Fox,6,6,True
+11,Audrina Patridge,7,7,True
+11,Florence Henderson,8,8,True
+11,The Situation,9,9,True
+11,Margaret Cho,10,10,True
+11,Michael Bolton,11,11,True
+11,David Hasselhoff,12,12,True
+12,Hines Ward,1,1,True
+12,Kirstie Alley,2,2,True
+12,Chelsea Kane,3,3,True
+12,Ralph Macchio,4,4,True
+12,Romeo,5,5,True
+12,Kendra Wilkinson,6,6,True
+12,Chris Jericho,7,7,True
+12,Petra Nemcova,8,8,True
+12,Sugar Ray Leonard,9,9,True
+12,Wendy Williams,10,10,True
+12,Mike Catherwood,11,11,True
+13,J.R. Martinez,1,1,True
+13,Rob Kardashian,2,2,True
+13,Ricki Lake,3,3,True
+13,Hope Solo,4,4,True
+13,Nancy Grace,5,5,True
+13,David Arquette,6,6,True
+13,Chaz Bono,7,7,True
+13,Carson Kressley,8,8,True
+13,Chynna Phillips,9,9,True
+13,Kristin Cavallari,10,10,True
+13,Elisabetta Canalis,11,11,True
+13,Metta World Peace (Ron),12,12,True
+14,Donald Driver,1,1,True
+14,Katherine Jenkins,2,2,True
+14,William Levy,3,3,True
+14,Maria Menounos,4,4,True
+14,Melissa Gilbert,5,5,True
+14,Roshon Fegan,6,6,True
+14,Jaleel White,7,7,True
+14,Gladys Knight,8,8,True
+14,Gavin DeGraw,9,9,True
+14,Sherri Sheperd,10,10,True
+14,Jack Wagner,11,11,True
+14,Martina Navratilova,12,12,True
+15,Melissa Rycroft,1,1,True
+15,Shawn Johnson,2,2,True
+15,Kelly Monaco,3,3,True
+15,Emmitt Smith,4,4,True
+15,Apolo Anton Ohno,5,5,True
+15,Gilles Marini,6,6,True
+15,Kirstie Alley,7,7,True
+15,Sabrina Bryan,8,8,True
+15,Bristol Palin,9,9,True
+15,Helio Castroneves,10,10,True
+15,Drew Lachey,11,11,True
+15,Joey Fatone,12,12,True
+15,Pamela Anderson,13,13,True
+16,Kellie Pickler,1,1,True
+16,Zendaya,2,2,True
+16,Jacoby Jones,3,3,True
+16,Alexandra Raisman,4,4,True
+16,Ingo Rademacher,5,5,True
+16,Sean Lowe,6,6,True
+16,Andy Dick,7,7,True
+16,Victor Ortiz,8,8,True
+16,D. L. Hughley,9,9,True
+16,Lisa Vanderpump,10,10,True
+16,Wynonna Judd,11,11,True
+16,Dorothy Hamill,12,12,True
+17,Amber Riley,1,1,True
+17,Corbin Bleu,2,2,True
+17,Jack Osbourne,3,3,True
+17,Bill Engvall,4,4,True
+17,Leah Remini,5,5,True
+17,Elizabeth Berkley Lauren,6,6,True
+17,Brant Daugherty,7,7,True
+17,"Nicole ""Snooki"" Polizzi",8,8,True
+17,Christina Milian,9,9,True
+17,Valerie Harper,10,10,True
+17,Bill Nye,11,11,True
+17,Keyshawn Johnson,12,12,True
+18,Meryl Davis,1,1,True
+18,Amy Purdy,2,2,True
+18,Candace Cameron Bure,3,3,True
+18,James Maslow,4,4,True
+18,Charlie White,5,5,True
+18,Danica McKellar,6,6,True
+18,NeNe Leakes,7,7,True
+18,Drew Carey,8,8,True
+18,Cody Simpson,9,9,True
+18,Billy Dee Williams,10,10,True
+18,Sean Avery,11,11,True
+18,Diana Nyad,12,12,True
+19,Alfonso Ribeiro,1,1,True
+19,Sadie Robertson,2,2,True
+19,Janel Parrish,3,3,True
+19,Bethany Mota,4,4,True
+19,Tommy Chong,5,5,True
+19,Lea Thompson,6,6,True
+19,Michael Waltrip,7,7,True
+19,Antonio Sabato Jr.,8,8,True
+19,Jonathan Bennett,9,9,True
+19,Betsey Johnson,10,10,True
+19,Randy Couture,11,11,True
+19,Tavis Smiley,12,12,True
+19,Lolo Jones,13,13,True
+20,Rumer Willis,1,1,True
+20,Riker Lynch,2,2,True
+20,Noah Galloway,3,3,True
+20,Nastia Liukin,4,4,True
+20,Chris Soules,5,5,True
+20,Robert Herjavec,6,6,True
+20,Willow Shields,7,7,True
+20,Patti LaBelle,8,8,True
+20,Suzanne Somers,9,9,True
+20,Michael Sam,10,10,True
+20,Charlotte McKinney,11,11,True
+20,Redfoo,12,12,True
+21,Bindi Irwin,1,1,True
+21,Nick Carter,2,2,True
+21,Alek Skarlatos,3,3,True
+21,Carlos PenaVega,4,4,True
+21,Tamar Braxton,5,5,True
+21,Alexa PenaVega,6,6,True
+21,Andy Grammer,7,7,True
+21,Hayes Grier,8,8,True
+21,Paula Deen,9,9,True
+21,Gary Busey,10,10,True
+21,Kim Zolciak-Biermann,11,11,True
+21,Victor Espinoza,12,12,True
+21,Chaka Khan,13,13,True
+22,Nyle DiMarco,1,1,True
+22,Paige VanZant,2,2,True
+22,Ginger Zee,3,3,True
+22,Wanya Morris,4,4,True
+22,Antonio Brown,5,5,True
+22,Jodie Sweetin,6,6,True
+22,Von Miller,7,7,True
+22,Kim Fields,8,8,True
+22,Doug Flutie,9,9,True
+22,Marla Maples,10,10,True
+22,Mischa Barton,11,11,True
+22,Geraldo Rivera,12,12,True
+23,Laurie Hernandez,1,1,True
+23,James Hinchcliffe,2,2,True
+23,Calvin Johnson Jr.,3,3,True
+23,Jana Kramer,4,4,True
+23,Terra Jole,5,5,True
+23,Marilu Henner,6,6,True
+23,Ryan Lochte,7,7,True
+23,Maureen McCormick,8,8,True
+23,Amber Rose,9,9,True
+23,Vanilla Ice,10,10,True
+23,Babyface,11,11,True
+23,Rick Perry,12,12,True
+23,Jake T. Austin,13,13,True
+24,Rashad Jennings,1,1,True
+24,David Ross,2,2,True
+24,Normani,3,3,True
+24,Simone Biles,4,4,True
+24,Bonner Bolton,5,5,True
+24,Nick Viall,6,6,True
+24,Nancy Kerrigan,7,7,True
+24,Heather Morris,8,8,True
+24,Erika Jayne,9,9,True
+24,Mr. T,10,10,True
+24,Charo,11,11,True
+24,Chris Kattan,12,12,True
+25,Jordan Fisher,1,1,True
+25,Lindsey Stirling,2,2,True
+25,Frankie Muniz,3,3,True
+25,Drew Scott,4,4,True
+25,Victoria Arlen,5,5,True
+25,Terrell Owens,6,6,True
+25,Vanessa Lachey,7,7,True
+25,Nikki Bella,8,8,True
+25,Nick Lachey,9,9,True
+25,Sasha Pieterse,10,10,True
+25,Derek Fisher,11,11,True
+25,Debbie Gibson,12,12,True
+25,Barbara Corcoran,13,13,True
+26,Adam Rippon,1,1,True
+26,Josh Norman,2,2,True
+26,Tonya Harding,3,3,True
+26,Mirai Nagasu,4,4,True
+26,Chris Mazdzer,5,5,True
+26,Jennie Finch Daigle,6,6,True
+26,Arike Ogunbowale,7,7,True
+26,Kareem Abdul-Jabbar,8,8,True
+26,Johnny Damon,9,9,True
+26,Jamie Anderson,10,10,True
+27,Bobby Bones,1,1,True
+27,Milo Manheim,2,2,True
+27,Evanna Lynch,3,3,True
+27,Alexis Ren,4,4,True
+27,Juan Pablo Di Pace,5,5,True
+27,Joe Amabile,6,6,True
+27,DeMarcus Ware,7,7,True
+27,John Schneider,8,8,True
+27,Mary Lou Retton,9,9,True
+27,Tinashe,10,10,True
+27,Nancy McKeon,11,11,True
+27,Danelle Umstead,12,12,True
+27,Nikki Glaser,13,13,True
+28,Ally Brooke,1,3,False
+28,Kel Mitchell,2,2,True
+28,Hannah Brown,3,1,False
+28,Lauren Alaina,4,4,True
+28,James Van Der Beek,5,5,True
+28,Sean Spicer,6,6,True
+28,Kate Flannery,7,7,True
+28,Karamo Brown,8,8,True
+28,Sailor Brinkley-Cook,9,9,True
+28,Lamar Odom,10,10,True
+28,Ray Lewis,11,11,True
+28,Mary Wilson,12,12,True
+29,Kaitlyn Bristowe,1,1,True
+29,Nev Schulman,2,2,True
+29,Justina Machado,3,4,False
+29,Nelly,4,3,False
+29,Skai Jackson,5,5,True
+29,Johnny Weir,6,6,True
+29,AJ McLean,7,7,True
+29,Chrishell Stause,8,8,True
+29,Jeannie Mai,9,9,True
+29,Monica Aldama,10,10,True
+29,Veron Davis,11,11,True
+29,Jesse Metcalfe,12,12,True
+29,Anne Heche,13,13,True
+29,Carole Baskin,14,14,True
+29,Charles Oakley,15,15,True
+30,Iman Shumpert,1,1,True
+30,JoJo Siwa,2,2,True
+30,Amanda Kloots,3,4,False
+30,Cody Rigsby,4,3,False
+30,Suni Lee,5,5,True
+30,Melora Hardin,6,6,True
+30,Olivia Jade,7,8,False
+30,Jimmie Allen,8,7,False
+30,"Mike ""The Miz"" Mizanin",9,9,True
+30,Kenya Moore,10,10,True
+30,Melanie C,11,11,True
+30,Matt James,12,12,True
+30,Brian Austin Green,13,13,True
+30,Christine Chiu,14,14,True
+30,Martin Kove,15,15,True
+31,Charli D'Amelio,1,1,True
+31,Gabby Windey,2,2,True
+31,Wayne Brady,3,3,True
+31,Shangela,4,4,True
+31,Daniel Durant,5,5,True
+31,Trevor Donovan,6,6,True
+31,Heidi D'Amelio,7,8,False
+31,Vinny Guadagnino,8,7,False
+31,Jordin Sparks,9,9,True
+31,Jessie James Decker,10,10,True
+31,Selma Blair,11,12,False
+31,Joseph Baena,12,11,False
+31,Sam Champion,13,13,True
+31,Cheryl Ladd,14,14,True
+31,Teresa Giudice,15,15,True
+31,Jason Lewis,16,16,True
+32,Xochitl Gomez,1,1,True
+32,Jason Mraz,2,2,True
+32,Ariana Madix,3,3,True
+32,Charity Lawson,4,4,True
+32,Alyson Hannigan,5,5,True
+32,Harry Jowsey,6,6,True
+32,Barry Williams,7,7,True
+32,Lele Pons,8,8,True
+32,Mauricio Umansky,9,9,True
+32,Mira Sorvino,10,10,True
+32,Adrian Peterson,11,11,True
+32,Tyson Beckford,12,12,True
+32,Jamie Lynn Spears,13,13,True
+32,Matt Walsh,14,14,True
+33,Joey Graziadei,1,1,True
+33,Chandler Kinney,2,3,False
+33,Ilona Maher,3,2,False
+33,Stephen Nedoroscik,4,4,True
+33,Danny Amendola,5,5,True
+33,Dwight Howard ,6,6,True
+33,Jenn Tran,7,7,True
+33,Phaedra Parks,8,8,True
+33,Brooks Nader,9,9,True
+33,Eric Roberts,10,10,True
+33,Reginald VelJohnson,11,10,False
+33,Tori Spelling,12,12,True
+33,Anna Delvey,13,12,False
+34,Alix Earle,1,2,False
+34,Robert Irwin,2,1,False
+34,Jordan Chiles,3,3,True
+34,Dylan Efron,4,4,True
+34,Elaine Hendrix,5,5,True
+34,Whitney Leavitt,6,6,True
+34,Andy Richter,7,7,True
+34,Danielle Fishel,8,8,True
+34,Jen Affleck,9,9,True
+34,Scott Hoying,10,10,True
+34,Hilaria Baldwin,11,11,True
+34,Lauren Jauregui,12,12,True
+34,Baron Davis,13,13,True
+34,Corey Feldman,14,13,False

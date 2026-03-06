@@ -1,0 +1,13 @@
+Counterfactual simulation (exclude finale weeks)
+Tie method for weekly ranks: average
+Growth curve ridge: judge=10.0, fan=10.0
+
+Cohen's kappa (rank vs pct): 0.552377
+Cohen's kappa (rank vs actual): 0.186639
+Cohen's kappa (pct vs actual): 0.222629
+Cohen's kappa (applied vs actual): 0.219030
+
+McNemar mcnemar_rank_vs_pct: b=124, c=124, chi2=0.004032, p=0.949368
+McNemar mcnemar_rank_vs_actual: b=225, c=227, chi2=0.002212, p=0.962485
+McNemar mcnemar_pct_vs_actual: b=215, c=217, chi2=0.002315, p=0.961627
+McNemar mcnemar_applied_vs_actual: b=216, c=218, chi2=0.002304, p=0.961715
